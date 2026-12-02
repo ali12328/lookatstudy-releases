@@ -1,22 +1,22 @@
 {
-  "version": "0.5.5",
-  "versionCode": 16,
+  "version": "0.5.6",
+  "versionCode": 17,
   "releasedAt": "2026-12-02",
-  "apkName": "lookatstudy-mobile-v0.5.5-release.apk",
-  "notes": "1. 新增「🛡️ 课程 30 天安全库」：首页课程书架新增「🗑️ 管理」与「🛡️ 安全库 (N)」入口，删除课程先安全保留 30 天（显示精确倒计时），支持一键无损恢复、超过 30 天自动彻底清理，以及二次确认手动永久删除/清空\n2. 全面升级电脑端「Notion 精讲互动舱」：支持将整套试卷或课程一键推送为 Notion 防剧透 Toggle 精讲页（附 Excalidraw 手绘白板入口），首页顶栏优先升级为「📝 Notion@AI」快捷答疑胶囊\n3. 新增「Notion @AI 原位答疑 + 看图批改 + 原位画图引擎」：在电脑 Notion 页面敲 @AI 你的问题（或贴手绘/Excalidraw 截图后敲 @AI 看图批改），AI 直接在提问正下方原位回写 LaTeX 精讲、原生 Mermaid 流程图/思维导图与 QuickChart 函数坐标图，并支持一键复制电脑后台自动守护助手配置",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.6-release.apk",
+  "notes": "1. 重构「🤖 AI 智能整理真题卷」为三阶段全局观流水线：① 先通览全文规划完整知识模块大纲与 🟢🟡🔴 母题蓝图；② 携全局蓝图按题界智能分批精编真题与详解（不漏题、不截断、考点前后统一）；③ 全局去重并自动绑定母题代表原题\n2. 全面新增实时可视化进度 HUD + 跨页面悬浮进度胶囊条：实时显示百分比（0%~100%）、当前阶段与批次（如 2/4 批）、已提炼母题数/题数、流式已接收字数与耗时，支持最小化后台运行不中断\n3. 彻底根治「一息屏就重置」：新增 Android 原生 FLAG_KEEP_SCREEN_ON 与 Web WakeLock 防息屏保护，关闭弹窗/切页绝不重置任务，且每完成一个阶段/批次自动保存 localStorage 断点，即使系统杀后台也能一键「♻️ 断点续传」接着完成",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.6/lookatstudy-mobile-v0.5.6-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.6/lookatstudy-mobile-v0.5.6-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.6/lookatstudy-mobile-v0.5.6-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 3（ghproxy.net）",
-      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
+      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.6/lookatstudy-mobile-v0.5.6-release.apk"
     }
   ],
   "extraDownloadUrl": ""
