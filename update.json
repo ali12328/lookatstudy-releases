@@ -1,22 +1,22 @@
 {
-  "version": "0.5.3",
-  "versionCode": 14,
+  "version": "0.5.4",
+  "versionCode": 15,
   "releasedAt": "2026-12-02",
-  "apkName": "lookatstudy-mobile-v0.5.3-release.apk",
-  "notes": "1. 打通微信/QQ「用其他应用打开 / 分享到 LookatStudy」原生通道：在微信里点开老师发的 Word (.docx) / PDF / JSON / TXT 文件，点右上角 ··· → 用其他应用打开 → 选 LookatStudy，免翻隐藏文件夹直接弹出拆卷导入\n2. 离线 Word (.docx) + PDF + 剪贴板粘贴全能解析：保留段落/表格/上下标化学式与内嵌附图，支持「🤖 AI 智能整理真题卷 + 母题图谱（自动修复老版 MathType 公式并补齐详解）」与「⚡ 0-Token 本地速拆」双模式\n3. 云端题库广场新增第 24 门精品题库《无机化学期末 · 核心母题与复习全卷（10 大母题 + 2 套精编卷含全解）》",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.3/lookatstudy-mobile-v0.5.3-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.4-release.apk",
+  "notes": "1. 首页「学习」全新升级双书架（📚 我的课程 | 🗂️ 我的题库），保留清爽 4 Tab 底部导航，课程与题库彻底分舱收纳、互不杂乱\n2. 题库书架按学科文件夹自动归档（核心母题图谱与模拟卷前置显示 + C-Eval 开源真题弹药库独立折叠收纳），课程卡片自动显示「🗂️ 关联题库」直达胶囊\n3. 彻底打通「题库 → 导师讲题」闭环：首页题库文件夹、母题图谱卡片与模拟考场每道题均支持一键「🎓 导师精讲这题」，自动携带原题、作答与参考解析唤起当前角色卡分步讲透\n4. 考场试卷库新增学科分组筛选条，并支持从首页双书架直达指定学科母题图谱",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.3/lookatstudy-mobile-v0.5.3-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.3/lookatstudy-mobile-v0.5.3-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 3（ghproxy.net）",
-      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.3/lookatstudy-mobile-v0.5.3-release.apk"
+      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
     }
   ],
   "extraDownloadUrl": ""
