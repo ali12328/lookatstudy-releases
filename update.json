@@ -1,0 +1,23 @@
+{
+  "version": "0.4.3",
+  "versionCode": 10,
+  "releasedAt": "2026-12-02",
+  "apkName": "lookatstudy-mobile-v0.4.3-release.apk",
+  "notes": "1. 修复无法检查更新的问题：内置更新通道正式切换至独立公开分发仓库（ali12328/lookatstudy-releases），源码保持私密同时国内免梯子直连检测与下载全链路打通\n2. 全新现代化「AI 模型供应商底部抽屉选择器」：全面替换导师页、全屏角色总控、科研工作台、真题模拟考场、造课弹窗、课文生成与设置页中的所有老旧原生下拉框，支持品牌徽标识别、原地 ⚡测速 与搜索过滤\n3. 造课弹窗导师切换升级为带头像横向胶囊；修复设置页「检查更新」按钮窄屏折行问题",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.4.3/lookatstudy-mobile-v0.4.3-release.apk",
+  "cnMirrors": [
+    {
+      "label": "🚀 国内加速线路 1（gh-proxy）",
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.4.3/lookatstudy-mobile-v0.4.3-release.apk"
+    },
+    {
+      "label": "⚡ 国内加速线路 2（ghfast）",
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.4.3/lookatstudy-mobile-v0.4.3-release.apk"
+    },
+    {
+      "label": "⚡ 国内加速线路 3（ghproxy.net）",
+      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.4.3/lookatstudy-mobile-v0.4.3-release.apk"
+    }
+  ],
+  "extraDownloadUrl": ""
+}
