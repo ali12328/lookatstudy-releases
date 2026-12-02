@@ -1,22 +1,22 @@
 {
-  "version": "0.5.7",
-  "versionCode": 18,
-  "releasedAt": "2026-12-02",
-  "apkName": "lookatstudy-mobile-v0.5.7-release.apk",
-  "notes": "1. AI 拆卷引擎提速 3~5 倍：将大块串行拆分为小批 3 路并发极速精编，每批 4~6 题精炼出题，按原卷顺序自动重排去重\n2. 彻底根治思考型大模型（如 Gemini Thinking / R1）输出几万字卡死 15 分钟：新增 max_tokens 上限 + 思考字数超 20000 字 / 105 秒自动熔断并切换极速模式重试，进度 HUD 清晰区分「🧠 思考字数」与「✍️ 正文字数」\n3. 同步包含电脑宽屏双栏学习舱（左题右讲 + 同屏白板 + Ctrl+V 贴图 + 可拖拽分栏 + 浅/深色自适应顶栏）与 Notion @AI 反套娃修复",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.7/lookatstudy-mobile-v0.5.7-release.apk",
+  "version": "0.5.8",
+  "versionCode": 19,
+  "releasedAt": "2026-12-03",
+  "apkName": "lookatstudy-mobile-v0.5.8-release.apk",
+  "notes": "1. 彻底根治整理题库反复触发断点：移除导致思考型大模型（如 gemini-4-neon）正文 JSON 被腰斩的 max_tokens=4096 限制，并默认启用 reasoning_effort=low（实测单批从 37 秒降到 5.8 秒、提速 6 倍、思考 token 下降 92%，不支持该参数的接口自动无痛降级）\n2. 新增截断 JSON 抢救解析器（parseQuestionsWithSalvage）：即使极端情况下尾题被截断也能无损救出前序全部题目，不再整批报错中断\n3. 调整为 2 路稳态并发，兼顾提速与避免第三方中转站并发 429 限流",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.7/lookatstudy-mobile-v0.5.7-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.7/lookatstudy-mobile-v0.5.7-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 3（ghproxy.net）",
-      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.7/lookatstudy-mobile-v0.5.7-release.apk"
+      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
     }
   ],
   "extraDownloadUrl": ""
