@@ -1,0 +1,608 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "inorganic_chemistry_v1",
+  "title": "无机化学期末 · 核心母题与复习全卷（陈静2026精编版）",
+  "subject": "无机化学",
+  "version": "1.0",
+  "updatedAt": "2026-12-02",
+  "description": "根据高校《无机化学》期末复习 Word 原卷 100% 精编：含全套 LaTeX 公式修复、附图 5 大氧化还原方程式 + 12 组配平、热力学/酸碱 pH/电化学/Latimer 图/分步沉淀/杂化构型/8 大简答 + 第二套期末测验卷详解，配套 10 大 🟢🟡🔴 母题通关图谱！",
+  "tags": [
+    "无机化学",
+    "期末复习",
+    "热力学",
+    "电化学",
+    "分步沉淀",
+    "氧化还原配平",
+    "杂化轨道"
+  ],
+  "blueprint": {
+    "id": "inorganic_chemistry_v1_bp",
+    "title": "无机化学期末 · 10 大母题通关图谱",
+    "subject": "无机化学",
+    "sourceNote": "由《复习题-陈静-2026》完整精编，已补全 MathType 丢失公式与全部计算步骤",
+    "archetypes": [
+      {
+        "id": "inorg_arch_1",
+        "title": "热力学 ΔrHm⊖ / ΔrSm⊖ 与自发转向温度计算",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 12,
+        "signals": [
+          "给定 ΔfHm⊖ 与 Sm⊖ 数据表",
+          "判断某温度能否自发",
+          "求反应开始自发的转向温度"
+        ],
+        "templateSteps": [
+          "生成物之和减反应物之和，分别算出 ΔrHm⊖ (kJ·mol⁻¹) 与 ΔrSm⊖ (J·mol⁻¹·K⁻¹)",
+          "把 ΔrSm⊖ 除以 1000 统一成 kJ·mol⁻¹·K⁻¹，温度摄氏度加 273.15 换算成开尔文 K",
+          "套用 ΔrGm⊖ ≈ ΔrHm⊖ - T·ΔrSm⊖ 判正负（<0 自发）；令 ΔrGm⊖ = 0 求转向温度 T = ΔrHm⊖ / ΔrSm⊖"
+        ],
+        "pitfalls": [
+          "最致命错因：忘了把 ΔrSm⊖ 从 J 换成 kJ（差 1000 倍！）",
+          "温度忘了加 273.15 或最终答摄氏度时忘了减 273.15"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q1",
+            "label": "复习卷第 1 题",
+            "prompt": "根据热力学近似计算，针对氯化铵的升华分解反应：$\\mathrm{NH_4Cl(s)} = \\mathrm{NH_3(g)} + \\mathrm{HCl(g)}$。\n已知 $25^\\circ\\text{C},\\ 100\\ \\text{kPa}$ 下热力学数据：\n- $\\Delta_f H_m^{\\ominus}\\ (\\text{kJ}\\cdot\\text{mol}^{-1})$：$\\mathrm{NH_4Cl(s)}=-314.4$，$\\mathrm{NH_3(g)}=-46.1$，$\\mathrm{HCl(g)}=-92.3$\n- $S_m^{\\ominus}\\ (\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1})$：$\\mathrm{NH_4Cl(s)}=94.56$，$\\mathrm{NH_3(g)}=192.34$，$\\mathrm{HCl(g)}=186.82$\n\n(1) 判断该反应在 $100^\\circ\\text{C}$ 时能否自发进行？\n(2) 判断该反应在多少摄氏度以上能自发进行？"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q3",
+            "label": "测验卷第 3 题",
+            "prompt": "已知 $298.15\\ \\text{K},\\ 100\\ \\text{kPa}$ 下，反应 $\\mathrm{N_2(g)} + 2\\mathrm{O_2(g)} = 2\\mathrm{NO_2(g)}$ 的 $\\Delta_r H_m^{\\ominus} = 66.36\\ \\text{kJ}\\cdot\\text{mol}^{-1}$，则 $\\mathrm{NO_2(g)}$ 的标准摩尔生成焓 $\\Delta_f H_m^{\\ominus}$ 为（      ）。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_2",
+        "title": "弱酸/弱碱、强碱弱酸盐水解与缓冲溶液 pH 计算",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "给 Ka⊖ / Kb⊖ 求混合溶液 pH",
+          "等体积中和 / 过量混合",
+          "配制指定 pH 缓冲溶液求浓度比"
+        ],
+        "templateSteps": [
+          "先算混合后瞬间浓度（等体积混合浓度减半！）并判断恰好完全中和还是过量",
+          "纯弱酸/弱碱用 c(H⁺)=√(c·Ka⊖)；恰好中和成强碱弱酸盐用水解式 c(OH⁻)=√(c·Kw⊖/Ka⊖)",
+          "若弱酸+共轭碱共存，直接套 Henderson-Hasselbalch 缓冲公式 pH = pKa⊖ - lg(c酸/c盐)"
+        ],
+        "pitfalls": [
+          "混合溶液忘记总体积变成 V1+V2 导致浓度算大一倍",
+          "碱性缓冲体系算出的是 pOH，最后务必用 14 - pOH 换算成 pH！"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q2",
+            "label": "复习卷第 2 题",
+            "prompt": "计算下列溶液的 $\\text{pH}$ 值（已知 $K_b^{\\ominus}(\\mathrm{NH_3}) = 1.8\\times 10^{-5}$，$K_a^{\\ominus}(\\mathrm{HAc}) = 1.8\\times 10^{-5}$）：\n(1) $50\\ \\text{mL}\\ 0.20\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NaOH}$ 和 $50\\ \\text{mL}\\ 0.20\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HAc}$ 的混合溶液；\n(2) $50\\ \\text{mL}\\ 0.40\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NH_3\\cdot H_2O}$ 和 $50\\ \\text{mL}\\ 0.10\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HCl}$ 的混合溶液；\n(3) $0.10\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HAc}$ 溶液。"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q6",
+            "label": "测验卷第 6 题",
+            "prompt": "等体积的 $0.2\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HOAc}$ 和 $0.1\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NaOH}$ 混合后：\n(1) 溶液的 $\\text{pH}$ 值是多少？\n(2) 若配制 $1.0\\ \\text{L}\\ \\text{pH} = 3.74$ 的缓冲溶液，问 $\\mathrm{HOAc}$ 和 $\\mathrm{NaOAc}$ 两种溶液的浓度比 $c(\\mathrm{HOAc}):c(\\mathrm{NaOAc})$ 应为多少？\n（已知 $K_a^{\\ominus}(\\mathrm{HOAc}) = 1.8\\times 10^{-5}$）"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_3",
+        "title": "原电池电动势 E、能斯特方程、ΔrGm 与平衡常数 K⊖",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "给两个 φ⊖ 与电池符号",
+          "求 E⊖ / ΔrGm⊖ / E / ΔrGm / K⊖",
+          "判断离子能否共存或氧化还原强弱"
+        ],
+        "templateSteps": [
+          "高电势作正极（得电子还原），低电势作负极（失电子氧化），E⊖ = φ⊖(+) - φ⊖(-)",
+          "非标态用能斯特方程 E = E⊖ - (0.0592/z)·lg Q（Q 只写溶液离子与气体，不写纯固体！）",
+          "用 ΔrGm = -zFE（F=96485 C·mol⁻¹，结果除 1000 变 kJ）与 lg K⊖ = zE⊖ / 0.0592 求解"
+        ],
+        "pitfalls": [
+          "z 取反应总转移电子数（如 2Fe³⁺+2I⁻ 中 z=2，不要写成 1）",
+          "判断离子共存：高电势氧化态 + 低电势还原态必反应，不能共存"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q4",
+            "label": "复习卷第 4 题",
+            "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Cd^{2+}/Cd}) = -0.40\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{Zn^{2+}/Zn}) = -0.76\\ \\text{V}$。针对原电池：\n$$\\mathrm{Zn} \\mid \\mathrm{Zn^{2+}}(0.010\\ \\text{mol}\\cdot\\text{L}^{-1}) \\parallel \\mathrm{Cd^{2+}}(0.050\\ \\text{mol}\\cdot\\text{L}^{-1}) \\mid \\mathrm{Cd}$$\n计算该电池的 $E^{\\ominus}$、$\\Delta_r G_m^{\\ominus}$、$E$ 与 $\\Delta_r G_m$，并写出电池反应式。"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q5",
+            "label": "复习卷第 5 题",
+            "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = 0.770\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{I_2/I^-}) = 0.535\\ \\text{V}$，组成标准原电池。\n(1) 求该电池的标准电动势 $E^{\\ominus}$；\n(2) 分别写出正、负极电极反应和总电池反应；\n(3) 计算反应的 $\\Delta_r G_m^{\\ominus}$ 与平衡常数 $K^{\\ominus}$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_4",
+        "title": "元素电势图（Latimer 图）求未知电势与歧化判断",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 10,
+        "signals": [
+          "元素电势图 / 跨步电势",
+          "已知 Fe³⁺/Fe²⁺ 与 Fe³⁺/Fe 求 Fe²⁺/Fe",
+          "判断哪些物种能发生歧化"
+        ],
+        "templateSteps": [
+          "标出每个物种中心元素的氧化数，算出各步转移电子数 n1、n2 与总电子数 n总 = n1 + n2",
+          "利用 ΔG⊖ 加和性列线性方程：n总·φ⊖总 = n1·φ⊖1 + n2·φ⊖2，解出未知 φ⊖",
+          "歧化口诀「右 > 左，就歧化」：比较中间物种右侧 φ⊖ 与左侧 φ⊖，写出并配平歧化反应"
+        ],
+        "pitfalls": [
+          "电势不能直接相加减，必须乘各自转移电子数后再加和！",
+          "溴的 BrO3⁻(+5)→HBrO(+1)→Br2(0) 电子数是 4 和 1，别数错成 5 和 1"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q6",
+            "label": "复习卷第 6 题",
+            "prompt": "已知酸性条件下的溴元素电势图（Latimer 图）：\n$$\\mathrm{BrO_3^-} \\xrightarrow{\\varphi_1^{\\ominus}} \\mathrm{HBrO} \\xrightarrow{1.59\\ \\text{V}} \\mathrm{Br_2} \\xrightarrow{1.07\\ \\text{V}} \\mathrm{Br^-}$$\n且已知跨步电势 $\\varphi^{\\ominus}(\\mathrm{BrO_3^-/Br_2}) = 1.51\\ \\text{V}$。\n(1) 计算 $\\varphi^{\\ominus}(\\mathrm{BrO_3^-/HBrO})$；\n(2) 指出标准状态下能够发生歧化的物种，并写出歧化反应方程式。"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q1",
+            "label": "测验卷第 1 题",
+            "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe}) = -0.04\\ \\text{V}$，则 $\\varphi^{\\ominus}(\\mathrm{Fe^{2+}/Fe})$ 的值为（      ）。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_5",
+        "title": "溶度积 Ksp⊖、纯水溶解度与同离子效应",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 10,
+        "signals": [
+          "已知 Ksp⊖ 求水中溶解度",
+          "求在含同离子强电解质溶液中的溶解度"
+        ],
+        "templateSteps": [
+          "写出难溶盐解离平衡 AmBn(s) ⇌ m A + n B，纯水中设溶解度 S，代入 Ksp⊖ = (mS)^m·(nS)^n",
+          "AB2 型（如 PbI2）直接记 Ksp⊖ = 4S³ → S = (Ksp⊖/4)^(1/3)",
+          "同离子溶液中把共同离子浓度近似取外加强电解质浓度（如 2y+0.01 ≈ 0.01），一步解出新溶解度 y"
+        ],
+        "pitfalls": [
+          "AB2 型漏掉系数 2 的平方（错写成 S³ 而不是 4S³）",
+          "同离子溶液里别忘了把近似条件 (c外 ≫ y) 写清"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q9",
+            "label": "测验卷第 9 题",
+            "prompt": "已知 $25^\\circ\\text{C}$ 时，$\\mathrm{PbI_2}$ 的溶度积 $K_{sp}^{\\ominus} = 8.4\\times 10^{-9}$，试求：\n(1) $\\mathrm{PbI_2}$ 在纯水中的溶解度 $S$（$\\text{mol}\\cdot\\text{L}^{-1}$）；\n(2) $\\mathrm{PbI_2}$ 在 $0.01\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{KI}$ 溶液中的溶解度。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_6",
+        "title": "分步沉淀顺序、沉淀百分比与控制 pH 分离金属离子",
+        "tier": "tier2",
+        "frequency": 9,
+        "estScore": 14,
+        "signals": [
+          "混合溶液滴加沉淀剂谁先沉淀",
+          "第二种离子开始沉淀时第一种沉淀百分之几",
+          "分离 Fe³⁺/Mg²⁺ 控制 pH 范围"
+        ],
+        "templateSteps": [
+          "分别算出两种离子「开始沉淀」所需的共同沉淀剂浓度 c(Ag⁺) / c(OH⁻)，越小越先沉淀！",
+          "沉淀完全判据：残留金属离子浓度 ≤ 1.0×10⁻⁵ mol·L⁻¹，反推出对应的沉淀剂浓度",
+          "沉淀百分比 = (c初 - c残)/c初 × 100%；分离 pH 范围 = [第一种完全沉淀 pH，第二种开始沉淀 pH]"
+        ],
+        "pitfalls": [
+          "不同类型沉淀（如 AgCl 与 Ag2CrO4）绝不能直接比 Ksp⊖ 大小，必须算所需 c(Ag⁺)！",
+          "沉淀完全后算另一种离子浓度时，别漏掉开方/立方根"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q7",
+            "label": "复习卷第 7 题",
+            "prompt": "若在含有 $2.0\\times 10^{-3}\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{CrO_4^{2-}}$ 和 $1.0\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{Cl^-}$ 的混合溶液中逐滴加入 $\\mathrm{AgNO_3}$ 溶液（忽略体积变化），问当第二种离子开始沉淀时，第一种离子已沉淀的百分比是多少？\n（已知 $K_{sp}^{\\ominus}(\\mathrm{Ag_2CrO_4}) = 1.2\\times 10^{-12}$，$K_{sp}^{\\ominus}(\\mathrm{AgCl}) = 1.6\\times 10^{-10}$）"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q7",
+            "label": "测验卷第 7 题",
+            "prompt": "溶液中 $\\mathrm{Fe^{3+}}$ 和 $\\mathrm{Mg^{2+}}$ 的浓度均为 $0.01\\ \\text{mol}\\cdot\\text{L}^{-1}$，欲通过生成氢氧化物沉淀使二者分离：\n(1) 哪种离子先被沉淀？\n(2) 若用沉淀分离法分离这两种离子，溶液的 $\\text{pH}$ 值应控制在什么范围？\n（已知 $K_{sp}^{\\ominus}[\\mathrm{Fe(OH)_3}] = 2.79\\times 10^{-39}$，$K_{sp}^{\\ominus}[\\mathrm{Mg(OH)_2}] = 5.61\\times 10^{-12}$）"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_7",
+        "title": "由电极电势推算难溶盐溶度积 Ksp⊖（电化学×沉淀综合）",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 10,
+        "signals": [
+          "已知 Ag+/Ag 与 AgCl/Ag 电势求 Ksp⊖",
+          "已知 Cu2+/Cu、Cu+/Cu、Cu2+,Br-/CuBr 求 Ksp⊖"
+        ],
+        "templateSteps": [
+          "若缺中间价态电对（如 Cu²⁺/Cu⁺），先用 ΔG⊖ 加和性算出它",
+          "把目标溶解反应 MX(s) = M⁺ + X⁻ 拆成两个已知半反应之差，算 E⊖ = φ⊖正 - φ⊖负（通常为负值）",
+          "直接套 lg Ksp⊖ = zE⊖ / 0.0592（单电子体系 AgCl 直接 φ⊖(AgCl/Ag) = φ⊖(Ag⁺/Ag) + 0.0592 lg Ksp⊖）"
+        ],
+        "pitfalls": [
+          "正负极相减顺序反了导致 lg Ksp⊖ 变成正数（难溶盐 Ksp⊖ 一定远小于 1，lg Ksp⊖ 必为负！）"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q3",
+            "label": "复习卷第 3 题",
+            "prompt": "已知标准电极电势：\n- $\\mathrm{Cu^{2+}} + 2e^- = \\mathrm{Cu},\\quad \\varphi^{\\ominus} = 0.34\\ \\text{V}$\n- $\\mathrm{Cu^+} + e^- = \\mathrm{Cu},\\quad \\varphi^{\\ominus} = 0.52\\ \\text{V}$\n- $\\mathrm{Cu^{2+}} + \\mathrm{Br^-} + e^- = \\mathrm{CuBr(s)},\\quad \\varphi^{\\ominus} = 0.64\\ \\text{V}$\n\n求 $\\mathrm{CuBr}$ 的标准溶度积 $K_{sp}^{\\ominus}$。"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p2",
+            "questionId": "inorg_chem_chenjing_p2_q8",
+            "label": "测验卷第 8 题",
+            "prompt": "已知反应 $\\mathrm{Ag^+} + e^- = \\mathrm{Ag}$ 和 $\\mathrm{AgCl} + e^- = \\mathrm{Ag} + \\mathrm{Cl^-}$ 的标准电极电势分别为 $0.799\\ \\text{V}$ 和 $0.2221\\ \\text{V}$，计算 $\\mathrm{AgCl}$ 的标准溶度积 $K_{sp}^{\\ominus}(\\mathrm{AgCl})$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_8",
+        "title": "高频氧化还原反应方程式补全与配平（酸/中/碱介质）",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 15,
+        "signals": [
+          "MnO4⁻ / Cr2O7²⁻ / H2O2 / SnCl2 / HNO3 / CuSO4+KI",
+          "配平并写出完整产物"
+        ],
+        "templateSteps": [
+          "牢记介质产物铁律：MnO4⁻ 在酸→Mn²⁺、中→MnO2↓、碱→MnO4²⁻；Cr(III) 碱性+H2O2→CrO4²⁻",
+          "用氧化数升降法配平氧化剂与还原剂系数",
+          "按电荷守恒补 H⁺（酸性）或 OH⁻（碱性），最后按 H/O 原子守恒补 H2O 并复核氧原子数"
+        ],
+        "pitfalls": [
+          "SnCl2 + HgCl2 适量生成白色 Hg2Cl2↓，过量进一步还原为黑色金属 Hg↓",
+          "Cu²⁺ + I⁻ 发生氧化还原生成 Cu2I2↓ + I2，不是简单复分解！"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q10",
+            "label": "复习卷第 10 题（12组全集）",
+            "prompt": "完成并配平下列无机化学高频氧化还原反应方程式（含原 Word 附图中 5 道核心方程式 + 经典变式）：\n(1) $\\mathrm{MnO_4^-} + \\mathrm{SO_3^{2-}} + \\mathrm{H^+} \\to$\n(2) $\\mathrm{Cr_2O_7^{2-}} + \\mathrm{H_2S} + \\mathrm{H^+} \\to$\n(3) $\\mathrm{Cu} + \\mathrm{H_2SO_4(\\text{浓})} \\to$\n(4) $\\mathrm{H_2O_2} + \\mathrm{I^-} + \\mathrm{H^+} \\to$\n(5) $\\mathrm{SnCl_2(\\text{适量})} + \\mathrm{HgCl_2} \\to$\n(6) $\\mathrm{MnO_4^-} + \\mathrm{SO_3^{2-}} + \\mathrm{H_2O} \\to \\mathrm{MnO_2}\\downarrow + \\dots$（中性介质）\n(7) $\\mathrm{MnO_4^-(\\text{碱性})} + \\mathrm{SO_3^{2-}} + \\mathrm{OH^-} \\to$\n(8) $\\mathrm{Cr(OH)_4^-} + \\mathrm{H_2O_2} + \\mathrm{OH^-} \\to \\mathrm{CrO_4^{2-}} + \\dots$\n(9) $\\mathrm{Cr_2O_7^{2-}} + \\mathrm{Fe^{2+}} + \\mathrm{H^+} \\to$\n(10) $\\mathrm{Zn} + \\mathrm{HNO_3(\\text{稀})} \\to \\mathrm{N_2O}\\uparrow + \\dots$\n(11) $\\mathrm{CuSO_4} + \\mathrm{KI} \\to \\mathrm{Cu_2I_2}\\downarrow + \\dots$\n(12) $\\mathrm{S_2O_3^{2-}} + \\mathrm{I_2} \\to$；$\\mathrm{H_2S} + \\mathrm{H_2SO_3} \\to \\mathrm{S}\\downarrow + \\dots$；$\\mathrm{PbS} + \\mathrm{H_2O_2} \\to \\mathrm{PbSO_4} + \\dots$"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_9",
+        "title": "杂化轨道、VSEPR 分子构型与分子间力/晶体性质",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 10,
+        "signals": [
+          "指出杂化类型与几何构型",
+          "卤化氢/SiCl4 沸点比较",
+          "金刚石与石墨导电性差异"
+        ],
+        "templateSteps": [
+          "算价层电子对数 VP = (中心价电子 + 配体提供电子)/2：VP=2→sp 直线，VP=3→sp² 三角，VP=4→sp³ 四面体",
+          "扣除孤对电子数得实际几何构型（H2O 两对孤电子→V型，NH3 一对孤电子→三角锥）",
+          "沸点/熔点比较顺序：原子晶体/离子晶体 > 氢键分子（HF/H2O/NH3） > 相对分子质量大（色散力主导）"
+        ],
+        "pitfalls": [
+          "把「电子对构型」和「分子几何构型」混为一谈（H2O 是不等性 sp³，分子构型是 V 型而非四面体）"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q9",
+            "label": "复习卷第 9 题",
+            "prompt": "填空：\n(1) 晶体与非晶体相比具有如下特征：① 有一定的几何外形；② ___________；③ 各向异性。\n(2) 在氢卤酸 $\\mathrm{HF、HCl、HBr、HI}$ 中，水溶液酸性最弱的是 ___________；$\\mathrm{HCl、HBr、HI}$ 的熔沸点依次 ___________；氢卤酸的钠盐 $\\mathrm{NaF、NaCl、NaBr、NaI}$ 中，固体熔点最高的是 ___________。"
+          },
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q11",
+            "label": "复习卷第 11 题",
+            "prompt": "分别指出下列分子中中心原子的杂化轨道类型及分子的几何构型：\n$\\mathrm{CH_4}$、$\\mathrm{H_2O}$、$\\mathrm{NH_3}$、$\\mathrm{BF_3}$、$\\mathrm{CO_2}$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "inorg_arch_10",
+        "title": "元素化学实验配制与机理简答（SnCl2 / 王水溶金 / H2O2）",
+        "tier": "tier3",
+        "frequency": 7,
+        "estScore": 10,
+        "signals": [
+          "配制 SnCl2 溶液",
+          "王水溶金原理",
+          "废铁屑制硫酸铁铵选氧化剂",
+          "H2O2 为何是洁净试剂"
+        ],
+        "templateSteps": [
+          "答题紧扣「双因素」：配 SnCl2 = 浓盐酸抑水解 + 锡粒防氧化；王水溶金 = HNO3 氧化 + Cl⁻ 配位降电势",
+          "涉及原理必附核心反应方程式（如 Au + HNO3 + 4HCl = H[AuCl4] + NO↑ + 2H2O）",
+          "绿色化学/除杂题围绕「产物为 H2O / O2、不引入杂质离子、无有毒气体」踩点作答"
+        ],
+        "pitfalls": [
+          "配制 SnCl2 只答加盐酸忘了加锡粒（扣一半步骤分！）",
+          "王水溶金误以为「王水氧化性比硝酸强」——本质是 Cl⁻ 配位降低了 Au³⁺/Au 的电势！"
+        ],
+        "samples": [
+          {
+            "paperId": "inorg_chem_chenjing_p1",
+            "questionId": "inorg_chem_chenjing_p1_q12",
+            "label": "复习卷第 12 题（8问全集）",
+            "prompt": "简答下列期末高频概念与实验原理题（8 小题核心踩分点）：\n(1) 如何用 $\\mathrm{SnCl_2}$ 固体配制澄清稳定的 $\\mathrm{SnCl_2}$ 溶液？\n(2) 欲从废铁屑制取硫酸铁铵复盐 $[\\mathrm{NH_4Fe(SO_4)_2\\cdot 12H_2O}]$，氧化剂 $\\mathrm{H_2O_2}$、$\\mathrm{HNO_3}$、$\\mathrm{(NH_4)_2S_2O_8}$ 选哪种最合适？为什么？\n(3) 金刚石和石墨同为碳的同素异形体，为什么金刚石不导电而石墨是良导体？\n(4) $\\mathrm{SiCl_4}$ 沸点（$57.6^\\circ\\text{C}$）高于 $\\mathrm{SiH_3Cl}$（$-30.4^\\circ\\text{C}$），从分子间力解释原因。\n(5) $\\mathrm{Au}$ 不溶于 $\\mathrm{HNO_3}$ 但能溶于王水，说明原因并写出反应方程式。\n(6) 为什么说 $\\mathrm{H_2O_2}$ 是一种「洁净」试剂？\n(7) 简述卤化氢（$\\mathrm{HF\\sim HI}$）熔沸点变化规律及原因。\n(8) 以铜锌原电池为例写出电池符号与反应式并简述原理。"
+          }
+        ],
+        "mastered": false
+      }
+    ],
+    "createdAt": "2026-12-02T10:50:23.821Z",
+    "updatedAt": "2026-12-02T10:50:23.821Z"
+  },
+  "papers": [
+    {
+      "id": "inorg_chem_chenjing_p1",
+      "title": "无机化学期末复习题（全套计算·配平·简答精编）",
+      "subject": "无机化学",
+      "totalPoints": 125,
+      "timeLimitMin": 120,
+      "questions": [
+        {
+          "id": "inorg_chem_chenjing_p1_q1",
+          "number": "1",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "热力学自发方向与转向温度",
+          "prompt": "根据热力学近似计算，针对氯化铵的升华分解反应：$\\mathrm{NH_4Cl(s)} = \\mathrm{NH_3(g)} + \\mathrm{HCl(g)}$。\n已知 $25^\\circ\\text{C},\\ 100\\ \\text{kPa}$ 下热力学数据：\n- $\\Delta_f H_m^{\\ominus}\\ (\\text{kJ}\\cdot\\text{mol}^{-1})$：$\\mathrm{NH_4Cl(s)}=-314.4$，$\\mathrm{NH_3(g)}=-46.1$，$\\mathrm{HCl(g)}=-92.3$\n- $S_m^{\\ominus}\\ (\\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1})$：$\\mathrm{NH_4Cl(s)}=94.56$，$\\mathrm{NH_3(g)}=192.34$，$\\mathrm{HCl(g)}=186.82$\n\n(1) 判断该反应在 $100^\\circ\\text{C}$ 时能否自发进行？\n(2) 判断该反应在多少摄氏度以上能自发进行？",
+          "correctAnswer": "(1) 不能自发进行（ΔrGm⊖ = +69.80 kJ·mol⁻¹ > 0）；(2) T > 618.4 K（约 345.3℃）时自发",
+          "referenceSolution": "1. 计算标准摩尔反应焓变与熵变：\n$$\\Delta_r H_m^{\\ominus} = (-46.1) + (-92.3) - (-314.4) = +176.0\\ \\text{kJ}\\cdot\\text{mol}^{-1}$$\n$$\\Delta_r S_m^{\\ominus} = 192.34 + 186.82 - 94.56 = +284.60\\ \\text{J}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1} = 0.2846\\ \\text{kJ}\\cdot\\text{mol}^{-1}\\cdot\\text{K}^{-1}$$\n2. $100^\\circ\\text{C} = 373.15\\ \\text{K}$ 时：\n$$\\Delta_r G_m^{\\ominus}(373.15\\ \\text{K}) \\approx 176.0 - 373.15 \\times 0.2846 = +69.80\\ \\text{kJ}\\cdot\\text{mol}^{-1} > 0$$\n故 $100^\\circ\\text{C}$ 时**不能自发进行**。\n3. 令 $\\Delta_r G_m^{\\ominus} < 0$，得转向温度：\n$$T > \\frac{\\Delta_r H_m^{\\ominus}}{\\Delta_r S_m^{\\ominus}} = \\frac{176.0}{0.2846} = 618.41\\ \\text{K} \\approx 345.3^\\circ\\text{C}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q2",
+          "number": "2",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "酸碱平衡与缓冲溶液pH",
+          "prompt": "计算下列溶液的 $\\text{pH}$ 值（已知 $K_b^{\\ominus}(\\mathrm{NH_3}) = 1.8\\times 10^{-5}$，$K_a^{\\ominus}(\\mathrm{HAc}) = 1.8\\times 10^{-5}$）：\n(1) $50\\ \\text{mL}\\ 0.20\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NaOH}$ 和 $50\\ \\text{mL}\\ 0.20\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HAc}$ 的混合溶液；\n(2) $50\\ \\text{mL}\\ 0.40\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NH_3\\cdot H_2O}$ 和 $50\\ \\text{mL}\\ 0.10\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HCl}$ 的混合溶液；\n(3) $0.10\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HAc}$ 溶液。",
+          "correctAnswer": "(1) pH = 8.87；(2) pH = 9.74；(3) pH = 2.87",
+          "referenceSolution": "(1) 等物质量中和生成 $0.10\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NaAc}$ 强碱弱酸盐溶液：\n$K_h^{\\ominus} = \\frac{K_w^{\\ominus}}{K_a^{\\ominus}} = \\frac{1.0\\times 10^{-14}}{1.8\\times 10^{-5}} = 5.56\\times 10^{-10}$，\n$c(\\mathrm{OH^-}) = \\sqrt{c K_h^{\\ominus}} = \\sqrt{0.10\\times 5.56\\times 10^{-10}} = 7.45\\times 10^{-6}\\ \\text{mol}\\cdot\\text{L}^{-1}$，\n$\\text{pOH} = 5.13 \\implies \\mathbf{\\text{pH} = 8.87}$。\n\n(2) 混合后体积加倍，剩余 $c(\\mathrm{NH_3}) = 0.15\\ \\text{mol}\\cdot\\text{L}^{-1}$，生成 $c(\\mathrm{NH_4^+}) = 0.05\\ \\text{mol}\\cdot\\text{L}^{-1}$，形成缓冲溶液：\n$\\text{pOH} = \\text{p}K_b^{\\ominus} - \\lg\\frac{0.15}{0.05} = 4.74 - 0.48 = 4.26 \\implies \\mathbf{\\text{pH} = 9.74}$。\n\n(3) 一元弱酸最简式（$c/K_a^{\\ominus} > 500$）：\n$c(\\mathrm{H^+}) = \\sqrt{0.10\\times 1.8\\times 10^{-5}} = 1.34\\times 10^{-3}\\ \\text{mol}\\cdot\\text{L}^{-1} \\implies \\mathbf{\\text{pH} = 2.87}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q3",
+          "number": "3",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "电极电势求溶度积Ksp",
+          "prompt": "已知标准电极电势：\n- $\\mathrm{Cu^{2+}} + 2e^- = \\mathrm{Cu},\\quad \\varphi^{\\ominus} = 0.34\\ \\text{V}$\n- $\\mathrm{Cu^+} + e^- = \\mathrm{Cu},\\quad \\varphi^{\\ominus} = 0.52\\ \\text{V}$\n- $\\mathrm{Cu^{2+}} + \\mathrm{Br^-} + e^- = \\mathrm{CuBr(s)},\\quad \\varphi^{\\ominus} = 0.64\\ \\text{V}$\n\n求 $\\mathrm{CuBr}$ 的标准溶度积 $K_{sp}^{\\ominus}$。",
+          "correctAnswer": "Ksp⊖(CuBr) = 7.8 × 10⁻⁹",
+          "referenceSolution": "1. 由电极电势加和性（$\\Delta G^{\\ominus} = -zF\\varphi^{\\ominus}$）先求 $\\varphi^{\\ominus}(\\mathrm{Cu^{2+}/Cu^+})$：\n$$2\\times 0.34 = 1\\times \\varphi^{\\ominus}(\\mathrm{Cu^{2+}/Cu^+}) + 1\\times 0.52 \\implies \\varphi^{\\ominus}(\\mathrm{Cu^{2+}/Cu^+}) = 0.16\\ \\text{V}$$\n2. 构造原电池实现溶解反应 $\\mathrm{CuBr(s)} = \\mathrm{Cu^+} + \\mathrm{Br^-}$：\n- 正极：$\\mathrm{Cu^{2+}} + e^- = \\mathrm{Cu^+}$（$0.16\\ \\text{V}$）\n- 负极：$\\mathrm{CuBr(s)} - e^- = \\mathrm{Cu^{2+}} + \\mathrm{Br^-}$（$0.64\\ \\text{V}$）\n电池电动势 $E^{\\ominus} = 0.16 - 0.64 = -0.48\\ \\text{V}$，$z=1$。\n3. $\\lg K_{sp}^{\\ominus} = \\frac{z E^{\\ominus}}{0.0592} = \\frac{-0.48}{0.0592} = -8.108 \\implies \\mathbf{K_{sp}^{\\ominus}(\\mathrm{CuBr}) = 7.8\\times 10^{-9}}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q4",
+          "number": "4",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "原电池与能斯特方程计算",
+          "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Cd^{2+}/Cd}) = -0.40\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{Zn^{2+}/Zn}) = -0.76\\ \\text{V}$。针对原电池：\n$$\\mathrm{Zn} \\mid \\mathrm{Zn^{2+}}(0.010\\ \\text{mol}\\cdot\\text{L}^{-1}) \\parallel \\mathrm{Cd^{2+}}(0.050\\ \\text{mol}\\cdot\\text{L}^{-1}) \\mid \\mathrm{Cd}$$\n计算该电池的 $E^{\\ominus}$、$\\Delta_r G_m^{\\ominus}$、$E$ 与 $\\Delta_r G_m$，并写出电池反应式。",
+          "correctAnswer": "E⊖ = 0.36 V，ΔrGm⊖ = -69.5 kJ·mol⁻¹，E = 0.381 V，ΔrGm = -73.5 kJ·mol⁻¹",
+          "referenceSolution": "1. 电池反应式（$z=2$）：$\\mathrm{Zn(s)} + \\mathrm{Cd^{2+}(aq)} = \\mathrm{Zn^{2+}(aq)} + \\mathrm{Cd(s)}$。\n2. 标准电动势与标准吉布斯自由能变：\n$$E^{\\ominus} = \\varphi^{\\ominus}_{+} - \\varphi^{\\ominus}_{-} = (-0.40) - (-0.76) = +0.36\\ \\text{V}$$\n$$\\Delta_r G_m^{\\ominus} = -zFE^{\\ominus} = -2\\times 96485\\times 0.36 = -69.47\\ \\text{kJ}\\cdot\\text{mol}^{-1}$$\n3. 非标准态用能斯特方程：\n$$E = E^{\\ominus} - \\frac{0.0592}{2}\\lg\\frac{c(\\mathrm{Zn^{2+}})}{c(\\mathrm{Cd^{2+}})} = 0.36 - 0.0296\\lg\\frac{0.010}{0.050} = 0.36 + 0.0207 = +0.381\\ \\text{V}$$\n$$\\Delta_r G_m = -2\\times 96485\\times 0.381 = -73.5\\ \\text{kJ}\\cdot\\text{mol}^{-1}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q5",
+          "number": "5",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "原电池与平衡常数K⊖",
+          "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = 0.770\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{I_2/I^-}) = 0.535\\ \\text{V}$，组成标准原电池。\n(1) 求该电池的标准电动势 $E^{\\ominus}$；\n(2) 分别写出正、负极电极反应和总电池反应；\n(3) 计算反应的 $\\Delta_r G_m^{\\ominus}$ 与平衡常数 $K^{\\ominus}$。",
+          "correctAnswer": "E⊖ = 0.235 V；ΔrGm⊖ = -45.35 kJ·mol⁻¹；K⊖ = 8.7 × 10⁷",
+          "referenceSolution": "(1) $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) > \\varphi^{\\ominus}(\\mathrm{I_2/I^-})$，故铁电对作正极：\n$E^{\\ominus} = 0.770 - 0.535 = +0.235\\ \\text{V}$。\n(2) 正极（还原）：$2\\mathrm{Fe^{3+}} + 2e^- = 2\\mathrm{Fe^{2+}}$；\n负极（氧化）：$2\\mathrm{I^-} - 2e^- = \\mathrm{I_2}$；\n电池反应：$2\\mathrm{Fe^{3+}} + 2\\mathrm{I^-} = 2\\mathrm{Fe^{2+}} + \\mathrm{I_2}$（$z=2$）。\n(3) $\\Delta_r G_m^{\\ominus} = -2\\times 96485\\times 0.235 = -45.35\\ \\text{kJ}\\cdot\\text{mol}^{-1}$；\n$\\lg K^{\\ominus} = \\frac{z E^{\\ominus}}{0.0592} = \\frac{2\\times 0.235}{0.0592} = 7.939 \\implies \\mathbf{K^{\\ominus} = 8.7\\times 10^{7}}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q6",
+          "number": "6",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "元素电势图与歧化判断",
+          "prompt": "已知酸性条件下的溴元素电势图（Latimer 图）：\n$$\\mathrm{BrO_3^-} \\xrightarrow{\\varphi_1^{\\ominus}} \\mathrm{HBrO} \\xrightarrow{1.59\\ \\text{V}} \\mathrm{Br_2} \\xrightarrow{1.07\\ \\text{V}} \\mathrm{Br^-}$$\n且已知跨步电势 $\\varphi^{\\ominus}(\\mathrm{BrO_3^-/Br_2}) = 1.51\\ \\text{V}$。\n(1) 计算 $\\varphi^{\\ominus}(\\mathrm{BrO_3^-/HBrO})$；\n(2) 指出标准状态下能够发生歧化的物种，并写出歧化反应方程式。",
+          "correctAnswer": "(1) φ⊖(BrO3⁻/HBrO) = 1.49 V；(2) HBrO 歧化：5 HBrO = BrO3⁻ + 2 Br2 + H⁺ + 2 H2O",
+          "referenceSolution": "(1) $\\mathrm{BrO_3^-}(+5) \\to \\mathrm{HBrO}(+1)$ 转移 $4e^-$，$\\mathrm{HBrO}(+1) \\to \\mathrm{Br_2}(0)$ 转移 $1e^-$，总转移 $5e^-$：\n$$5\\times 1.51 = 4\\varphi_1^{\\ominus} + 1\\times 1.59 \\implies \\varphi^{\\ominus}(\\mathrm{BrO_3^-/HBrO}) = \\frac{7.55 - 1.59}{4} = \\mathbf{1.49\\ \\text{V}}$$\n(2) 判据「**右 > 左，则歧化**」：对 $\\mathrm{HBrO}$，有 $\\varphi_{\\text{右}}^{\\ominus}(1.59\\ \\text{V}) > \\varphi_{\\text{左}}^{\\ominus}(1.49\\ \\text{V})$，故 $\\mathrm{HBrO}$ 发生歧化；对 $\\mathrm{Br_2}$，$1.07 < 1.59$ 不能歧化。\n歧化方程式：$5\\mathrm{HBrO} = \\mathrm{BrO_3^-} + 2\\mathrm{Br_2} + \\mathrm{H^+} + 2\\mathrm{H_2O}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q7",
+          "number": "7",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "分步沉淀与沉淀百分比",
+          "prompt": "若在含有 $2.0\\times 10^{-3}\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{CrO_4^{2-}}$ 和 $1.0\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{Cl^-}$ 的混合溶液中逐滴加入 $\\mathrm{AgNO_3}$ 溶液（忽略体积变化），问当第二种离子开始沉淀时，第一种离子已沉淀的百分比是多少？\n（已知 $K_{sp}^{\\ominus}(\\mathrm{Ag_2CrO_4}) = 1.2\\times 10^{-12}$，$K_{sp}^{\\ominus}(\\mathrm{AgCl}) = 1.6\\times 10^{-10}$）",
+          "correctAnswer": "AgCl 先沉淀；Ag2CrO4 开始沉淀时 Cl⁻ 已沉淀 34.7%",
+          "referenceSolution": "1. 比较各自开始沉淀所需 $c(\\mathrm{Ag^+})$：\n- $\\mathrm{AgCl}$：$c_1(\\mathrm{Ag^+}) = \\frac{1.6\\times 10^{-10}}{1.0\\times 10^{-5}} = 1.6\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$\n- $\\mathrm{Ag_2CrO_4}$：$c_2(\\mathrm{Ag^+}) = \\sqrt{\\frac{1.2\\times 10^{-12}}{2.0\\times 10^{-3}}} = 2.45\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$\n因为 $c_1 < c_2$，故 **$\\mathrm{AgCl}$ 先沉淀**。\n2. 当 $\\mathrm{Ag_2CrO_4}$ 开始沉淀时，残留 $c(\\mathrm{Cl^-}) = \\frac{1.6\\times 10^{-10}}{2.45\\times 10^{-5}} = 6.53\\times 10^{-6}\\ \\text{mol}\\cdot\\text{L}^{-1}$。\n3. 第一种离子（$\\mathrm{Cl^-}$）沉淀百分比：\n$$\\frac{1.0\\times 10^{-5} - 6.53\\times 10^{-6}}{1.0\\times 10^{-5}} \\times 100\\% = \\mathbf{34.7\\%}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q8",
+          "number": "8",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "分步沉淀与完全沉淀判据",
+          "prompt": "某溶液含 $\\mathrm{M^{2+}}$ 和 $\\mathrm{N^{2+}}$ 离子，浓度均为 $0.50\\ \\text{mol}\\cdot\\text{L}^{-1}$。滴加 $\\mathrm{(NH_4)_2C_2O_4}$ 溶液时：\n(1) 哪种离子先沉淀？\n(2) 当第一种离子沉淀完全时（残留浓度 $\\le 1.0\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$），第二种离子沉淀了百分之几？\n（已知 $K_{sp}^{\\ominus}(\\mathrm{NC_2O_4}) = 2.6\\times 10^{-9}$，$K_{sp}^{\\ominus}(\\mathrm{MC_2O_4}) = 8.5\\times 10^{-5}$）",
+          "correctAnswer": "(1) N²⁺ 先沉淀；(2) M²⁺ 沉淀了 34.6%",
+          "referenceSolution": "(1) 同类型沉淀且初始浓度相同，$K_{sp}^{\\ominus}$ 越小越先沉淀：$K_{sp}^{\\ominus}(\\mathrm{NC_2O_4}) < K_{sp}^{\\ominus}(\\mathrm{MC_2O_4})$，故 **$\\mathrm{N^{2+}}$ 先沉淀**。\n(2) $\\mathrm{N^{2+}}$ 沉淀完全时（$c(\\mathrm{N^{2+}}) = 1.0\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$）：\n$$c(\\mathrm{C_2O_4^{2-}}) = \\frac{2.6\\times 10^{-9}}{1.0\\times 10^{-5}} = 2.6\\times 10^{-4}\\ \\text{mol}\\cdot\\text{L}^{-1}$$\n此时溶液中残留的 $c(\\mathrm{M^{2+}}) = \\frac{8.5\\times 10^{-5}}{2.6\\times 10^{-4}} = 0.327\\ \\text{mol}\\cdot\\text{L}^{-1}$。\n故 $\\mathrm{M^{2+}}$ 已沉淀的百分比为：\n$$\\frac{0.50 - 0.327}{0.50}\\times 100\\% = \\mathbf{34.6\\%}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q9",
+          "number": "9",
+          "kind": "blank",
+          "points": 6,
+          "knowledgeTag": "晶体特征与卤化氢性质递变",
+          "prompt": "填空：\n(1) 晶体与非晶体相比具有如下特征：① 有一定的几何外形；② ___________；③ 各向异性。\n(2) 在氢卤酸 $\\mathrm{HF、HCl、HBr、HI}$ 中，水溶液酸性最弱的是 ___________；$\\mathrm{HCl、HBr、HI}$ 的熔沸点依次 ___________；氢卤酸的钠盐 $\\mathrm{NaF、NaCl、NaBr、NaI}$ 中，固体熔点最高的是 ___________。",
+          "correctAnswer": "固定的熔点；HF；升高；NaF",
+          "referenceSolution": "(1) 晶体的三大宏观特征：规则几何外形、**固定的熔点**、各向异性。\n(2) $\\mathrm{HF}$ 因 $\\mathrm{H-F}$ 键能大且分子间氢键缔合，水溶液中为弱酸（其余均为强酸）；$\\mathrm{HCl \\to HBr \\to HI}$ 相对分子质量增大、色散力增强，熔沸点依次**升高**；离子晶体 $\\mathrm{NaX}$ 中 $\\mathrm{F^-}$ 半径最小、晶格能最大，故 **$\\mathrm{NaF}$** 熔点最高。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q10",
+          "number": "10",
+          "kind": "apply",
+          "points": 15,
+          "knowledgeTag": "高频氧化还原方程式配平",
+          "prompt": "完成并配平下列无机化学高频氧化还原反应方程式（含原 Word 附图中 5 道核心方程式 + 经典变式）：\n(1) $\\mathrm{MnO_4^-} + \\mathrm{SO_3^{2-}} + \\mathrm{H^+} \\to$\n(2) $\\mathrm{Cr_2O_7^{2-}} + \\mathrm{H_2S} + \\mathrm{H^+} \\to$\n(3) $\\mathrm{Cu} + \\mathrm{H_2SO_4(\\text{浓})} \\to$\n(4) $\\mathrm{H_2O_2} + \\mathrm{I^-} + \\mathrm{H^+} \\to$\n(5) $\\mathrm{SnCl_2(\\text{适量})} + \\mathrm{HgCl_2} \\to$\n(6) $\\mathrm{MnO_4^-} + \\mathrm{SO_3^{2-}} + \\mathrm{H_2O} \\to \\mathrm{MnO_2}\\downarrow + \\dots$（中性介质）\n(7) $\\mathrm{MnO_4^-(\\text{碱性})} + \\mathrm{SO_3^{2-}} + \\mathrm{OH^-} \\to$\n(8) $\\mathrm{Cr(OH)_4^-} + \\mathrm{H_2O_2} + \\mathrm{OH^-} \\to \\mathrm{CrO_4^{2-}} + \\dots$\n(9) $\\mathrm{Cr_2O_7^{2-}} + \\mathrm{Fe^{2+}} + \\mathrm{H^+} \\to$\n(10) $\\mathrm{Zn} + \\mathrm{HNO_3(\\text{稀})} \\to \\mathrm{N_2O}\\uparrow + \\dots$\n(11) $\\mathrm{CuSO_4} + \\mathrm{KI} \\to \\mathrm{Cu_2I_2}\\downarrow + \\dots$\n(12) $\\mathrm{S_2O_3^{2-}} + \\mathrm{I_2} \\to$；$\\mathrm{H_2S} + \\mathrm{H_2SO_3} \\to \\mathrm{S}\\downarrow + \\dots$；$\\mathrm{PbS} + \\mathrm{H_2O_2} \\to \\mathrm{PbSO_4} + \\dots$",
+          "correctAnswer": "详见分步配平参考答案（重点记 MnO4⁻ 在酸/中/碱三种介质产物：Mn²⁺ / MnO2 / MnO4²⁻）",
+          "referenceSolution": "1. $2\\mathrm{MnO_4^-} + 5\\mathrm{SO_3^{2-}} + 6\\mathrm{H^+} = 2\\mathrm{Mn^{2+}} + 5\\mathrm{SO_4^{2-}} + 3\\mathrm{H_2O}$\n2. $\\mathrm{Cr_2O_7^{2-}} + 3\\mathrm{H_2S} + 8\\mathrm{H^+} = 2\\mathrm{Cr^{3+}} + 3\\mathrm{S}\\downarrow + 7\\mathrm{H_2O}$\n3. $\\mathrm{Cu} + 2\\mathrm{H_2SO_4(\\text{浓})} \\xlongequal{\\Delta} \\mathrm{CuSO_4} + \\mathrm{SO_2}\\uparrow + 2\\mathrm{H_2O}$\n4. $\\mathrm{H_2O_2} + 2\\mathrm{I^-} + 2\\mathrm{H^+} = \\mathrm{I_2} + 2\\mathrm{H_2O}$\n5. $\\mathrm{SnCl_2(\\text{适量})} + 2\\mathrm{HgCl_2} = \\mathrm{Hg_2Cl_2}\\downarrow + \\mathrm{SnCl_4}$（若 $\\mathrm{SnCl_2}$ 过量则继续还原：$\\mathrm{Hg_2Cl_2} + \\mathrm{SnCl_2} = 2\\mathrm{Hg}\\downarrow + \\mathrm{SnCl_4}$）\n6. $2\\mathrm{MnO_4^-} + 3\\mathrm{SO_3^{2-}} + \\mathrm{H_2O} = 2\\mathrm{MnO_2}\\downarrow + 3\\mathrm{SO_4^{2-}} + 2\\mathrm{OH^-}$\n7. $2\\mathrm{MnO_4^-} + \\mathrm{SO_3^{2-}} + 2\\mathrm{OH^-} = 2\\mathrm{MnO_4^{2-}} + \\mathrm{SO_4^{2-}} + \\mathrm{H_2O}$\n8. $2\\mathrm{Cr(OH)_4^-} + 3\\mathrm{H_2O_2} + 2\\mathrm{OH^-} = 2\\mathrm{CrO_4^{2-}} + 8\\mathrm{H_2O}$\n9. $\\mathrm{Cr_2O_7^{2-}} + 6\\mathrm{Fe^{2+}} + 14\\mathrm{H^+} = 2\\mathrm{Cr^{3+}} + 6\\mathrm{Fe^{3+}} + 7\\mathrm{H_2O}$\n10. $4\\mathrm{Zn} + 10\\mathrm{HNO_3(\\text{稀})} = 4\\mathrm{Zn(NO_3)_2} + \\mathrm{N_2O}\\uparrow + 5\\mathrm{H_2O}$\n11. $2\\mathrm{CuSO_4} + 4\\mathrm{KI} = \\mathrm{Cu_2I_2}\\downarrow + \\mathrm{I_2} + 2\\mathrm{K_2SO_4}$\n12. $2\\mathrm{S_2O_3^{2-}} + \\mathrm{I_2} = \\mathrm{S_4O_6^{2-}} + 2\\mathrm{I^-}$；$2\\mathrm{H_2S} + \\mathrm{H_2SO_3} = 3\\mathrm{S}\\downarrow + 3\\mathrm{H_2O}$；$\\mathrm{PbS} + 4\\mathrm{H_2O_2} = \\mathrm{PbSO_4} + 4\\mathrm{H_2O}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q11",
+          "number": "11",
+          "kind": "blank",
+          "points": 8,
+          "knowledgeTag": "杂化轨道与分子几何构型",
+          "prompt": "分别指出下列分子中中心原子的杂化轨道类型及分子的几何构型：\n$\\mathrm{CH_4}$、$\\mathrm{H_2O}$、$\\mathrm{NH_3}$、$\\mathrm{BF_3}$、$\\mathrm{CO_2}$。",
+          "correctAnswer": "CH4: sp³正四面体；H2O: 不等性sp³ V型；NH3: 不等性sp³ 三角锥；BF3: sp² 平面三角形；CO2: sp 直线型",
+          "referenceSolution": "| 分子 | 中心原子价层电子对（成键+孤对） | 杂化轨道类型 | 分子几何构型 |\n| --- | --- | --- | --- |\n| $\\mathrm{CH_4}$ | $4+0$ | 等性 $sp^3$ | 正四面体 |\n| $\\mathrm{H_2O}$ | $2+2$ | 不等性 $sp^3$ | V 型（角型） |\n| $\\mathrm{NH_3}$ | $3+1$ | 不等性 $sp^3$ | 三角锥型 |\n| $\\mathrm{BF_3}$ | $3+0$ | 等性 $sp^2$ | 平面三角形 |\n| $\\mathrm{CO_2}$ | $2+0$ | $sp$ | 直线型 |"
+        },
+        {
+          "id": "inorg_chem_chenjing_p1_q12",
+          "number": "12",
+          "kind": "apply",
+          "points": 14,
+          "knowledgeTag": "实验配制与化学原理解释（高频简答）",
+          "prompt": "简答下列期末高频概念与实验原理题（8 小题核心踩分点）：\n(1) 如何用 $\\mathrm{SnCl_2}$ 固体配制澄清稳定的 $\\mathrm{SnCl_2}$ 溶液？\n(2) 欲从废铁屑制取硫酸铁铵复盐 $[\\mathrm{NH_4Fe(SO_4)_2\\cdot 12H_2O}]$，氧化剂 $\\mathrm{H_2O_2}$、$\\mathrm{HNO_3}$、$\\mathrm{(NH_4)_2S_2O_8}$ 选哪种最合适？为什么？\n(3) 金刚石和石墨同为碳的同素异形体，为什么金刚石不导电而石墨是良导体？\n(4) $\\mathrm{SiCl_4}$ 沸点（$57.6^\\circ\\text{C}$）高于 $\\mathrm{SiH_3Cl}$（$-30.4^\\circ\\text{C}$），从分子间力解释原因。\n(5) $\\mathrm{Au}$ 不溶于 $\\mathrm{HNO_3}$ 但能溶于王水，说明原因并写出反应方程式。\n(6) 为什么说 $\\mathrm{H_2O_2}$ 是一种「洁净」试剂？\n(7) 简述卤化氢（$\\mathrm{HF\\sim HI}$）熔沸点变化规律及原因。\n(8) 以铜锌原电池为例写出电池符号与反应式并简述原理。",
+          "correctAnswer": "详见 8 条标准踩分要点",
+          "referenceSolution": "(1) **防氧化 + 抑水解**：先将 $\\mathrm{SnCl_2}$ 固体溶于**浓盐酸**抑制水解（$\\mathrm{SnCl_2 + H_2O \\rightleftharpoons Sn(OH)Cl\\downarrow + HCl}$），再加水稀释至所需浓度，并投入少量**金属锡粒（$\\mathrm{Sn}$）**防止 $\\mathrm{Sn^{2+}}$ 被空气氧化为 $\\mathrm{Sn^{4+}}$。\n(2) 选 **$\\mathrm{H_2O_2}$** 最合适：氧化性强且还原产物仅为水，**不引入任何杂质离子**（$\\mathrm{HNO_3}$ 引入 $\\mathrm{NO_3^-}$ 且放有毒 $\\mathrm{NO_x}$ 气体；$\\mathrm{(NH_4)_2S_2O_8}$ 虽不引异质离子但成本高且易过量残留）。\n(3) 金刚石中碳为 $sp^3$ 杂化，4 个价电子全部形成定域 $\\sigma$ 键，无自由电子，不导电；石墨层内碳为 $sp^2$ 杂化，每个碳剩余 1 个未杂化 $p$ 轨道垂直于平面形成贯穿整层的**大 $\\pi$ 键（离域电子）**，电子可沿层自由移动而导电。\n(4) 二者均以分子间力维系，虽 $\\mathrm{SiH_3Cl}$ 为极性分子而 $\\mathrm{SiCl_4}$ 为非极性分子，但 $\\mathrm{SiCl_4}$ 相对分子质量远大于 $\\mathrm{SiH_3Cl}$（$170$ vs $66.5$），分子变形性大、**色散力显著更强**且占主导，故沸点更高。\n(5) 王水（浓 $\\mathrm{HNO_3}$ 与浓 $\\mathrm{HCl}$ 体积比 $1:3$）中，浓 $\\mathrm{Cl^-}$ 与 $\\mathrm{Au^{3+}}$ 形成极稳定的配离子 $[\\mathrm{AuCl_4}]^-$，大幅降低了 $\\varphi(\\mathrm{Au^{3+}/Au})$ 电对电势，使 $\\mathrm{HNO_3}$ 得以氧化金：\n$\\mathrm{Au} + \\mathrm{HNO_3} + 4\\mathrm{HCl} = \\mathrm{H[AuCl_4]} + \\mathrm{NO}\\uparrow + 2\\mathrm{H_2O}$。\n(6) $\\mathrm{H_2O_2}$ 作氧化剂时还原产物为 $\\mathrm{H_2O}$，作还原剂时氧化产物为 $\\mathrm{O_2}$，均无毒无污染且不引入杂质离子。\n(7) 规律：$\\mathrm{HF > HI > HBr > HCl}$（$\\mathrm{HF}$ 反常最高，后三者依次升高）。原因：$\\mathrm{HF}$ 分子间存在强**氢键**；$\\mathrm{HCl \\to HBr \\to HI}$ 相对分子质量增大，**色散力**占主导且依次增强。\n(8) 电池符号：$(-)\\mathrm{Zn} \\mid \\mathrm{Zn^{2+}}(c_1) \\parallel \\mathrm{Cu^{2+}}(c_2) \\mid \\mathrm{Cu}(+)$；反应：$\\mathrm{Zn} + \\mathrm{Cu^{2+}} = \\mathrm{Zn^{2+}} + \\mathrm{Cu}$。锌失电子经外电路流向铜极使 $\\mathrm{Cu^{2+}}$ 得电子还原，盐桥维持两侧电中性，将化学能转化为电能。"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:50:23.821Z",
+      "updatedAt": "2026-12-02T10:50:23.821Z"
+    },
+    {
+      "id": "inorg_chem_chenjing_p2",
+      "title": "无机化学期末模拟测验卷（填空·选择·四大计算 + 详解）",
+      "subject": "无机化学",
+      "totalPoints": 100,
+      "timeLimitMin": 90,
+      "questions": [
+        {
+          "id": "inorg_chem_chenjing_p2_q1",
+          "number": "1",
+          "kind": "blank",
+          "points": 6,
+          "knowledgeTag": "元素电势图推算未知电势",
+          "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe}) = -0.04\\ \\text{V}$，则 $\\varphi^{\\ominus}(\\mathrm{Fe^{2+}/Fe})$ 的值为（      ）。",
+          "correctAnswer": "-0.44 V",
+          "referenceSolution": "$3\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe}) = 1\\cdot\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) + 2\\cdot\\varphi^{\\ominus}(\\mathrm{Fe^{2+}/Fe})$\n$\\implies 3\\times(-0.04) = 0.77 + 2\\varphi^{\\ominus}(\\mathrm{Fe^{2+}/Fe}) \\implies \\varphi^{\\ominus}(\\mathrm{Fe^{2+}/Fe}) = \\frac{-0.12 - 0.77}{2} = \\mathbf{-0.445\\ \\text{V} \\approx -0.44\\ \\text{V}}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q2",
+          "number": "2",
+          "kind": "blank",
+          "points": 6,
+          "knowledgeTag": "多重平衡规则",
+          "prompt": "已知反应① $\\mathrm{H_2(g)} + \\mathrm{S(s)} \\rightleftharpoons \\mathrm{H_2S(g)}$ 平衡常数为 $K_1^{\\ominus}$；反应② $\\mathrm{O_2(g)} + \\mathrm{S(s)} \\rightleftharpoons \\mathrm{SO_2(g)}$ 平衡常数为 $K_2^{\\ominus}$。则反应 $\\mathrm{H_2(g)} + \\mathrm{SO_2(g)} \\rightleftharpoons \\mathrm{O_2(g)} + \\mathrm{H_2S(g)}$ 的平衡常数为（      ）。",
+          "correctAnswer": "K1⊖ / K2⊖",
+          "referenceSolution": "目标反应 = 反应① $-$ 反应②，由多重平衡规则：两反应相减，平衡常数相除，故 $K^{\\ominus} = \\frac{K_1^{\\ominus}}{K_2^{\\ominus}}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q3",
+          "number": "3",
+          "kind": "blank",
+          "points": 6,
+          "knowledgeTag": "标准摩尔生成焓定义",
+          "prompt": "已知 $298.15\\ \\text{K},\\ 100\\ \\text{kPa}$ 下，反应 $\\mathrm{N_2(g)} + 2\\mathrm{O_2(g)} = 2\\mathrm{NO_2(g)}$ 的 $\\Delta_r H_m^{\\ominus} = 66.36\\ \\text{kJ}\\cdot\\text{mol}^{-1}$，则 $\\mathrm{NO_2(g)}$ 的标准摩尔生成焓 $\\Delta_f H_m^{\\ominus}$ 为（      ）。",
+          "correctAnswer": "33.18 kJ·mol⁻¹",
+          "referenceSolution": "标准摩尔生成焓对应由稳定单质生成 **$1\\ \\text{mol}$** 化合物的焓变，故 $\\Delta_f H_m^{\\ominus}(\\mathrm{NO_2, g}) = \\frac{66.36}{2} = \\mathbf{+33.18\\ \\text{kJ}\\cdot\\text{mol}^{-1}}$。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q4",
+          "number": "4",
+          "kind": "blank",
+          "points": 6,
+          "knowledgeTag": "氧化还原强弱顺序判断",
+          "prompt": "在标准状态下，下列反应均向正方向进行：\n$\\mathrm{Cr_2O_7^{2-}} + 6\\mathrm{Fe^{2+}} + 14\\mathrm{H^+} = 2\\mathrm{Cr^{3+}} + 6\\mathrm{Fe^{3+}} + 7\\mathrm{H_2O}$；\n$2\\mathrm{Fe^{3+}} + \\mathrm{Sn^{2+}} = 2\\mathrm{Fe^{2+}} + \\mathrm{Sn^{4+}}$。\n则它们中最强氧化剂是（      ），最强还原剂是（      ）。",
+          "correctAnswer": "Cr2O7²⁻；Sn²⁺",
+          "referenceSolution": "自发方向为「强氧化剂 + 强还原剂 → 弱还原剂 + 弱氧化剂」：\n氧化性：$\\mathrm{Cr_2O_7^{2-}} > \\mathrm{Fe^{3+}} > \\mathrm{Sn^{4+}}$；\n还原性：$\\mathrm{Sn^{2+}} > \\mathrm{Fe^{2+}} > \\mathrm{Cr^{3+}}$。\n故最强氧化剂为 **$\\mathrm{Cr_2O_7^{2-}}$**，最强还原剂为 **$\\mathrm{Sn^{2+}}$**。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 6,
+          "knowledgeTag": "氧化还原离子共存判断",
+          "prompt": "已知 $\\varphi^{\\ominus}(\\mathrm{Sn^{4+}/Sn^{2+}}) = +0.14\\ \\text{V}$，$\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = +0.77\\ \\text{V}$，则不能共存于同一溶液中的离子为：",
+          "options": [
+            "$\\mathrm{Sn^{4+}}、\\mathrm{Fe^{2+}}$",
+            "$\\mathrm{Fe^{3+}}、\\mathrm{Sn^{2+}}$",
+            "$\\mathrm{Fe^{3+}}、\\mathrm{Fe^{2+}}$",
+            "$\\mathrm{Sn^{4+}}、\\mathrm{Sn^{2+}}$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "因为 $\\varphi^{\\ominus}(\\mathrm{Fe^{3+}/Fe^{2+}}) = 0.77\\ \\text{V} > \\varphi^{\\ominus}(\\mathrm{Sn^{4+}/Sn^{2+}}) = 0.14\\ \\text{V}$，高电势氧化态 $\\mathrm{Fe^{3+}}$ 会与低电势还原态 $\\mathrm{Sn^{2+}}$ 自发反应：$2\\mathrm{Fe^{3+}} + \\mathrm{Sn^{2+}} = 2\\mathrm{Fe^{2+}} + \\mathrm{Sn^{4+}}$，故 **B 不能共存**。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q6",
+          "number": "6",
+          "kind": "calc",
+          "points": 18,
+          "knowledgeTag": "缓冲溶液pH与配制计算",
+          "prompt": "等体积的 $0.2\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{HOAc}$ 和 $0.1\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{NaOH}$ 混合后：\n(1) 溶液的 $\\text{pH}$ 值是多少？\n(2) 若配制 $1.0\\ \\text{L}\\ \\text{pH} = 3.74$ 的缓冲溶液，问 $\\mathrm{HOAc}$ 和 $\\mathrm{NaOAc}$ 两种溶液的浓度比 $c(\\mathrm{HOAc}):c(\\mathrm{NaOAc})$ 应为多少？\n（已知 $K_a^{\\ominus}(\\mathrm{HOAc}) = 1.8\\times 10^{-5}$）",
+          "correctAnswer": "(1) pH = 4.74；(2) c(HOAc) : c(NaOAc) = 10 : 1",
+          "referenceSolution": "(1) 等体积混合后体积加倍，反应剩余 $c(\\mathrm{HOAc}) = 0.05\\ \\text{mol}\\cdot\\text{L}^{-1}$，生成 $c(\\mathrm{NaOAc}) = 0.05\\ \\text{mol}\\cdot\\text{L}^{-1}$，构成等浓度缓冲溶液：\n$$\\text{pH} = \\text{p}K_a^{\\ominus} - \\lg\\frac{c(\\mathrm{HOAc})}{c(\\mathrm{NaOAc})} = 4.74 - \\lg 1 = \\mathbf{4.74}$$\n(2) 代入 $\\text{pH} = 3.74$：\n$$3.74 = 4.74 - \\lg\\frac{c(\\mathrm{HOAc})}{c(\\mathrm{NaOAc})} \\implies \\lg\\frac{c(\\mathrm{HOAc})}{c(\\mathrm{NaOAc})} = 1.00 \\implies \\frac{c(\\mathrm{HOAc})}{c(\\mathrm{NaOAc})} = \\mathbf{10:1}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q7",
+          "number": "7",
+          "kind": "calc",
+          "points": 18,
+          "knowledgeTag": "控制pH分步沉淀分离金属离子",
+          "prompt": "溶液中 $\\mathrm{Fe^{3+}}$ 和 $\\mathrm{Mg^{2+}}$ 的浓度均为 $0.01\\ \\text{mol}\\cdot\\text{L}^{-1}$，欲通过生成氢氧化物沉淀使二者分离：\n(1) 哪种离子先被沉淀？\n(2) 若用沉淀分离法分离这两种离子，溶液的 $\\text{pH}$ 值应控制在什么范围？\n（已知 $K_{sp}^{\\ominus}[\\mathrm{Fe(OH)_3}] = 2.79\\times 10^{-39}$，$K_{sp}^{\\ominus}[\\mathrm{Mg(OH)_2}] = 5.61\\times 10^{-12}$）",
+          "correctAnswer": "(1) Fe³⁺ 先沉淀；(2) 2.81 ≤ pH ≤ 9.37",
+          "referenceSolution": "(1) 开始沉淀所需 $c(\\mathrm{OH^-})$：\n- $\\mathrm{Fe(OH)_3}$：$c_1(\\mathrm{OH^-}) = \\sqrt[3]{\\frac{2.79\\times 10^{-39}}{0.01}} = 6.53\\times 10^{-13}\\ \\text{mol}\\cdot\\text{L}^{-1}$\n- $\\mathrm{Mg(OH)_2}$：$c_2(\\mathrm{OH^-}) = \\sqrt{\\frac{5.61\\times 10^{-12}}{0.01}} = 2.37\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}$\n$c_1 < c_2$，故 **$\\mathrm{Fe^{3+}}$ 先沉淀**。\n(2) $\\mathrm{Fe^{3+}}$ 沉淀完全（$c(\\mathrm{Fe^{3+}}) \\le 10^{-5}$）所需最小 $c(\\mathrm{OH^-})$：\n$c_{\\min}(\\mathrm{OH^-}) = \\sqrt[3]{\\frac{2.79\\times 10^{-39}}{10^{-5}}} = 6.53\\times 10^{-12} \\implies \\text{pOH} = 11.19,\\ \\text{pH} = 2.81$。\n$\\mathrm{Mg^{2+}}$ 不沉淀的最大 $c(\\mathrm{OH^-}) = 2.37\\times 10^{-5} \\implies \\text{pOH} = 4.63,\\ \\text{pH} = 9.37$。\n故需控制 **$\\mathbf{2.81 \\le \\text{pH} \\le 9.37}$**。"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q8",
+          "number": "8",
+          "kind": "calc",
+          "points": 16,
+          "knowledgeTag": "电极电势求AgCl溶度积",
+          "prompt": "已知反应 $\\mathrm{Ag^+} + e^- = \\mathrm{Ag}$ 和 $\\mathrm{AgCl} + e^- = \\mathrm{Ag} + \\mathrm{Cl^-}$ 的标准电极电势分别为 $0.799\\ \\text{V}$ 和 $0.2221\\ \\text{V}$，计算 $\\mathrm{AgCl}$ 的标准溶度积 $K_{sp}^{\\ominus}(\\mathrm{AgCl})$。",
+          "correctAnswer": "Ksp⊖(AgCl) = 1.80 × 10⁻¹⁰",
+          "referenceSolution": "由难溶盐电对与金属离子电对的关系：\n$$\\varphi^{\\ominus}(\\mathrm{AgCl/Ag}) = \\varphi^{\\ominus}(\\mathrm{Ag^+/Ag}) + 0.0592\\lg K_{sp}^{\\ominus}(\\mathrm{AgCl})$$\n代入数据：\n$$0.2221 = 0.799 + 0.0592\\lg K_{sp}^{\\ominus}(\\mathrm{AgCl})$$\n$$\\lg K_{sp}^{\\ominus}(\\mathrm{AgCl}) = \\frac{0.2221 - 0.799}{0.0592} = -9.745 \\implies \\mathbf{K_{sp}^{\\ominus}(\\mathrm{AgCl}) = 1.80\\times 10^{-10}}$$"
+        },
+        {
+          "id": "inorg_chem_chenjing_p2_q9",
+          "number": "9",
+          "kind": "calc",
+          "points": 18,
+          "knowledgeTag": "溶度积溶解度与同离子效应",
+          "prompt": "已知 $25^\\circ\\text{C}$ 时，$\\mathrm{PbI_2}$ 的溶度积 $K_{sp}^{\\ominus} = 8.4\\times 10^{-9}$，试求：\n(1) $\\mathrm{PbI_2}$ 在纯水中的溶解度 $S$（$\\text{mol}\\cdot\\text{L}^{-1}$）；\n(2) $\\mathrm{PbI_2}$ 在 $0.01\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{KI}$ 溶液中的溶解度。",
+          "correctAnswer": "(1) S = 1.28 × 10⁻³ mol·L⁻¹；(2) S = 8.4 × 10⁻⁵ mol·L⁻¹",
+          "referenceSolution": "(1) 设纯水中溶解度为 $x$，平衡 $\\mathrm{PbI_2(s)} \\rightleftharpoons \\mathrm{Pb^{2+}} + 2\\mathrm{I^-}$ 中 $c(\\mathrm{Pb^{2+}}) = x,\\ c(\\mathrm{I^-}) = 2x$：\n$$K_{sp}^{\\ominus} = x(2x)^2 = 4x^3 = 8.4\\times 10^{-9} \\implies x = \\sqrt[3]{2.1\\times 10^{-9}} = \\mathbf{1.28\\times 10^{-3}\\ \\text{mol}\\cdot\\text{L}^{-1}}$$\n(2) 设在 $0.01\\ \\text{mol}\\cdot\\text{L}^{-1}\\ \\mathrm{KI}$ 中溶解度为 $y$，因同离子效应 $2y \\ll 0.01$，故 $c(\\mathrm{I^-}) = 2y + 0.01 \\approx 0.01$：\n$$y \\times (0.01)^2 = 8.4\\times 10^{-9} \\implies y = \\mathbf{8.4\\times 10^{-5}\\ \\text{mol}\\cdot\\text{L}^{-1}}$$"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:50:23.821Z",
+      "updatedAt": "2026-12-02T10:50:23.821Z"
+    }
+  ]
+}

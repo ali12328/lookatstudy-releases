@@ -21,6 +21,29 @@
       "path": "banks/calculus-upper.json"
     },
     {
+      "id": "inorganic_chemistry_v1",
+      "title": "无机化学期末 · 核心母题与复习全卷（陈静2026精编版）",
+      "subject": "无机化学",
+      "category": "archetype",
+      "group": "理化医学",
+      "description": "根据高校《无机化学》期末复习 Word 原卷 100% 精编：含全套 LaTeX 公式修复、附图 5 大氧化还原方程式 + 12 组配平、热力学/酸碱 pH/电化学/Latimer 图/分步沉淀/杂化构型/8 大简答 + 第二套期末测验卷详解，配套 10 大 🟢🟡🔴 母题通关图谱！",
+      "tags": [
+        "无机化学",
+        "期末复习",
+        "热力学",
+        "电化学",
+        "分步沉淀",
+        "氧化还原配平",
+        "杂化轨道"
+      ],
+      "paperCount": 2,
+      "questionCount": 21,
+      "archetypeCount": 10,
+      "version": "1.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/inorganic-chemistry.json"
+    },
+    {
       "id": "linear_algebra_v1",
       "title": "线性代数期末 · 8 大母题通关库",
       "subject": "线性代数",
