@@ -1,22 +1,26 @@
 {
-  "version": "0.5.8",
-  "versionCode": 19,
+  "version": "0.5.9",
+  "versionCode": 20,
   "releasedAt": "2026-12-03",
-  "apkName": "lookatstudy-mobile-v0.5.8-release.apk",
-  "notes": "1. 彻底根治整理题库反复触发断点：移除导致思考型大模型（如 gemini-4-neon）正文 JSON 被腰斩的 max_tokens=4096 限制，并默认启用 reasoning_effort=low（实测单批从 37 秒降到 5.8 秒、提速 6 倍、思考 token 下降 92%，不支持该参数的接口自动无痛降级）\n2. 新增截断 JSON 抢救解析器（parseQuestionsWithSalvage）：即使极端情况下尾题被截断也能无损救出前序全部题目，不再整批报错中断\n3. 调整为 2 路稳态并发，兼顾提速与避免第三方中转站并发 429 限流",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.9-release.apk",
+  "notes": "1. 彻底修复应用内检查更新被 jsDelivr 旧缓存卡在老版本的问题：改为多源并发竞速 + 取最高版本号（gh-proxy / ghfast / GitHub Releases 实时优先），绝不再被缓存 CDN 误判“已是最新”\n2. 包含 v0.5.8 全部 AI 整理题库提速与防断点修复：解除 max_tokens=4096 截断限制、启用 reasoning_effort=low（提速 6 倍、思考 token 降 92%）、新增截断 JSON 抢救器与 2 路稳态并发\n3. 提示：若你之前通过电脑 USB 调试安装（Debug 签名），覆盖安装提示签名冲突时，可展开下方「备用线路」选择「Debug 签名免卸载直装包」一键无损升级",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.9/lookatstudy-mobile-v0.5.9-release.apk",
   "cnMirrors": [
     {
-      "label": "🚀 国内加速线路 1（gh-proxy）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
+      "label": "🚀 国内加速线路 1（gh-proxy · 正式版）",
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.9/lookatstudy-mobile-v0.5.9-release.apk"
     },
     {
-      "label": "⚡ 国内加速线路 2（ghfast）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
+      "label": "⚡ 国内加速线路 2（ghfast · 正式版）",
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.9/lookatstudy-mobile-v0.5.9-release.apk"
     },
     {
-      "label": "⚡ 国内加速线路 3（ghproxy.net）",
-      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.8/lookatstudy-mobile-v0.5.8-release.apk"
+      "label": "🔧 旧调试版免卸载直装（gh-proxy · Debug 签名覆盖）",
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.9/lookatstudy-mobile-v0.5.9-debug.apk"
+    },
+    {
+      "label": "🔧 旧调试版免卸载直装 2（ghfast · Debug 签名覆盖）",
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.9/lookatstudy-mobile-v0.5.9-debug.apk"
     }
   ],
   "extraDownloadUrl": ""
