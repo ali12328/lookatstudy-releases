@@ -1,0 +1,437 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_operating_system_v1",
+  "title": "C-Eval 开源真题库 · 操作系统",
+  "subject": "操作系统",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "操作系统",
+    "408",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_operating_system_v1",
+      "title": "C-Eval 真题库 · 操作系统（24 题）",
+      "subject": "操作系统",
+      "totalPoints": 48,
+      "timeLimitMin": 48,
+      "questions": [
+        {
+          "id": "ceval_paper_operating_system_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Unix的推测文件的类型的命令是____。",
+          "options": [
+            "file",
+            "diff",
+            "ls –l",
+            "type"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. “推测文件的类型”可以理解为查看文件的格式或类型，Unix提供了一个命令来实现这个功能，即file命令。",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "用户编写的C程序中的自动变量位于进程映像的____部分。",
+          "options": [
+            "数据段",
+            "用户栈",
+            "正文段",
+            "堆段"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 进程映像是指进程在内存中的映像，包括正文段、数据段、堆段和用户栈。正文段存放程序的机器指令，数据段存放全局变量和静态变量，堆段存放动态分配的内存，用户栈存放函数调用时的局部变量和函数参数。\r\n2. 自动变量是在函数调用时创建的，因此它们存储在用户栈中。",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "请求分页存储管理系统的基础是程序运行的____原理。",
+          "options": [
+            "动态性",
+            "局部性",
+            "全局性",
+            "虚拟性"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 从运行的时间角度来分析，在一段时间内，进程一般不会执行到所有代码段的指令和存取绝大部分数据，它往往相对集中地访问某些区域中的指令和数据，如执行一个循环或访问一个数组时，这就是程序运行的“局部性”原理。正因为有这个特性，就只需要为进程分配远小于全部虚页的内存页面，只装入最近经常要访问的某些区域的指令和数据（称为工作集），剩余部分就暂时不必装入，等到以后要访问到它们时再调入内存。如果主存较紧张，必要时可将已不大访问的指令和数据调出内存。",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Unix操作系统在中断处理返回后，将____。",
+          "options": [
+            "选择刚被中断的进程执行",
+            "选择就绪队列中的一个进程执行",
+            "等待下—个中断的发生",
+            "按预定策略选择进程执行"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 在操作系统中，中断处理都是在核心态下进行的。\r\n2. 如果中断前处理机状态为核心态，则在执行完设备处理子程序后就恢复现场，然后用中断返回指令回到中断前状态，继续执行被中断的操作系统程序。",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如有多个中断同时发生，要影响和调整中断事件的响应次序，可以利用____。",
+          "options": [
+            "中断向量",
+            "中断嵌套",
+            "中断优先级",
+            "中断屏蔽"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 我们利用排除法分析选项，C选项中断优先级是在硬件设计时固定下来的，不能调整。\r\n2. A选项中断向量登记了中断处理程序的地址和中断处理时的处理机状态字，与中断事件的响应次序无关。\r\n3. B选项中断嵌套是中断结构自有的功能，不能调整。",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在Unix的两个文件系统之间建立文件或目录的链接命令是____。",
+          "options": [
+            "ln",
+            "ln –s",
+            "ls –n",
+            "ls –i"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面几条中，____是动态重定位的特点。",
+          "options": [
+            "需要一个复杂的重定位装入程序",
+            "存储管理算法比较简单",
+            "不需地址变换硬件机构的支持",
+            "在执行时将逻辑地址变换成内存地址"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Unix打开文件机构中的进程打开文件表是进程扩充控制块user结构中的____。",
+          "options": [
+            "u_pdir",
+            "u_ofile",
+            "u_dirp",
+            "u_pofile"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在虚拟页式存储管理方案中，____完成将页面调入内存的工作。",
+          "options": [
+            "文件读写",
+            "页面淘汰过程",
+            "页面工作集处理",
+            "缺页中断处理"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "早期采用交换技术的目的是____。",
+          "options": [
+            "能运行更多的程序",
+            "能运行更大的程序",
+            "实现分时系统",
+            "实现虚拟存储技术"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面对于段式和页式存储管理特点的描述中，____是正确的。",
+          "options": [
+            "页式采用静态重定位方式，段式采用静态重定位方式",
+            "页式采用静态重定位方式，段式采用动态重定位方式",
+            "页式采用动态重定位方式，段式采用静态重定位方式",
+            "页式采用动态重定位方式，段式采用动态重定位方式"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面几点措施中，____不属于Unix的动态优先权法。",
+          "options": [
+            "进程在核心态下运行，不进行强迫调度",
+            "赋予因等待不同资源或事件的睡眠进程不同的优先数",
+            "超级用户进程可以要求系统赋予较高的优先权",
+            "由时间片轮转法规定各个就绪进程顺次轮流使用处理机"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在Unix中，passwd命令位于____目录中的。",
+          "options": [
+            "/usr/bin",
+            "/lib",
+            "/etc",
+            "/dev"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Linux存储管理的特点是采用在大小不同的分区里实现____的存储管理技术。",
+          "options": [
+            "可变分区",
+            "分页",
+            "分段",
+            "段页式"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Windows_2000采用的系统模型不包括____。",
+          "options": [
+            "客户机/服务器模型",
+            "对象模型",
+            "对称多处理模型",
+            "分布式处理模型"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在Unix中，向消息队列发送一个消息的系统调用是____。",
+          "options": [
+            "msgsnd",
+            "shmat",
+            "semop",
+            "send"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设计批处理多道系统时，首先要考虑的是____。",
+          "options": [
+            "灵活性和可适应性",
+            "系统效率和吞吐量",
+            "交互性和响应时间",
+            "实时性和可靠性"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "文件保密的目的是指防止文件被____。",
+          "options": [
+            "篡改",
+            "破坏",
+            "窃取",
+            "删除"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面哪一个命令可以回到用户主目录____。",
+          "options": [
+            "cd ..",
+            "cd HOME",
+            "cd .",
+            "cd"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "为了文件的保密，可以用____的方法使文件的内容对其他主体无意义。",
+          "options": [
+            "存取控制表",
+            "隐蔽文件目录",
+            "设置口令",
+            "使用密码"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "操作系统中应用最多的数据结构是____。",
+          "options": [
+            "堆栈",
+            "队列",
+            "树",
+            "图"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "中断和DMA在操作过程中____嵌套。",
+          "options": [
+            "都不可以",
+            "中断可以、但DMA不可以",
+            "都可以",
+            "中断不可以、但DMA可以"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在请求分页系统中，页面置换算法常用的是____。",
+          "options": [
+            "最优淘汰算法",
+            "首次适应算法",
+            "最近最少使用淘汰算法",
+            "最佳适应算法"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        },
+        {
+          "id": "ceval_paper_operating_system_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "Unix的软中断机制是____。",
+          "options": [
+            "设备中断",
+            "信号量",
+            "系统调用",
+            "信号"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "操作系统",
+          "sectionTitle": "C-Eval 开源真题 · 操作系统"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

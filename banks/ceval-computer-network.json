@@ -1,0 +1,437 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_computer_network_v1",
+  "title": "C-Eval 开源真题库 · 计算机网络",
+  "subject": "计算机网络",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "计网",
+    "408",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_computer_network_v1",
+      "title": "C-Eval 真题库 · 计算机网络（24 题）",
+      "subject": "计算机网络",
+      "totalPoints": 48,
+      "timeLimitMin": 48,
+      "questions": [
+        {
+          "id": "ceval_paper_computer_network_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列设备属于资源子网的是____。",
+          "options": [
+            "计算机软件",
+            "网桥",
+            "交换机",
+            "路由器"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 首先，资源子网是指提供共享资源的网络，如打印机、文件服务器等。\r\n2. 其次，我们需要了解选项中设备的功能。网桥、交换机和路由器的主要功能是实现不同网络之间的通信和数据传输，是通信子网设备。而计算机软件可以提供共享资源的功能。",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "滑动窗口的作用是____。",
+          "options": [
+            "流量控制",
+            "拥塞控制",
+            "路由控制",
+            "差错控制"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 滑动窗口是一种流量控制机制，用于控制发送方向接收方发送数据的速率，以避免接收方无法处理过多的数据而导致数据丢失或拥塞。",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在OSI参考模型中，直接为会话层提供服务的是____。",
+          "options": [
+            "应用层",
+            "表示层",
+            "传输层",
+            "网络层"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 直接为会话层提供服务的是会话层的下一层，即传输层。",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "协议是指在____之间进行通信的规则或约定。",
+          "options": [
+            "同一结点的上下层",
+            "不同结点",
+            "相邻实体",
+            "不同结点对等实体"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 协议是指在不同结点对等实体之间进行通信的规则或约定。",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "主机甲与主机乙之间使用后退N帧协议(GBN)传输数据，甲的发送窗口尺寸为1000，数据帧长为1000字节，信道带宽为100Mbps，乙每收到一个数据帧立即利用一个短帧(忽略其传输延迟)进行确认，若甲、乙之间的单向传播延迟是50ms，则甲可以达到的最大平均数据传输速率约为____。",
+          "options": [
+            "10Mbps",
+            "20Mbps",
+            "80Mbps",
+            "100Mbps"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 主机甲、乙之间采用后退N帧协议，那么因为甲、乙主机之间采用后退N帧协议传输数据，要考虑发送一个数据到接收到它的确认之前，最多能发送多少数据，所以甲的最大传输速率是这个值和信道带宽中小的那一个。\r\n2. 甲的发送窗口的尺寸为1000，即收到第一个数据的确认之前，最多能发送1000个数据帧，也就是发送1000*1000B=1MB的内容，而从发送第一个帧到接收到它的确认的时间是一个往返时延，也就是50+50=100ms=0.1s，即在100ms中，最多能传输1MB的数据，因此，此时的最大传输速率为lMB/0.1s=10MB/s=80Mbps。\r\n3. 信道带宽为100Mbps，所以答案为min{80Mbps, 100Mbps}=80Mbps，选C。",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "使用位填充方法，以01111110为位首flag，数据为011011111111111111110010，求问传送时要添加几个0____",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在802.3标准中，发送帧之前需要____",
+          "options": [
+            "等待冲突",
+            "等待令牌",
+            "监听介质",
+            "接受一个帧"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "TCP端对端通信作用于____",
+          "options": [
+            "主机之间",
+            "网络之间",
+            "进程之间",
+            "主机到网络"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对于传输层来说错误的是____",
+          "options": [
+            "TCP是全双工协议",
+            "TCP是字节流协议",
+            "TCP和UDP协议不能使用同一个端口",
+            "TSAD是IP和端口的组合"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知当前TCP连接的RTT值为35ms，连续收到3个确认报文段，它们比相应的数据报文段的发送时间滞后了27ms、30ms与21ms。假设α=0.2，则第三个确认报文段到达后新的RTT估计值为____。",
+          "options": [
+            "33.4ms",
+            "32.7ms",
+            "21ms",
+            "30.4ms"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对于UDP协议，如果想实现可靠传输，应在哪一层实现____",
+          "options": [
+            "数据链路层",
+            "网络层",
+            "传输层",
+            "应用层"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "数据链路层采用了后退N帧的(GBN)协议，如果发送窗口的大小是32，那么至少需要____位的序列号才能保证协议不出错。",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "TCP“三次握手”过程中，第二次“握手”时，发送的报文段中____标志位被置为1。",
+          "options": [
+            "SYN",
+            "ACK",
+            "ACK和RST",
+            "SYN和ACK"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "一个TCP连接的数据传输阶段，如果发送端的发送窗口值由2000变为3000，意味着发送端可以____。",
+          "options": [
+            "在收到一个确认之前可以发送3000个TCP报文段",
+            "在收到一个确认之前可以发送1000B",
+            "在收到一个确认之前可以发送3000B",
+            "在收到一个确认之前可以发送2000个TCP报文段"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于传输层的面向连接服务的特性是____。",
+          "options": [
+            "既不保证可靠，也不保证按序交付",
+            "不保证可靠，但保证按序交付",
+            "保证可靠，但不保证按序交付",
+            "既保证可靠，也保证按序交付"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "____采用链路状态算法",
+          "options": [
+            "RIP",
+            "OSPF",
+            "BGP-4",
+            "EGP"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "一个TCP连接的数据传输阶段，如果发送端的发送窗口值由2000变为3000，意味着发送端可以____。",
+          "options": [
+            "在收到一个确认之前可以发送3000个TCP报文段",
+            "在收到一个确认之前可以发送1000字节",
+            "在收到一个确认之前可以发送3000字节",
+            "在收到一个确认之前可以发送2000个TCP报文段"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列关于交换技术叙述错误的是____",
+          "options": [
+            "电路交换在发送与接收方的物理链路上预留带宽",
+            "数据报交换可能出现分组乱序",
+            "数据报交换可能出现分组乱序",
+            "报文交换要求有较大缓存"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "现在大量的计算机是通过诸如以太网这样的局域网连入广域网的，而局域网与广域网的互联是通过____实现的。",
+          "options": [
+            "路由器",
+            "资源子网",
+            "桥接器",
+            "中继器"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "局域网的协议结构包括____。\nⅠ．网络层Ⅱ．数据链路层\nⅢ．物理层Ⅳ．介质访问控制层",
+          "options": [
+            "Ⅰ、Ⅱ、Ⅲ",
+            "Ⅰ、Ⅱ、Ⅳ",
+            "Ⅰ、Ⅲ、Ⅳ",
+            "Ⅱ、Ⅲ、Ⅳ"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "HTTP1.0中，传输一个文本和三个图片需要建立____个TCP连接",
+          "options": [
+            "2",
+            "3",
+            "4",
+            "5"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "UDP报头部长度为____。",
+          "options": [
+            "8B",
+            "20B",
+            "60B",
+            "不定长"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "主机甲与主机乙之间已建立一个TCP连接，主机甲向主机乙发送了3个连续的TCP段，分别包含300字节、400字节和500字节的有效载荷，第3个段的序号为9000若主机乙仅正确接收到第1和第3个段，则主机乙发送给主机甲的确认序号是____。",
+          "options": [
+            "300",
+            "500",
+            "1200",
+            "1400"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        },
+        {
+          "id": "ceval_paper_computer_network_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若采用后退N帧ARQ协议进行流量控制，帧编号字段为7位，则发送窗口的最大长度为____。",
+          "options": [
+            "7",
+            "8",
+            "127",
+            "128"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "计算机网络",
+          "sectionTitle": "C-Eval 开源真题 · 计算机网络"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

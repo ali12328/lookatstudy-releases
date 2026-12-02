@@ -1,0 +1,504 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_modern_chinese_history_v1",
+  "title": "C-Eval 开源真题库 · 中国近现代史纲要",
+  "subject": "中国近现代史纲要",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（28 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "近代史",
+    "思政"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_modern_chinese_history_v1",
+      "title": "C-Eval 真题库 · 中国近现代史纲要（28 题）",
+      "subject": "中国近现代史纲要",
+      "totalPoints": 56,
+      "timeLimitMin": 56,
+      "questions": [
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1956年毛泽东发表的《论十大关系》是以毛泽东为主要代表的中国共产党人开始探索中国特色的社会主义建设道路的标志，报告概括提出了十大关系。这十大关系围绕的基本方针是____",
+          "options": [
+            "要把国内外一切积极因素调动起来，为社会主义事业服务",
+            "向外国学习",
+            "统筹兼顾，适当安排",
+            "正确处理沿海工业和内地工业的关系"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 十大关系围绕一个基本方针，即调动国内外一切积极因素，为社会主义服务。",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "19世纪60年代后，洋务派兴办洋务事业的指导思想是____",
+          "options": [
+            "师夷长技以制夷",
+            "中学为体，西学为用",
+            "“自强”“求富”",
+            "物竞天择，适者生存"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 中学为体，西学为用，是洋务派的指导思想，主张将中国传统文化和西方现代文化相结合，以实现现代化。",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "标志着我国新民主主义革命阶段的基本结束和社会主义革命阶段的开始的是____",
+          "options": [
+            "新文化运动",
+            "中华人民共和国的成立",
+            "过渡时期总路线的提出",
+            "社会主义改造的基本完成"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 中华人民共和国的成立标志着中国开始从新民主主义向社会主义转变。",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在向西方学习问题上，《资政新篇》与《海国图志》的主要区别在于____",
+          "options": [
+            "是否抵御外来侵略",
+            "是否学习西方先进技术",
+            "是否发展资本主义",
+            "是否学习西方文明"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 是否发展资本主义，这是两部著作的主要区别之一，《资政新篇》主张发展资本主义，而《海国图志》则没有涉及这个问题。\r\n2. 《海国图志》主张师夷长技以制夷，但不发展资本主义。",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1945年5月，中共七大提出，对蒋介石采取“洗脸”政策而不是“砍头”政策；8月25日进一步明确提出“和平、民主、团结”的口号。中国共产党对蒋介石由“砍头”到“洗脸”这一政策调整的根本原因在于____",
+          "options": [
+            "中国人民的觉悟程度、组织程度空前提高，人民军队不断壮大",
+            "中国人民经历了长期战争之后，有和平建国的强烈要求",
+            "国际上苏联、美国等都表示希望中国能够实行和平建国",
+            "党认为存在造成国共两党合作、和平发展新阶段的可能性"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 本题考查的是党进行政策调整的根本原因。这一根本原因的查找，要从党自身为什么要作出政策调整的角度出发。我们的党确实是代表中国人民的根本利益，中国人民在经历了长期的战争之后，确实有和平建国的强烈要求，中国共产党也应当充分考虑人民群众的这种愿望，努力争取中国出现这种局面。\r\n2. 但是，如果不存在和谈的可能性，党也不会作出和谈的决定，即不会将对蒋介石的政策进行调整。\r\n3. 同时，B选项中人民要求和平的强烈愿望只是党作出这一可能性判断的参考因素之一，而不是全部。",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1944年4月至1945年1月，日本发动打通中国大陆交通线的战役是____",
+          "options": [
+            "忻口战役",
+            "淞沪战役",
+            "豫湘桂战役",
+            "枣宜会战"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "大革命时期的统一战线和抗日民族统一战线____",
+          "options": [
+            "都有共同的政治纲领",
+            "均采取党内合作方式",
+            "全具有反帝反封建性质",
+            "皆有各阶层广泛参加"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列不平等条约中，赔款数额最多的是____",
+          "options": [
+            "《南京条约》",
+            "《北京条约》",
+            "《马关条约》",
+            "《辛丑条约》"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "中国共产党发出“停止内战，一致抗日”的号召是在____",
+          "options": [
+            "蒋介石对中央苏区第四次“围剿”时",
+            "“何梅协定”签订后",
+            "瓦窑堡会议期间",
+            "西安事变发生后"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1949年9月21日，中国人民政治协商会议第一届全体会议通过了具有临时宪法作用的是____",
+          "options": [
+            "《中华民国临时约法》",
+            "《和平宪法》",
+            "《中国人民政治协商会议共同纲领》",
+            "《中华人民共和国宪法》"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1946年1月10日，政治协商会议在重庆开幕，共产党与民主党派和无党派人士的代表密切合作，推动政协会议达成了政府组织、国民大会、和平建国纲领、宪法草案、军事问题等五项决议。这些决议及其他协议____",
+          "options": [
+            "是蒋介石发动内战的依据",
+            "是社会主义性质的决议",
+            "有利于冲破蒋介石的独裁统治和实行民主政治，有利于和平建国",
+            "是新民主主义性质的决议"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "中国共产党在实践中探索中国建设社会主义道路开始的标志是____",
+          "options": [
+            "中华人民共和国的建立",
+            "过渡时期总路线的提出",
+            "《论十大关系》的发表",
+            "中共八大的召开"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "戊戌变法的阶级基础是____",
+          "options": [
+            "农民阶级",
+            "开明地主",
+            "爱国知识分子",
+            "民族资产阶级"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列关于洋务运动叙述不正确的是____",
+          "options": [
+            "洋务运动是封建统治阶级为了维护自己的统治而进行的一场自救运动",
+            "客观上促进了资本主义的发展",
+            "口号是“自强”和 “求富”",
+            "触及到了封建统治的根基"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "我国的改革从经济体制改革着手，经济体制的改革首先在____",
+          "options": [
+            "思想解放上取得突破",
+            "对外开放上取得进展",
+            "城市经济体制改革取得突破性进展",
+            "农村取得突破性进展"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "党的过渡时期总路线的“一体”指的是____",
+          "options": [
+            "国家工业化",
+            "对农业的社会主义改造",
+            "对手工业的社会主义改造",
+            "对资本主义工商业的社会主义改造"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "1947年刘邓大军挺进中原的重大意义在于____",
+          "options": [
+            "影响战略决战主攻方向",
+            "粉碎蒋介石的重点进攻",
+            "改变敌我双方的力量对比",
+            "改变解放战争的战略态势"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "北伐战争对准的军阀是____①吴佩孚②孙传芳③张作霖④段祺瑞",
+          "options": [
+            "①②③",
+            "②③④",
+            "①③④",
+            "①②③④"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "我国对农业社会主义改造采取的方针是____",
+          "options": [
+            "典型示范",
+            "自愿互利",
+            "国家帮助",
+            "积极发展、稳步前进、逐步过渡"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "《双十协定》的签订，中共取得的战略优势是____",
+          "options": [
+            "获得了自卫战争的准备时间",
+            "解放区获得了合法地位",
+            "赢得了民主党派的支持",
+            "取得了政治上的主动地位"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "七届二中全会召开的地点是____",
+          "options": [
+            "北平",
+            "延安",
+            "西柏坡",
+            "上海"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "率领北平国民党军队接受和平改编的国民党将领是____",
+          "options": [
+            "张治中",
+            "蔡廷锴",
+            "杜聿明",
+            "傅作义"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "孙中山三民主义思想的核心是____",
+          "options": [
+            "驱除鞑虏",
+            "恢复中华",
+            "创立民国",
+            "平均地权"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "抗战进入相持阶段后，中国人民在华北给日本侵略者沉重打击的一次军事行动是____",
+          "options": [
+            "百团大战",
+            "平型关战役",
+            "凇沪会战",
+            "台儿庄战役"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q25",
+          "number": "25",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "中国各民主党派是阶级联盟性质的政党，其形成时的社会基础主要是____",
+          "options": [
+            "开明绅士、地产实力派",
+            "工人、农民、小资产阶级",
+            "工人、农民、小资产阶级、民族资产阶级",
+            "民族资产阶级、城市小资产阶级以及同这些阶级相联系的知识分子和其他爱国分子"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q26",
+          "number": "26",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "由于帝国主义、封建主义、官僚资本主义的残酷压迫，中国人民走上了反帝反封建反官僚资本主义斗争的伟大时代。民主革命的主要力量是____",
+          "options": [
+            "工人",
+            "民族资产阶级",
+            "工人、农民",
+            "工人、农民、城市小资产阶级群众"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q27",
+          "number": "27",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "革命统一战线正式建立的标志是____",
+          "options": [
+            "国民党“一大”的召开",
+            "国民党改组",
+            "三民主义发展为新三民主义",
+            "中共“三大”的召开"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        },
+        {
+          "id": "ceval_paper_modern_chinese_history_v1_q28",
+          "number": "28",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "抗日战争胜利后，某些民主党派的领导人物曾经鼓吹“中间路线”，即在共产党和国民党的建国方案中间，寻找出第三条道路，但最终幻灭了。其幻灭的根本原因在于____",
+          "options": [
+            "没有武装力量、没有统一的政纲",
+            "国民党当局对民主党派的迫害",
+            "资产阶级共和国方案在中国行不通",
+            "民主党派不是单一阶级的政党"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "中国近现代史纲要",
+          "sectionTitle": "C-Eval 开源真题 · 中国近现代史纲要"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

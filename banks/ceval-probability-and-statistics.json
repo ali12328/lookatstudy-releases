@@ -1,0 +1,419 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_probability_and_statistics_v1",
+  "title": "C-Eval 开源真题库 · 概率统计",
+  "subject": "概率统计",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（23 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "概率论",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_probability_and_statistics_v1",
+      "title": "C-Eval 真题库 · 概率统计（23 题）",
+      "subject": "概率统计",
+      "totalPoints": 46,
+      "timeLimitMin": 46,
+      "questions": [
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设随机变量$(X,Y)$的联合密度函数是:$f(x,y)=\\left\\{\\begin{array}{c}ke^{-x-2y},x>0,y>0\\\\0,\\text{其他}\\end{array}\\right.$则$P(0\\leq X\\leq2,0\\leq Y\\leq1)=$____",
+          "options": [
+            "$\\left(1-e^{-4}\\right)^{2}$",
+            "$\\left(1-e^{-8}\\right)^{2}$",
+            "$\\left(1-e^{-2}\\right)^{2}$",
+            "$\\left(1-e^{-6}\\right)^{2}$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 首先，我们需要找到常数k。为了使f(x, y)成为一个有效的联合密度函数，我们需要满足$\\int_{-\\infty}^{\\infty}\\int_{-\\infty}^{\\infty}f(x,y)dxdy=1$。由于f(x, y)在x>0和y>0的区域内为非零值，我们可以将积分限改为$\\int_{0}^{\\infty}\\int_{0}^{\\infty}ke^{-x-2y}dxdy=1$。\n2. 计算积分，得到$k\\int_{0}^{\\infty}\\int_{0}^{\\infty}e^{-x-2y}dxdy=k\\int_{0}^{\\infty}(-e^{-x-2y}|_{x=0}^{x=\\infty})dy=k\\int_{0}^{\\infty}e^{-2y}dy=k(-\\frac{1}{2}e^{-2y}|_{y=0}^{y=\\infty})=k\\frac{1}{2}=1$。解得$k=2$。\n3. 现在我们已经知道联合密度函数$f(x,y)=\\left\\{\\begin{array}{c}2e^{-x-2y},x>0,y>0\\\\0,\\text{其他}\\end{array}\\right.$。接下来，我们需要计算$P(0\\leq X\\leq2,0\\leq Y\\leq1)$，即在给定范围内的联合密度函数的积分：$P(0\\leq X\\leq2,0\\leq Y\\leq1)=\\int_{0}^{1}\\int_{0}^{2}2e^{-x-2y}dxdy$。\n4. 计算积分，得到$P(0\\leq X\\leq2,0\\leq Y\\leq1)=\\int_{0}^{1}(-e^{-x-2y}|_{x=0}^{x=2})dy=\\int_{0}^{1}(e^{-2y}-e^{-2-2y})dy=(-\\frac{1}{2}e^{-2y}|_{y=0}^{y=1})+\\frac{1}{2}(e^{-2-2y}|_{y=0}^{y=1})=(1-e^{-2})^2$。",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$X\\sim N\\left(\\mu,\\sigma^2\\right),\\sigma$已知,则$\\mu$的置信度为0.95的置信区间是____",
+          "options": [
+            "$\\left(\\bar{X} \\pm \\frac{\\sigma}{\\sqrt{n}} u_{0.025}\\right)$",
+            "$\\left(\\bar{X} \\pm \\frac{s}{\\sqrt{n}} u_{0.025}\\right)$",
+            "$\\left(\\bar{X} \\pm \\frac{s}{\\sqrt{n}} t_{0.025}(n-1)\\right)$",
+            "$\\left(\\bar{X} \\pm \\frac{\\sigma}{\\sqrt{n}} t_{0.025}(n-1)\\right)$"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 首先，我们需要知道正态分布的均值μ的置信区间计算方法。当总体方差σ2已知时，我们使用Z分数（即标准正态分布的分位数）来计算置信区间；当总体方差σ2未知时，我们使用t分数（即t分布的分位数）来计算置信区间。\n2. 题目中给出X服从正态分布$N(\\mu,\\sigma^2)$，且σ已知，因此我们需要使用Z分数来计算置信区间。置信度为0.95，即两侧的α/2 = 0.025，对应的Z分数为$u_{0.025}$。\n3. 根据正态分布均值μ的置信区间计算公式，我们有：$\\left(\\bar{X} \\pm \\frac{\\sigma}{\\sqrt{n}} u_{0.025}\\right)$，其中$\\bar{X}$表示样本均值，n表示样本容量。",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "独立地测量一个物理量,记每次测量的结果为$X=\\mu+\\varepsilon$,其中$\\mu$是物理量的真值,$\\varepsilon$是测量产生的随机误差,且已知每次测量产生的随机误差都服从$(-1,1)$上的均匀分布,如果取$n$次测量结果的算术平均值$\\bar{X}=\\frac{1}{64}\\sum_{i=1}^{64}X_i$作为真值$\\mu$的近似值,用切比雪夫不等式估计$|\\bar{X}-\\mu|<\\frac{1}{8}$的概率的结果:____",
+          "options": [
+            "不超过 $\\frac{2}{3}$",
+            "不小于 $\\frac{1}{3}$",
+            "不小于 $\\frac{2}{3}$",
+            "不超过 $\\frac{1}{3}$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 首先，我们需要知道切比雪夫不等式：对于任意随机变量X，其期望为μ，方差为σ^2，那么对于任意正数k，有$P(|X-\\mu|\\geq k\\sigma)\\leq \\frac{1}{k^2}$。\n2. 其次，我们需要计算随机误差$\\varepsilon$的期望和方差。由题意知，$\\varepsilon$服从$(-1,1)$上的均匀分布，其期望$E(\\varepsilon)=0$，方差$Var(\\varepsilon)=\\frac{2^2}{12}=\\frac{1}{3}$。\n3. 接着，我们计算$\\bar{X}$的期望和方差。由于每次测量都是独立的，所以$E(\\bar{X})=E(\\frac{1}{64}\\sum_{i=1}^{64}X_i)=\\mu$，$Var(\\bar{X})=Var(\\frac{1}{64}\\sum_{i=1}^{64}X_i)=\\frac{1}{64^2}\\sum_{i=1}^{64}Var(X_i)=\\frac{1}{64}\\cdot\\frac{1}{3}$。 \n4. 最后，我们利用切比雪夫不等式估计$P(|\\bar{X}-\\mu|<\\frac{1}{8})$。由切比雪夫不等式，我们有$P(|\\bar{X}-\\mu|\\geq \\frac{1}{8})\\leq \\frac{Var(\\bar{X})}{(\\frac{1}{8})^2}=\\frac{\\frac{1}{64}\\cdot\\frac{1}{3}}{(\\frac{1}{8})^2}=\\frac{1}{3}$。所以，$P(|\\bar{X}-\\mu|<\\frac{1}{8})\\geq 1-\\frac{1}{3}=\\frac{2}{3}$。 因此，$|\\bar{X}-\\mu|<\\frac{1}{8}$的概率不小于$\\frac{2}{3}$，答案是C。",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设总体$X\\sim N\\left(\\mu，\\sigma^2\\right)，\\sigma^2$已知，给定样本$X_1，X_2，\\ldots，X_n$，对总体均值$\\mu$进行检验，令$H_0:\\mu=\\mu_0，H_1:\\mu\\neq\\mu_0$，则____",
+          "options": [
+            "若显著性水平 $\\alpha=0.05$ 下拒绝 $H_0$ ，则 $\\alpha=0.01$ 下必拒绝 $H_0$.",
+            "若显著性水平 $\\alpha=0.05$ 下接受 $H_0$ ，则 $\\alpha=0.01$ 下必拒绝 $H_0$",
+            "若显著性水平 $\\alpha=0.05$ 下拒绝 $H_0$ ，则 $\\alpha=0.01$ 下接受 $H_0$",
+            "若显著性水平$\\alpha=0.05$下接受 $H_0$ ，则 $\\alpha=0.01$ 下也接受$H_0$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 首先，显著性水平α是用来衡量拒绝原假设的风险程度，即当原假设实际上是正确的情况下，我们错误地拒绝原假设的概率。显著性水平越小，我们拒绝原假设的标准就越严格。\n2. 接着，我们分析选项：(A) 若显著性水平α=0.05下拒绝H0，则α=0.01下必拒绝H0。这个选项是错误的，因为当显著性水平变小时，拒绝原假设的标准变得更严格，所以不能得出这个结论；(B) 若显著性水平α=0.05下接受H0，则α=0.01下必拒绝H0。这个选项也是错误的，因为当显著性水平变小时，拒绝原假设的标准变得更严格，但不能得出必然拒绝H0的结论；(C) 若显著性水平α=0.05下拒绝H0，则α=0.01下接受H0。这个选项是错误的，因为当显著性水平变小时，拒绝原假设的标准变得更严格，所以不能得出这个结论；(D) 若显著性水平α=0.05下接受H0，则α=0.01下也接受H0。这个选项是正确的，因为当显著性水平变小时，拒绝原假设的标准变得更严格，如果在较高的显著性水平下接受原假设，那么在较低的显著性水平下也应该接受原假设。",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设二维随机变量$(X,Y)$的概率密度函数为:$f(x,y)=\\left\\{\\begin{array}{lc}a(x+y),&0<x<2,0<y<1\\\\0,&\\text{其他}\\end{array}\\right.$,则常数$a=$____",
+          "options": [
+            "$\\frac{1}{3}$",
+            "2",
+            "3",
+            "$\\frac{1}{2}$"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 首先，对于二维随机变量$(X,Y)$，其概率密度函数$f(x,y)$需满足归一性，即$\\iint_{-\\infty}^{\\infty} f(x,y) \\, dx \\, dy = 1$。\n2. 其次，我们需要计算概率密度函数在定义域内的二重积分。根据题目给定的定义域，我们有：$\\iint_{0}^{2}\\iint_{0}^{1} a(x+y) \\, dy \\, dx$。\n3. 接着，我们计算二重积分。首先对y积分，得到$\\int_{0}^{1} a(x+y) \\, dy = a[x + \\frac{1}{2}(y^2)]_{0}^{1} = a(x + \\frac{1}{2})$。然后对x积分，得到$\\int_{0}^{2} a(x + \\frac{1}{2}) \\, dx = a[\\frac{1}{2}(x^2 + x)]_{0}^{2} = 3a$。\n4. 最后，根据归一性，我们有$3a = 1$，解得常数$a = \\frac{1}{3}$。",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设随机变量$X$和$Y$相互独立，且X$\\sim N(0，1)，Y\\sim N(0$，2)，则$D\\left(X^2Y^2\\right)=$____",
+          "options": [
+            "10",
+            "20",
+            "32",
+            "45"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设随机变量$(X,Y)$的概率密度为$f(x,y)=\\left\\{\\begin{array}{cc}6y,&0<x<1,0<y<x，\\\\0,&\\text{其他.}\\end{array}\\right.$,$$\\text{则}P\\left(X>\\frac{1}{2}\\mid Y=\\frac{1}{3}\\right)=$$____",
+          "options": [
+            "$\\frac{3}{4}$",
+            "$\\frac{2}{3}$",
+            "$\\frac{1}{4}$",
+            "$\\frac{1}{3}$"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "总体的简单样本,$\\bar{X}$为样本均值,则$D(\\bar{X})=$____",
+          "options": [
+            "$\\frac{3}{80}$",
+            "$\\frac{9}{16}$",
+            "$\\frac{3}{1600}$",
+            "$\\frac{3}{160}$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设总体$X$服从拉普拉斯分布$f(x,\\lambda)=\\frac{1}{4\\lambda}e^{-\\frac{|x|}{2\\lambda}},-\\infty<x<\\infty$,其中$\\lambda>0$。则$E(|X|)=$____",
+          "options": [
+            "$\\frac{1}{2 \\lambda}$",
+            "$\\frac{1}{\\lambda}$",
+            "$2 \\lambda$",
+            "$\\lambda$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$X_1,X_2,\\cdots X_{12}$是来自正态总体$X\\sim N\\left(0,\\sigma^2\\right)$的简单样本,随机变量$Y=\\frac{\\sum_{i=1}^6X_i^2}{\\sum_{j=1}^6X_{j+6}^2}$服从的分布为:____",
+          "options": [
+            "$\\chi^2(6)$",
+            "$\\chi^2(1)$",
+            "$F(5,5)$",
+            "$F(6,6)$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对于任意两个随机变量X和$Y$，若$E(XY)=EX\\cdot EY$，则____",
+          "options": [
+            "$D(X Y)=D(X) \\cdot D(Y)$",
+            "$D(X+Y)=D(X)+D(Y)$",
+            "X和Y独立",
+            "X和Y不相关"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$(X_1,X_2,...,X_n)$是取自总体X的一个样本，X的概率密度如下：$f(x)=\\begin{cases}\\frac12e^{-\\frac{(x-\\mu)}{2}},x\\geq\\mu,\\\\0,其他\\end{cases}$,$\\mu$为未知参数。则$\\mu$的最大似然估计量是.____",
+          "options": [
+            "$\\hat{\\mu}=\\max _{1 \\leq i \\leq n} X_i$",
+            "$\\hat{\\mu}=\\frac13 \\max _{1 \\leq i \\leq n} X_i$",
+            "$\\hat{\\mu}=\\min _{1 \\leq i \\leq n} X_i$",
+            "$\\hat{\\mu}=\\frac12 \\min _{1 \\leq i \\leq n} X_i$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "当事件$A$和$B$同时发生时$C$也发生，则下列式子中成立的是____",
+          "options": [
+            "$P(C)=P(A \\cap B)$",
+            "$P(C) \\leq P(A)+P(B)-1$",
+            "$P(C)=P(A \\cup B)$",
+            "$P(C) \\geq P(A)+P(B)-1$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "$$\n\\text{设}0<P(A)<1，0<P(B)<1\\text{，}\n$$\n$P(A\\mid B)+P(\\bar{A}\\mid\\bar{B})=1$，则____",
+          "options": [
+            "事件A和B互不相容",
+            "事件A和B互相对立",
+            "事件A和B互不独立",
+            "事件A和B相互独立"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设X和Y分别表示扔n次硬币出现正面和反面的次数，则$X，Y$的相关系数为____",
+          "options": [
+            "-1",
+            "0",
+            "\\frac{1}{2}",
+            "1"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设二维随机变量$(X,Y)$在区域$D=\\left\\{(x,y):x^2+y^2<1\\right\\}$内均匀分布,则$X$与$Y$为____",
+          "options": [
+            "独立同分布的随机变量",
+            "独立不同分布的随机变量",
+            "不独立同分布的随机变量",
+            "不独立也不同分布的随机变量"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$X\\sim N(1，4)，Y\\sim N(3，16)，P\\{Y=aX+b\\}=1$，且$\\rho_{XY}=-1$，则____",
+          "options": [
+            "a=2, b=5",
+            "a=-2, b=-5",
+            "a=-2, b=5",
+            "a=2, b=-5"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设总体$X$的分布列如下:\n\n\\begin{tabular}{|c|c|c|c|}\n\\hline$\\boldsymbol{X}$&0&1&2\\\\\n\\hline$\\boldsymbol{p}$&$2/5$&$1/5$&$2/5$\\\\\n\\hline\n\\end{tabular}\n\n$\\left(X_{1},X_{2},\\cdots X_{n}\\right)$是来自于该总体的样本,$X_{(n)}=\\max\\left(X_{1},X_{2},\\cdots X_{n}\\right)$,\n\n(i)$P\\left(\\mathbf{X}_{(n)}=0\\right)=\\left(\\frac{2}{5}\\right)^{n}$,\n(ii)$P\\left(X_{(n)}=1\\right)=\\frac{2}{5}\\left(c_{0}^{1}\\left(\\frac{1}{5}\\right)^{n-1}\\right.$,\n(iii)$P\\left(\\mathbf{X}_{(n)}=2\\right)=1-\\left(\\frac{2}{5}\\right)^{n}$,\n\n上述(i)、(ii)、(iii)中正确个数为____",
+          "options": [
+            "2",
+            "1",
+            "0",
+            "3"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设随机变量(X,Y)的概率密度为$f(x,y)=\\begin{cases}2,0<x<y,0<y<1\\\\0,其他\\end{cases}$.则0<y<1时，f_{X|Y}(x|y)=____",
+          "options": [
+            "$\\begin{cases}\\frac{1}{x}, & 0<y<x, \\\\ 0, & \\text { 其他 }\\end{cases}$",
+            "$\\{\\begin{array}{cl}\\frac{1}{2 x}, & |y|<x, \\\\0, & \\text { 其他}\\end{array}$",
+            "$\\begin{cases}\\frac{1}{y}, & 0<x<y, \\\\ 0, & \\text { 其他. }\\end{cases}$",
+            "$\\begin{cases}\\frac{1}{2y}, & |x|<y, \\\\ 0, & \\text { 其他. }\\end{cases}$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设总体$X$的分布律为\n\n\\begin{tabular}{|l|l|l|l|}\n\\hline$X$&-1&0&2\\\\\n\\hline$P$&$\\frac{1}{3}\\theta$&$1-\\frac{2}{3}\\theta$&$\\frac{1}{3}\\theta$\\\\\n\\hline\n\\end{tabular}\n\n$\\left(X_{1},X_{2},\\cdots,X_{n}\\right)$为来自总体的样本,设有以下四个统计量\n\n(i)$\\frac{3}{n}\\sum_{i=1}^{n}X_{i}$,(ii)$\\left.X_{1}+\\frac{2}{n-1}\\right)_{i=2}^{n}X_{i}$,(iii)$\\frac{3}{5n}\\sum_{i=1}^{n}X_{i}^{2}$,(iv)$\\frac{1}{3n}\\sum_{i=1}^{n}X_{i}^{2}$\n\n在上述四个统计量中,是参数$\\theta$的一致估计量的个数是____",
+          "options": [
+            "0",
+            "2",
+            "1",
+            "3"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$X_1,...,X_4,X_5$相互独立、且都服从N(0,4).设$\\alpha\\in(0,1)$,$k>0$,$P(X_1^2+X_2^2+X_3^2+X_4^2\\le kX_5^2)=\\alpha$则k=____",
+          "options": [
+            "$\\frac{1}{4}F_{\\alpha}(4,1)$",
+            "$\\frac{1}{4}F_{1-\\alpha}(4,1)$",
+            "$4F_{\\alpha}(4,1)$",
+            "$4F_{1-\\alpha}(4,1)$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设$X_1,X_1,\\cdots X_8$为来自总体$X\\sim N\\left(\\mu_1,1\\right)$的简单样本,$\\bar{X},S_1^2$分別是其对应的样本均值与样本方差。$Y_1,Y_1,\\cdots,Y_7$为来自总$Y\\sim N\\left(\\mu_2,1\\right)$的简单样本,$\\bar{Y},S_2^2$分别是其对应的样本均值与样本方差。下列选项正确的是：____",
+          "options": [
+            "$\\sum_{i=1}^8\\left(X_i-\\mu_1\\right)^2+\\sum_{i=1}^7\\left(Y_i-\\mu_2\\right)^2 \\sim \\chi^2(15)$",
+            "$E\\left(\\sum_{i=1}^8\\left(X_i-\\mu_1\\right)^2+\\sum_{i=1}^7\\left(Y_i-\\mu_2\\right)^2\\right)=15$",
+            "$\\mathrm{D}(\\bar{X}+\\bar{Y})=\\frac{1}{8}+\\frac{1}{7}$",
+            "$\\bar{X}-\\bar{Y} \\sim \\mathrm{N}\\left(\\mu_1-\\mu_2, \\frac{1}{8}+\\frac{1}{7}\\right)$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        },
+        {
+          "id": "ceval_paper_probability_and_statistics_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若随机变量X的分布函数为$F(x)=pF_1(x)+qF_2(x)$，其中$F_1(x)$，$F_2(x)$为两个分布函数，常数p，q满足:$p>0$，$q>0$，$p+q=1$，那么X的分布叫作$F_1(x)，F_2(x)$的混合分布.设$\\mu_1，\\mu_2$分别为$F_1(x)，F_2(x)$的期望，$\\sigma_1^2,\\sigma_2^2$分别为$F_1(\\mathrm{x})$，$F_2(\\mathrm{x})$的方差，则$DX=$____",
+          "options": [
+            "$p \\sigma_1^2+q \\sigma_2^2$",
+            "$p^2 \\sigma_1^2+q^2 \\sigma_2^2$",
+            "$p \\sigma_1^2+q \\sigma_2^2+p q\\left(\\mu_1-\\mu_2\\right)^2$",
+            "$p \\sigma_1^2+q \\sigma_2^2+p q\\left(\\sigma_1-\\sigma_2\\right)^2$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "概率统计",
+          "sectionTitle": "C-Eval 开源真题 · 概率统计"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

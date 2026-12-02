@@ -5,6 +5,8 @@
       "id": "calculus_upper_v1",
       "title": "高等数学上册期末 · 12 大母题通关库（17 张真题精编）",
       "subject": "高等数学上册",
+      "category": "archetype",
+      "group": "数理基础",
       "description": "提炼自 10 套《自我检查试题》（17 页约 200 题去重归类），含 12 大母题通关图谱 + 精准验货卷 + 试题十全真模拟卷",
       "tags": [
         "高等数学上册",
@@ -22,6 +24,8 @@
       "id": "linear_algebra_v1",
       "title": "线性代数期末 · 8 大母题通关库",
       "subject": "线性代数",
+      "category": "archetype",
+      "group": "数理基础",
       "description": "涵盖行列式、矩阵逆与秩、含参方程组、向量组极大无关组、特征值、正交对角化与二次型，吃透这 8 个母题稳拿 85+",
       "tags": [
         "线性代数",
@@ -39,6 +43,8 @@
       "id": "probability_stats_v1",
       "title": "概率论与数理统计期末 · 8 大母题通关库",
       "subject": "概率论与数理统计",
+      "category": "archetype",
+      "group": "数理基础",
       "description": "聚焦全概率贝叶斯、二维联合分布、数字特征、中心极限定理、矩估计与极大似然、三大抽样分布与区间估计",
       "tags": [
         "概率论",
@@ -56,6 +62,8 @@
       "id": "college_physics_v1",
       "title": "大学物理（力学·热学·电磁学）· 8 大母题通关库",
       "subject": "大学物理",
+      "category": "archetype",
+      "group": "理化医学",
       "description": "精选微积分运动学、刚体转动、简谐波、热力学循环、高斯定理、安培环路定理与电磁感应 8 大期末高频母题",
       "tags": [
         "大学物理",
@@ -73,6 +81,8 @@
       "id": "data_structures_v1",
       "title": "数据结构期末 · 8 大母题通关库",
       "subject": "数据结构",
+      "category": "archetype",
+      "group": "计算机与工科",
       "description": "覆盖链表逆置、栈队列合法序列、二叉树重建与哈夫曼树、图最短路/MST、哈希 ASL 与排序算法稳定性对比",
       "tags": [
         "数据结构",
@@ -85,6 +95,351 @@
       "version": "1.0.0",
       "updatedAt": "2026-12-02",
       "path": "banks/data-structures.json"
+    },
+    {
+      "id": "ceval_advanced_mathematics_v1",
+      "title": "C-Eval 开源真题库 · 高等数学",
+      "subject": "高等数学",
+      "category": "ceval",
+      "group": "数理基础",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "高等数学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-advanced-mathematics.json"
+    },
+    {
+      "id": "ceval_probability_and_statistics_v1",
+      "title": "C-Eval 开源真题库 · 概率统计",
+      "subject": "概率统计",
+      "category": "ceval",
+      "group": "数理基础",
+      "description": "源自 C-Eval 开源大学考试基准（23 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "概率论",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 23,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-probability-and-statistics.json"
+    },
+    {
+      "id": "ceval_discrete_mathematics_v1",
+      "title": "C-Eval 开源真题库 · 离散数学",
+      "subject": "离散数学",
+      "category": "ceval",
+      "group": "数理基础",
+      "description": "源自 C-Eval 开源大学考试基准（21 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "离散数学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 21,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-discrete-mathematics.json"
+    },
+    {
+      "id": "ceval_college_physics_v1",
+      "title": "C-Eval 开源真题库 · 大学物理",
+      "subject": "大学物理",
+      "category": "ceval",
+      "group": "理化医学",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "大学物理",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-college-physics.json"
+    },
+    {
+      "id": "ceval_college_chemistry_v1",
+      "title": "C-Eval 开源真题库 · 大学化学",
+      "subject": "大学化学",
+      "category": "ceval",
+      "group": "理化医学",
+      "description": "源自 C-Eval 开源大学考试基准（29 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "大学化学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 29,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-college-chemistry.json"
+    },
+    {
+      "id": "ceval_college_programming_v1",
+      "title": "C-Eval 开源真题库 · 大学编程",
+      "subject": "大学编程",
+      "category": "ceval",
+      "group": "计算机与工科",
+      "description": "源自 C-Eval 开源大学考试基准（42 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "程序设计",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 42,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-college-programming.json"
+    },
+    {
+      "id": "ceval_computer_network_v1",
+      "title": "C-Eval 开源真题库 · 计算机网络",
+      "subject": "计算机网络",
+      "category": "ceval",
+      "group": "计算机与工科",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "计网",
+        "408",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-computer-network.json"
+    },
+    {
+      "id": "ceval_operating_system_v1",
+      "title": "C-Eval 开源真题库 · 操作系统",
+      "subject": "操作系统",
+      "category": "ceval",
+      "group": "计算机与工科",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "操作系统",
+        "408",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-operating-system.json"
+    },
+    {
+      "id": "ceval_computer_architecture_v1",
+      "title": "C-Eval 开源真题库 · 计算机组成原理",
+      "subject": "计算机组成原理",
+      "category": "ceval",
+      "group": "计算机与工科",
+      "description": "源自 C-Eval 开源大学考试基准（26 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "计组",
+        "408",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 26,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-computer-architecture.json"
+    },
+    {
+      "id": "ceval_electrical_engineer_v1",
+      "title": "C-Eval 开源真题库 · 电路与电气工程",
+      "subject": "电路与电气工程",
+      "category": "ceval",
+      "group": "计算机与工科",
+      "description": "源自 C-Eval 开源大学考试基准（42 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "电路",
+        "工科"
+      ],
+      "paperCount": 1,
+      "questionCount": 42,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-electrical-engineer.json"
+    },
+    {
+      "id": "ceval_college_economics_v1",
+      "title": "C-Eval 开源真题库 · 大学经济学",
+      "subject": "大学经济学",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（60 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "经济学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 60,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-college-economics.json"
+    },
+    {
+      "id": "ceval_marxism_v1",
+      "title": "C-Eval 开源真题库 · 马克思主义基本原理",
+      "subject": "马克思主义基本原理",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "马原",
+        "思政"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-marxism.json"
+    },
+    {
+      "id": "ceval_mao_zedong_thought_v1",
+      "title": "C-Eval 开源真题库 · 毛概",
+      "subject": "毛概",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（29 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "毛概",
+        "思政"
+      ],
+      "paperCount": 1,
+      "questionCount": 29,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-mao-zedong-thought.json"
+    },
+    {
+      "id": "ceval_modern_chinese_history_v1",
+      "title": "C-Eval 开源真题库 · 中国近现代史纲要",
+      "subject": "中国近现代史纲要",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（28 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "近代史",
+        "思政"
+      ],
+      "paperCount": 1,
+      "questionCount": 28,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-modern-chinese-history.json"
+    },
+    {
+      "id": "ceval_ideological_and_moral_cultivation_v1",
+      "title": "C-Eval 开源真题库 · 思想道德与法治",
+      "subject": "思想道德与法治",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "思修",
+        "思政"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-ideological-and-moral-cultivation.json"
+    },
+    {
+      "id": "ceval_law_v1",
+      "title": "C-Eval 开源真题库 · 大学法学",
+      "subject": "大学法学",
+      "category": "ceval",
+      "group": "思政与经管法",
+      "description": "源自 C-Eval 开源大学考试基准（29 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "法学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 29,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-law.json"
+    },
+    {
+      "id": "ceval_basic_medicine_v1",
+      "title": "C-Eval 开源真题库 · 基础医学",
+      "subject": "基础医学",
+      "category": "ceval",
+      "group": "理化医学",
+      "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "基础医学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 24,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-basic-medicine.json"
+    },
+    {
+      "id": "ceval_clinical_medicine_v1",
+      "title": "C-Eval 开源真题库 · 临床医学",
+      "subject": "临床医学",
+      "category": "ceval",
+      "group": "理化医学",
+      "description": "源自 C-Eval 开源大学考试基准（27 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+      "tags": [
+        "C-Eval",
+        "临床医学",
+        "真题库"
+      ],
+      "paperCount": 1,
+      "questionCount": 27,
+      "archetypeCount": 0,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/ceval-clinical-medicine.json"
     }
   ]
 }

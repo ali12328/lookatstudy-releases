@@ -1,0 +1,521 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_college_chemistry_v1",
+  "title": "C-Eval 开源真题库 · 大学化学",
+  "subject": "大学化学",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（29 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "大学化学",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_college_chemistry_v1",
+      "title": "C-Eval 真题库 · 大学化学（29 题）",
+      "subject": "大学化学",
+      "totalPoints": 58,
+      "timeLimitMin": 58,
+      "questions": [
+        {
+          "id": "ceval_paper_college_chemistry_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列分子中，不存在离域π键的是____",
+          "options": [
+            "$O_3$",
+            "$SO_3$",
+            "$HNO_3$",
+            "$HNO_2$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 首先，离域π键是指分子中存在一个或多个不属于任何一个原子的π电子。\n2. 接着，我们分析选项：(A) $O_3$分子中，氧原子之间存在一个离域π键；(B) $SO_3$分子中，硫原子和氧原子之间存在一个离域π键；(C) $HNO_3$分子中，氮原子和氧原子之间存在一个离域π键；(D) $HNO_2$分子中，氮原子和氧原子之间不存在离域π键，因为氮原子和氧原子之间只有一个共价键，没有多余的π电子。\n3. 根据以上分析，不存在离域π键的分子是$HNO_2$。",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列物质加入电池负极溶液中，使$Zn^{2+}$/$Zn$-$H^+$/$H_2$组成的原电池电动势增大的是____",
+          "options": [
+            "$ZnSO_4$固体",
+            "Zn粒",
+            "$Na_2S$溶液",
+            "$Na_2SO_4$固体"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 首先，我们需要了解$Zn^{2+}$/$Zn$-$H^+$/$H_2$组成的原电池，其中$Zn^{2+}$/$Zn$是负极，$H^+$/$H_2$是正极。\n2. 其次，增大正极的电极电势或降低负极的电极电势可使电池电动势增大。显然，降低负极氧化型的浓度能使负极的电极电势减小。\n3. 分析选项： (A)$ZnSO_4$固体，(B) $Zn$粒和(D)$Na_2SO_4$固体，加入后不会改变电池的还原反应和氧化反应，因此不会使电池电动势增大；(C) $Na_2S$溶液，加入$S^{2-}$使大部分$Zn^{2+}$被沉淀下来，降低了$Zn^{2+}$的浓度，负极电势减小。\n4. 根据以上分析，加入$Na_2S$溶液可以使$Zn^{2+}$/$Zn$-$H^+$/$H_2$组成的原电池电动势增大。",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列各组物质中，制冷效果最好的是____",
+          "options": [
+            "冰",
+            "冰+食盐",
+            "冰+$CaCl_2·6H_2O$",
+            "冰+$CaCl_2$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 首先，我们需要分析选项中各组物质的制冷效果。选项中的冰在部分融化后形成冰水混合物，制冷的最佳效果为0℃，效果差。加入食盐或者$CaCl_2$可以降低冰的熔点，食盐($NaCl$)溶解度较小，且解离出的离子少，因而(冰+食盐)制冷效果不如(冰+$CaCl_2$)；而无水$CaCl_2$溶解过程伴随有水合反应，水合放热，反而会影响制冷效果。$CaCl_2·6H_2O$是$CaCl_2$的水和产物，溶解过程不会伴随水和反应。\n2. 根据以上分析，(冰+$CaCl_2·6H_2O$)制冷效果较为理想。",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列物种中，单电子数最多的是____",
+          "options": [
+            "$Mo(CO)_6$",
+            "$[Cr(H_2O)_6]^{2+}$",
+            "$[Cr(NH_3)_6]^{2+}$",
+            "$[Co(NH_3)_6]^{3+}$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 首先，单电子数指的是一个配位化合物中，中心金属离子外层的未成对电子数目。\n2. 其次，我们需要计算每个配位化合物中的单电子数。对于$Mo(CO)_6$，形成内轨型配合物，杂化轨道类型为$d^2sp^3$，单电子数为1；对于$[Cr(H_2O)_6]^{2+}$，$H_2O$为弱场，形成外轨型配合物，单电子数为4；对于$[Cr(NH_3)_6]^{2+}$，项杂化轨道类型为$sp^3d^2$，单电子数为2；对于$[Co(NH_3)_6]^{3+}$，形成内轨型配合物，单电子数为0。\n3. 最后，单电子数最多的是$[Cr(H_2O)_6]^{2+}$，其单电子数为4。",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知$K^\\theta_{\\alpha_1}(H_2CO_3)=4.3\\times10^{-7}$，$K^\\theta_{\\alpha_2}(H_2CO_3)=5.6\\times10^{-11}$，$0.10mol·L^{-1}$ $NaHCO_3$溶液的pH为____",
+          "options": [
+            "2.3",
+            "6.3",
+            "7.1",
+            "8.3"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 首先，两性物质的pH为$\\frac{1}{2}(-\\lg Ka_1+ \\lg Ka_2)$，其中$Ka_1$，$Ka_2$分别为两性物质对应酸的分步水解的酸度系数。\n2. 其次，$NaHCO_3$是二元弱酸$H_2CO_3$的酸式盐，是两性物质。根据上述公式，可以得到$pH=\\frac{1}{2}(-\\lg Ka_1+ \\lg Ka_2)=1/2(-lg(4.3×10^{-7})-lg(5.6×10^{-11}))=8.3$",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "$HO_2$的沸点比$H_2S$的高,可以从____角度来进行解释。",
+          "options": [
+            "共价键牢固",
+            "变形性",
+            "氢键",
+            "分子间力"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "$Mg(OH)_2$饱和溶液中的$[OH^-]=10^{-4}mol/dm^3$,若往该溶液中加入NaOH溶液,使溶液中$[OH^-]$的浓度变为原来的10倍,则$Mg(OH)_2$的溶解度在理论上将____",
+          "options": [
+            "变为原来的$10^{-3}$倍",
+            "变为原来的$10^{-2}$倍",
+            "变为原来的$10$倍",
+            "不发生变化"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "估计下列分子或离子中，键角最小的是____",
+          "options": [
+            "$NH_3$",
+            "$NO_3^{-}$",
+            "$NF_3$",
+            "$NCl_3$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知$K_b^{\\theta}(NH_3·H_2O)=1.8×10^{-5}$，用$NH_3·H_2O$和$NH_4Cl$配制pH=9.00的缓冲溶液时，c($NH_3·H_2O$)/c($NH_4Cl$)=____",
+          "options": [
+            "5.6",
+            "0.56",
+            "1.8",
+            "3.6"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "根据酸碱质子理论、HCI、HAc和$NH_4^+$酸性由弱到强的顺序为____",
+          "options": [
+            "$NH_4^+<HAc<HCl$",
+            "$HAc<HCl<NH_4^+$",
+            "$NH_4^+<HCl<HAc$",
+            "$HAc<NH_4^+<HCl$"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "二氧化氮通入NaOH溶液，得到的主要产物是____",
+          "options": [
+            "$NaNO_2$",
+            "$NaNO_2$和$O_2$",
+            "$NaNO_3$和NO",
+            "$NaNO_3$和$NaNO_2$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若$[ML_4]^{2+}$的$K_f=a$，$[MY_4]^{2-}$的$K_f=b$，则反应$[ML_4]^{2+}+4Y^-=[MY_4]^{2-}+4L$的平衡常数K为____",
+          "options": [
+            "ab",
+            "a+b",
+            "a/b",
+            "b/a"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "某溶液的pH=0.04,则其中$H^+$的浓度为____",
+          "options": [
+            "$0.912mol/dm^3$",
+            "$0.91mol/dm^3$",
+            "$0.9mol/dm^3$",
+            "$1.1mol/dm^3$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在573K时，反应$N_2(g)+3H_2(g)\\rightleftharpoons2NH_3(g)$的$Δ_rG_m^{\\theta}=21.93kJ·mol^{-1}$，则反应的经验平衡常数$K_c/(mol·dm^{-3})^2$为____",
+          "options": [
+            "$4.5×10^{-6}$",
+            "$1.0×10^{-2}$",
+            "$1.9×10^{-1}$",
+            "22.12"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列各对含氧酸中，都是一元酸的是____",
+          "options": [
+            "$H_3BO_3$，$H_3PO_3$",
+            "$H_3PO_3$，$H_2CO_3$",
+            "$H_2CO_3$，$H_3PO_2$",
+            "$H_3BO_3$，$H_3PO_2$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "相同质量的$KHC_2O_4·H_2C_2O_2·2H_2O$标定$0.1000mol/dm^3NaOH$和$0.1000mol/dm^3c_{1/5KMnO_4}$的酸性溶液,反应完全时,消耗的体积为$V_{NaOH}$和$V_{KMnO_4}$,则两者的关系是____",
+          "options": [
+            "$V_{NaOH}=V_{KMnO_4}$",
+            "$V_{NaOH}=3/4V_{KMnO_4}$",
+            "$V_{NaOH}=2V_{KMnO_4}$",
+            "$V_{NaOH}=2/3V_{KMnO_4}$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "常温下以液态形式存在的是____",
+          "options": [
+            "$CrO_3$",
+            "$MnO_2$",
+            "$Mn_2O_7$",
+            "$WO_3$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列说法中，正确的是____",
+          "options": [
+            "单质的焓为零",
+            "反应的热效应就是该反应的摩尔焓变",
+            "单质的摩尔生成焓为零",
+            "由最稳定单质生成1mol化合物时，该化合物的标准摩尔生成含$\\Delta_\\mathfrak{f}H_\\mathfrak{m}^\\mathfrak{e}$等于该生成反应的$\\Delta_\\mathfrak{r}H_\\mathfrak{m}^\\mathfrak{e}$"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "比较原子核外2s和2p原子轨道的能量，____",
+          "options": [
+            "所有原子两者都相等",
+            "所有原子两者都不等",
+            "H的两者相等",
+            "Ne的两者相等"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列说法正确的是____",
+          "options": [
+            "两种难溶电解质,其中$K^{\\theta}_{sp}$小的溶解度一定小",
+            "两种难溶电解质,其中$K^{\\theta}_{sp}$小的溶解度一定小",
+            "盐效应、酸效应﹑配位效应都会增加难溶电解质的溶解度",
+            "同离子效应使难溶电解质的溶解度变小,也使$K^{\\theta}_{sp}$变小"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "原子序号为24的元素的基态原子，其核外电子排布为____",
+          "options": [
+            "[Ar]3d6",
+            "[Ar]3d54s1",
+            "[Ar]3d44s2",
+            "[Ar]4s24p4"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "根据VSEPR理论，二硫化碳分子应该是____",
+          "options": [
+            "直线型",
+            "钝角三角形",
+            "等边三角形",
+            "其他三个都不对"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列物质中不是一元酸的是____",
+          "options": [
+            "$H_3BO_3$",
+            "$HNO_2$",
+            "$H_3PO_3$",
+            "$H[Ag(CN)_2]$"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "卤素单质中，在NaOH溶液中不发生歧化反应的是____",
+          "options": [
+            "$F_2$",
+            "$Cl_2$",
+            "$Br_2$",
+            "$I_2$"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q25",
+          "number": "25",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对于一个化学反应来说，下列说法中正确的是____",
+          "options": [
+            "标准反应吉布斯自由能变化值越负，反应速率越快",
+            "标准反应焓变越负，反应速率越快",
+            "活化能越大，反应速率越快",
+            "活化能越小，反应速率越快"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q26",
+          "number": "26",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "等体积混合pH=1.0与pH=3.0的两种一元强酸溶液，混合溶液pH为____",
+          "options": [
+            "0.3",
+            "1.3",
+            "1.5",
+            "2"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q27",
+          "number": "27",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "用NaOH滴定$H_3BO_3$时，加入多元醇的作用是____",
+          "options": [
+            "沉淀剂",
+            "螯合剂",
+            "氧化剂",
+            "还原剂"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q28",
+          "number": "28",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "HCl，HBr，HI三种物质的沸点依次升高的主要原因是____",
+          "options": [
+            "范德华力减小",
+            "取向力增大",
+            "诱导力增大",
+            "色散力增大"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        },
+        {
+          "id": "ceval_paper_college_chemistry_v1_q29",
+          "number": "29",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "____都是广度性质。",
+          "options": [
+            "$C_v$，Q，V，S",
+            "w，U，V，H",
+            "P，U，V，G",
+            "$\\mu_i$，U，H，S"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学化学",
+          "sectionTitle": "C-Eval 开源真题 · 大学化学"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

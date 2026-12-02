@@ -1,0 +1,1048 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_college_economics_v1",
+  "title": "C-Eval 开源真题库 · 大学经济学",
+  "subject": "大学经济学",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（60 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "经济学",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_college_economics_v1",
+      "title": "C-Eval 真题库 · 大学经济学（60 题）",
+      "subject": "大学经济学",
+      "totalPoints": 120,
+      "timeLimitMin": 90,
+      "questions": [
+        {
+          "id": "ceval_paper_college_economics_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "考虑以下小型开放经济的数据：Y=1000，C=700，G=150，I=250-1000r*。如果世界利率为5%，那么小型开放经济的净出口为____。",
+          "options": [
+            "50",
+            "-50",
+            "150",
+            "-150"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 首先，小型开放经济的净出口公式：NX = S - I，其中NX表示净出口，S表示储蓄，I表示投资。\n2. 其次，根据国民账户恒等式，Y = C + I + G + NX，可以得到S = Y - C - G。将数据代入得到S = 150。\n3. 接着，根据题目中的数据计算投资，I = 250 - 1000r*，其中r*表示世界利率。将r* = 5%代入得到I = 200。\n4. 最后，计算净出口。将步骤2和步骤3的结果代入净出口公式，得到NX = S - I = 150 - 200 = -50。",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知一垄断企业成本函数为TC=5Q2+20Q+10，产品的需求函数为Q=140-P。利润最大化的产量为____。",
+          "options": [
+            "10",
+            "5",
+            "3",
+            "15"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 首先，垄断企业的利润最大化产量是当边际收益MR等于边际成本MC时。因此，我们需要求出该企业的边际收益和边际成本函数。\n2. 其次，求出总收益TR。$TR=P*Q=140Q-Q^2$。\n3. 接着，通过总收益TR求出边际收益MR函数，即$MR=\\dfrac{\\Delta TR}{\\Delta Q}=140-2Q$。\n4. 最后，通过成本函数TC求出边际成本MC函数，即$MC=\\frac{\\Delta TC}{\\Delta Q}=20+10Q$。\n5. 根据上述计算，我们将边际收益函数和边际成本函数相等，即$140-2Q=20+10Q$，解得$Q=10$。因此，利润最大化的产量为10。",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如果消费与实际利率负相关，则______。",
+          "options": [
+            "IS曲线更平坦",
+            "IS曲线更陡峭",
+            "LM曲线更平坦",
+            "LM曲线更陡峭"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 首先，我们需要了解IS-LM模型中的两条曲线：IS曲线和LM曲线。IS曲线表示货币市场和实物市场的平衡关系，LM曲线表示货币市场和利率的平衡关系。\n2. 其次，我们需要知道实际利率的定义，实际利率是指扣除通货膨胀后的名义利率。\n3. 最后，我们考虑IS曲线。消费与实际利率负相关说明消费减少会使得利率增加，同时将使得投资减少，因而收入减少得更多，IS曲线更平坦。",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如果所有产品的生产都增加了10%，且所有价格都下降了10%，会发生以下哪一种情况？____",
+          "options": [
+            "真实GDP增加10%，名义GDP减少10%",
+            "真实GDP增加10%，名义GDP不变",
+            "真实GDP不变，名义GDP增加10%",
+            "真实GDP不变，名义GDP减少10%"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 首先，名义GDP是指按当前价格计算的GDP，真实GDP是指按不变价格计算的GDP。\n2. 其次，GDP = 价格水平 × 产量。我们分析题目中的情况。所有产品的生产都增加了10%，意味着产量增加了10%；所有价格都下降了10%，意味着价格水平下降了10%。真实GDP的变动只反映生产的产量的变动，产量增加10%，真实GDP增加10%。而价格下降会导致名义GDP的下降，因此名义GDP在真实GDP的基础上下降10%， 结果基本没有发生变化。\n3. 因此，根据第2步的分析，答案应该是B。",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如果边际技术替代率MRTSLK小于劳动与资本的价格之比，为使成本最小，该厂商应该____。",
+          "options": [
+            "同时增加资本和劳动",
+            "同时减少资本和劳动",
+            "减少资本，增加劳动",
+            "增加资本，减少劳动"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 首先，边际技术替代率MRTSLK表示单位资本和单位劳动力之间的替代关系，即单位资本的增加可以替代多少单位劳动力。\n2. 如果MRTSLK小于劳动与资本的价格之比，说明：生产中劳动替代资本的比率小于价值中劳动替代资本的比率，即劳动相对过多、资本过少。因此，厂商应该用更多的资本去替代劳动，即增加资本，减少劳动。",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在完全竞争厂商的短期均衡产量上，AR小于SAC但大于AVC，则厂商____",
+          "options": [
+            "亏损，立即停产",
+            "亏损，但应继续生产",
+            "亏损，生产或不生产都可以",
+            "获得正常利润，继续生产"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在一般情况下，供给曲线____",
+          "options": [
+            "向右上方倾斜",
+            "向右下方倾斜",
+            "斜率为正",
+            "斜率为负"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "无差异曲线上任一点斜率的绝对值代表了____",
+          "options": [
+            "消费者为了提高效用而获得另一些商品时愿意放弃的某一种商品的数量",
+            "消费者花在各种商品上的货币总值",
+            "两种商品的价格的价格比率",
+            "在确保消费者效用不变的情况下，一种商品和另一种商品的交换比率"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若供给曲线上每一点的点弹性都等于1，则供给曲线只能是一条____",
+          "options": [
+            "过原点的45线",
+            "过原点的直线",
+            "平行于横轴的直线",
+            "垂直于横轴的直线"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "技术进步一般会导致____",
+          "options": [
+            "供给曲线右移",
+            "供给量沿着供给曲线减少",
+            "一个人增加他所消费的所有商品的数量",
+            "供给量沿着供给曲线增加"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "兰德只买激光唱片和棒棒糖，他有固定收入，不能借钱，当他沿着预算约束移动时____",
+          "options": [
+            "激光唱片的价格在改变，而其收入和棒棒糖的价格不变",
+            "棒棒糖的价格在改变，而其收入和激光唱片的价格不变",
+            "激光唱片和棒棒糖的价格在改变，而其收入不变",
+            "激光唱片和棒棒糖的价格及其收入都不变"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于宏观经济政策的选择，下列说法中错误的是____。",
+          "options": [
+            "当经济陷入流动性陷阱时，建议采用财政政策而非货币政策",
+            "当挤出效应很明显时，采取货币政策更能够成功",
+            "在古典世界里，应该采用货币政策而不是财政政策",
+            "在古典世界里，给定的货币数量的变化对收入水平的影响最小"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "长期平均成本曲线呈U形的原因在于____",
+          "options": [
+            "边际效用递减规律",
+            "边际生产力递减规律",
+            "生产由规模经济向规模不经济变动",
+            "生产的一般规律"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "劳动市场上存在三个工人，每人的保留工资分别为2000元/月、1800元/月、1500元/月，并且在劳动市场上三人的要求工资均为保留工资。如果厂商同时雇佣这三个人，月工资为2000元/月。这三个工人能得到的经济租为____元。",
+          "options": [
+            "0、200、500",
+            "均为500",
+            "均为200",
+            "均为0"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列哪一项不列入国内生产总值的核算？____",
+          "options": [
+            "出口到国外的一批货物",
+            "经纪人为一座旧房买卖收取的一笔佣金",
+            "政府给贫困家庭发放的一笔救济金",
+            "保险公司收到一笔家庭财产保险"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如果某一种商品的价格下跌10%,由此导致人们用于购买该商品的货币支出增加5%,则需求曲线在这一区域内的需求价格弹性为____",
+          "options": [
+            "富有弹性",
+            "完全无弹性",
+            "缺乏弹性，但不是完全无弹性",
+            "具有单位弹性"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "当两种商品中一种商品的价格发生变动时，这两种商品的需求量都同时增加或减少，则这两种商品的需求交叉价格弹性为____",
+          "options": [
+            "正值",
+            "负值",
+            "0",
+            "1"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "社会技术进步导致部分人不适应工作岗位要求，由此产生的失业属于____。",
+          "options": [
+            "自愿性失业",
+            "结构性失业",
+            "需求不足的失业",
+            "摩擦性失业"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "科斯定理假设交易成本为____",
+          "options": [
+            "0",
+            "1",
+            "大于1",
+            "大于0小于1"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "供给的增加会降低价格，除非____。",
+          "options": [
+            "供给是完全无弹性的",
+            "需求是完全有弹性的",
+            "需求量增加",
+            "需求高度缺乏弹性"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "根据费雪的消费理论，如果实际利率为正，那么____。",
+          "options": [
+            "用第一期的收入衡量的第二期消费成本低于同等数量的第一期消费",
+            "第二期的收入比第一期的同等数量的收入值得更多",
+            "消费者将不愿借钱，从而其第一期的消费小于第一期的收入",
+            "A、B、C均正确"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "劳动力参与率反映的是____。",
+          "options": [
+            "成年劳动力占成年人口的比率",
+            "成年人就业比率",
+            "劳动力就业比率",
+            "劳动力就业比率与失业比率之和"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "财政政策和货币政策的有效性在很大程度上取决于____。",
+          "options": [
+            "决策人的意愿",
+            "IS和LM曲线的交点",
+            "IS和LM曲线的斜率",
+            "货币供应量"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "使用自有资金也应计算利息收入，这种利息从成本角度看是____",
+          "options": [
+            "固定成本",
+            "隐含成本",
+            "会计成本",
+            "生产成本"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q25",
+          "number": "25",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "无差异曲线是一条具有负斜率的直线，则说明____。",
+          "options": [
+            "商品是完全替代的",
+            "边际效用不再递减",
+            "偏好是非凸的",
+            "偏好不具有单调性"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q26",
+          "number": "26",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "当一国人均GDP极低时____",
+          "options": [
+            "它注定要永远穷下去",
+            "它必定是一个小国",
+            "由于“追求效应“，它有较迅速增长的潜力",
+            "资本增加对产量的影响微乎其微"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q27",
+          "number": "27",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "微观经济学的基本假设之一是____假设",
+          "options": [
+            "经济人",
+            "社会人",
+            "自我实现人",
+            "复杂人"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q28",
+          "number": "28",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "I=Px·X+Py·Y是消费者的____",
+          "options": [
+            "需求函数",
+            "效用函数",
+            "预算约束方程",
+            "不确定"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q29",
+          "number": "29",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "完全竞争市场中，行业面临的需求曲线是____。",
+          "options": [
+            "一条向右下方倾斜的曲线",
+            "一条向右上方倾斜的曲线",
+            "一条水平线",
+            "一条向左上方倾斜的曲线"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q30",
+          "number": "30",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "根据完全竞争市场的条件，以下哪些行业最接近完全竞争行业____",
+          "options": [
+            "家电行业",
+            "汽车行业",
+            "蔬菜行业",
+            "玉米行业"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q31",
+          "number": "31",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在得出棉花种植户的供给曲线时，下列除哪一个因素以外，其余均保持为常数____",
+          "options": [
+            "土壤的肥沃程度",
+            "棉花种植面积",
+            "技术水平",
+            "棉花的价格"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q32",
+          "number": "32",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "新凯恩斯主义者认为，劳动供过于求时，____。",
+          "options": [
+            "会产生非自愿性失业",
+            "工资会跌落",
+            "一方面会产生非自愿性失业，一方面工资会跌落",
+            "工资并不会跌落，非自愿性失业也不会产生"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q33",
+          "number": "33",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "消费者的根本问题是____",
+          "options": [
+            "在预算约束内实现效用最大化",
+            "在一定的效用水平内实现预算约束最小化",
+            "在预算约束内实现效用最小化",
+            "在一定的效用水平内实现预算约束最大化"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q34",
+          "number": "34",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在计划经济时代，许多商品经常短缺。在市场经济时代，人们通常能够买到需要的商品。这是因为：____",
+          "options": [
+            "计划经济时代比市场经济时代的生产能力更低",
+            "计划经济时代比市场经济时代的消费水平更高",
+            "市场经济时代生产者的道德更加高尚，处处为消费者着想",
+            "市场价格引导了生产者和需求者的自利行为，达到人们满意的程度"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q35",
+          "number": "35",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列哪种情况使总收益增加？____",
+          "options": [
+            "需求缺乏弹性，提高价格",
+            "需求缺乏弹性，降低价格",
+            "需求富有弹性，提高价格",
+            "需求单位弹性，降低价格"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q36",
+          "number": "36",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在均衡价格下____",
+          "options": [
+            "价格趋于下降",
+            "供给量超过需求量",
+            "价格趋于上升",
+            "价格不应变动"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q37",
+          "number": "37",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在资本完全流动的条件下，如果一国外汇市场实行间接标价法，而且该经济可以用浮动汇率的蒙代尔-弗莱明模型准确描述，那么，在均衡状态下，给定其他条件不变，当国内税收增加时，会导致____。",
+          "options": [
+            "总收入下降，汇率上升，贸易余额上升",
+            "总收入不变，汇率上升，贸易余额下降",
+            "总收入上升，汇率下降，贸易余额上升",
+            "总收入不变，汇率下降，贸易余额上升"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q38",
+          "number": "38",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "企业购买生产要素所引起的成本为____",
+          "options": [
+            "显成本",
+            "隐成本",
+            "固定成本",
+            "机会成本"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q39",
+          "number": "39",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "一厂商的生产函数为f(x，y，z)=(x+y)0.5z0.5，三种要素x，y，z的价格为1，2，3。假如y价格升为原来的2倍，其他两种的价格不变，则总的生产成本____。",
+          "options": [
+            "增加了50%",
+            "增加了2倍",
+            "不变",
+            "以上说法都不对"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q40",
+          "number": "40",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如果增加一单位劳动可减少三单位资本且能使产量不变，则MRTSLK为____",
+          "options": [
+            "1/3",
+            "3",
+            "1",
+            "6"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q41",
+          "number": "41",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知某商品的需求量增加80%，而同期消费者的收入却增加了40%，则该商品很可能是____。",
+          "options": [
+            "必需品",
+            "奢侈品",
+            "一般低档商品",
+            "吉芬商品"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q42",
+          "number": "42",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "假定本国的重要贸易伙伴由于实行货币扩张而发生了较为严重的通货膨胀，在固定汇率制度之下，下面哪种情况描述的是合理的?____",
+          "options": [
+            "本国贸易逆差",
+            "政府采取措施令货币贬值",
+            "投机行为将会稳定汇率",
+            "本国货币供给减少"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q43",
+          "number": "43",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "当厂商支付高于市场工资的效率工资时____。",
+          "options": [
+            "经济在充分就业的状态下运行",
+            "存在对劳动力的过剩供给",
+            "不存在非自愿性失业",
+            "劳动力市场在效率工资水平下出清"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q44",
+          "number": "44",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "成本函数[C=f（Q）]表示的是____",
+          "options": [
+            "支出一定成本与在一定价格下的不同要素最大购买量间的关系",
+            "成本与产量之间的关系",
+            "成本随产量的变化而变化",
+            "产量随着成本的变化而变化"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q45",
+          "number": "45",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "甲公司是垄断厂商，利润为100万元。现有乙公司，欲进入同一市场。如果乙公司不进入，自然没有收益。如果乙公司选择进入，甲公司可以选择接纳和阻挠，如果选择容纳，则两个公司都可以获得利润50万元，如果选择阻挠，则两家公司都会损耗50万元，这个博弈的均衡解为____。",
+          "options": [
+            "乙公司进入，甲公司接纳",
+            "乙公司不进入，甲公司接纳",
+            "乙公司进入，甲公司阻挠",
+            "乙公司不进入，甲公司阻挠"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q46",
+          "number": "46",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "政府对餐馆的营业收入征收20%的营业税；营业收入以餐馆向顾客开具发票的总金额来确定。法律规定顾客有权索取发票。假定发票对于顾客没有任何价值，因此顾客都不开发票。这时，政府为了增加税收，推出了发票抽奖的活动。每开具100元的发票，顾客可从政府那里得到的中奖收入为10元。根据科斯定理并运用供求理论，你预计政府引入这一做法的后果是：____",
+          "options": [
+            "顾客开发票；政府税收增加，餐馆收入下降",
+            "顾客不开发票，政府税收不变，餐馆收入下降",
+            "顾客不开发票，政府税收不变，餐馆收入不变",
+            "顾客开发票，政府税收不变，餐馆收入不变"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q47",
+          "number": "47",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在一条狭窄的巷子里，两个年轻人骑着自行车相向而行，每个人都有两个策略，即或者选择“冲过去”，或者选择“避让”。如果选择避让，不管对方采取什么策略，他得到的收益都是0，如果一人采取“冲过去”的战略，那么如果对方采取“避让”，他得到的收益是9；如果对方不避让，他得到的收益是-36。这个博弈有两个纯策略纳什均衡和____。",
+          "options": [
+            "一个混合策略纳什均衡，即两个人都以80%的概率选择“避让”，以20%的概率选择“冲过去”",
+            "一个混合策略纳什均衡，即一个人以20%的概率选择“避让”，另一个人以80%的概率选择“冲过去”",
+            "一个混合策略纳什均衡，即两个人都以40%的概率选择“避让”，以60%的概率选择“冲过去”",
+            "没有混合策略纳什均衡"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q48",
+          "number": "48",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "假设一国的β=0.8，政府购买支出减少了100亿元，由此产生的政府财政盈余通过减少等额的税收来抵消。那么，对国民收入的影响为____。",
+          "options": [
+            "增加500亿元",
+            "增加400亿元",
+            "减少100亿元",
+            "政府购买支出减少额为税收所抵消，故对国民收入没有影响"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q49",
+          "number": "49",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "如图所示，两个消费者的无差异曲线相切于E1、E2、E3，这意味着____。",
+          "options": [
+            "对于消费者1而言，E1的效用水平高于E2",
+            "对于消费者2而言，E3的效用水平高于E2",
+            "E2属于帕累托最优状态，E1和E3不属于帕累托最优状态",
+            "E1、E2、E3都属于帕累托最优状态"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q50",
+          "number": "50",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "洛伦兹曲线越是向横轴凸出____",
+          "options": [
+            "基尼系数就越大，收入就越不平等",
+            "基尼系数就越大，收入就越平等",
+            "基尼系数就越小，收入就越不平等",
+            "基尼系数就越小，收入就越平等"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q51",
+          "number": "51",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "序数效用论对消费者偏好的假设包括____",
+          "options": [
+            "边际效用递减",
+            "货币边际效用不变",
+            "传递性",
+            "不饱和性"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q52",
+          "number": "52",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在不考虑税收和补贴的情况下，企业将资本的租金成本计算为____。",
+          "options": [
+            "实际利率",
+            "资本品价格×(名义利率减去通货膨胀率再加上折旧率)",
+            "名义利率减去折旧率",
+            "名义利率"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q53",
+          "number": "53",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若在d曲线上某一点的Ed=3，P=6，则相应的MR为____",
+          "options": [
+            "MR=2",
+            "MR=4",
+            "MR=18",
+            "MR=1"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q54",
+          "number": "54",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "垄断竞争厂商获得最大利润的方法有____",
+          "options": [
+            "质量竞争",
+            "调整价格从而确定产量",
+            "广告竞争",
+            "上述方法都可以"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q55",
+          "number": "55",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "根据生命周期假说，消费者的消费对积累的财富的比率的变化情况是____。",
+          "options": [
+            "在退休前，这个比率是上升的，退休后，这个比率是下降的",
+            "在退休前后，这个比率保持不变",
+            "在退休前后，这个比率都下降",
+            "在退休前，这个比率下降，退休后，则会上升"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q56",
+          "number": "56",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "某股票的β值为1.8，股票市场报酬率是10%，市场无风险报酬率为6%。按照资本资产定价模型，该股票的预期报酬率是____。",
+          "options": [
+            "0.122",
+            "0.132",
+            "0.142",
+            "0.152"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q57",
+          "number": "57",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列各项不属于政府购买的是____。",
+          "options": [
+            "地方政府办三所中学",
+            "政府给低收入者提供一笔住房补贴",
+            "政府订购一批军火",
+            "政府建造办公大楼"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q58",
+          "number": "58",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "垄断竞争厂商的长期均衡与短期均衡的区别是长期均衡的____",
+          "options": [
+            "P=ACmin",
+            "厂商的主观需求曲线与长期平均成本曲线相切",
+            "P=AC",
+            "主观需求曲线与客观需求曲线相交"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q59",
+          "number": "59",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "外部效应可以产生于____",
+          "options": [
+            "人的消费行为而非生产行为",
+            "人的生产行为而非消费行为",
+            "人的生产行为和消费行为",
+            "以上都不是"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        },
+        {
+          "id": "ceval_paper_college_economics_v1_q60",
+          "number": "60",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "兰德只买激光唱片和棒棒糖，他有固定收入，不能借钱，当他沿着预算约束移动时____",
+          "options": [
+            "激光唱片的价格在改变，而其收入和棒棒糖的价格不变",
+            "棒棒糖的价格在改变，而其收入和激光唱片的价格不变",
+            "激光唱片和棒棒糖的价格在改变，而其收入不变",
+            "激光唱片和棒棒糖的价格及其收入都不变"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学经济学",
+          "sectionTitle": "C-Eval 开源真题 · 大学经济学"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

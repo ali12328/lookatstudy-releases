@@ -1,0 +1,742 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_college_programming_v1",
+  "title": "C-Eval 开源真题库 · 大学编程",
+  "subject": "大学编程",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（42 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "程序设计",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_college_programming_v1",
+      "title": "C-Eval 真题库 · 大学编程（42 题）",
+      "subject": "大学编程",
+      "totalPoints": 84,
+      "timeLimitMin": 84,
+      "questions": [
+        {
+          "id": "ceval_paper_college_programming_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在有n(n>1000)个元素的升序数组A中查找关键字x。查找算法的伪代码如下所示。\nk=0;\nwhile(k<n且A[k]<x)k=k+3；\nif(k<n且A[k]==x)查找成功；\nelse if(k-1<n且A[k-1]==x)查找成功；\nelse if(k-2<n且A[k-2]==x)查找成功；\nelse 查找失败；\n本算法与折半查找算法相比，有可能具有更少比较次数的情形是____",
+          "options": [
+            "当 x 不在数组中",
+            "当 x 接近数组开头处",
+            "当 x 接近数组结尾处",
+            "当 x 位于数组中间位置"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 首先，我们需要了解折半查找算法的基本思想：在有序数组中查找关键字，每次将查找区间缩小一半，直到找到或者确定不存在为止。假设x所在位置为n，则查找次数为log_2n\n2. 接着，我们分析给出的查找算法。该算法使用步长为3的跳跃方式，从数组开头开始查找，直到找到第一个大于等于x的元素或者查找到数组结尾。然后，再在跳跃过的3个元素中查找x，如果找到则查找成功，否则查找失败。查找次数为n/3+2\n3. 显然一般情况下n/3+2>log_2n，只有 x 在开头处 n/3+2 好",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "先序序列为a，b，c的不同二叉树的个数是____",
+          "options": [
+            "3",
+            "5",
+            "4",
+            "6"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 我们可以通过手动构建二叉树的方式来确定不同先序序列为a，b，c的二叉树个数。对于三个节点的二叉树，根据先序遍历的特点，a节点必须是根节点，那么b和c节点的分布共有5种情况：(1) b是a的左子树，c是a的右子树；(2) b是a的左子树，c是b的左子树；(3) b是a的左子树，c是b的右子树；(4) b是a的右子树，c是b的左子树；(5) b是a的右子树，c是b的右子树。",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若森林F有15条边、25个结点，则F包含树的个数是____",
+          "options": [
+            "8",
+            "9",
+            "10",
+            "11"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 首先，一个有n个结点的树有n-1条边，每棵树就会造成边的数量比结点数量少1\n3. 接着，仅根无入分支。那么现在边的数量比结点数量少了25-15=10。\n4. 所以，我们得到森林F包含10棵树。",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "#include<iostream.h>\n#define SQR(x) x*x\nvoid main()\n{\nint a=10,k=2,m=1;\na/=SQR(k+m);cout<<a;\n}\n执行上面的C++程序后，a的值是____。",
+          "options": [
+            "10",
+            "2",
+            "9",
+            "0"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 首先，我们需要了解在这个程序中，SQR的 x 不是一个变量，编译器SQR(k+m)会被替换成k+m*k+m。\n2. 其次，我们来分析程序的执行过程。SQR(k+m)=k+m*k+m的值为5。因此，a/=SQR(k+m)会被解释为a=a/SQR(k+m)，即a=a/5。由于a的初始值为10，因此a的值变为2。",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在C++中，编写一个内联函数func,使用类型int的参数，求其平方并返回，返回值为int类型，下列定义____是正确的",
+          "options": [
+            "int func(int x) {return (x*x);}",
+            "inline int func(int x) {return (x*x);}",
+            "int inline func(int x) {return (x*x);}",
+            "int func(int x) {return (x*x);}"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "1. 内联函数的inline需要放在前面。",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "当采用分块查找时，数据的组织方式为____",
+          "options": [
+            "数据分成若干块， 每块内数据有序",
+            "数据分成若干块， 每块内数据不必有序， 但块间必须有序， 每块内最大（ 或最小） 的数据组成索引块",
+            "数据分成若干块， 每块内数据有序， 但块间必须有序， 每块内最大（ 或最小） 的数据组成索引块",
+            "数据分成若干块， 每块（ 除最后一块外） 中数据个数需相同"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "实现一个银行系统，包括存钱、取钱、转账等多项业务，最恰当的资源组合方式是____",
+          "options": [
+            "继承",
+            "重载",
+            "组合",
+            "实例化"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "#include<iostream.h>\nclass date\n{\nprivate:\nint day,month,year;\npublic:\ndate(){}\ndate(int x,int y,int z){day=x;month=y,year=z;}\nvoid set(){day=1;month=10;year=2002;}\nvoid display(){cout<<day<<\"/\"<<month<<\"/\"<<year<<\"\";}\n};\nvoid main()\n{\ndate day1;\ndate day2(10,10,2002);\nday1.set();\nday1.display();\nday2.display();\n}\n上面C++程序运行的结果是____。",
+          "options": [
+            "10/10/2002 1/10/2002",
+            "1/10/2002 10/10/2002",
+            "10/10/2002 10/10/2002",
+            "1/10/2002 1/10/2002"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "假定A是一个类的名字，下面四个语句总共会引发类A构造函数的调用多少次____\n①A *p=newA;\n②A p2[10];\n③A p3;\n④A *p4[10];",
+          "options": [
+            "11",
+            "12",
+            "21",
+            "22"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "有以下程序代码\n#include<iostream>\nusing namespace std;\nclass integer{\npublic:\ninteger(int value=0):value(value){}\ninteger operator+(integer itg){\nreturn value+=itg.value;\n}\nfriend ostream&operator<<(ostream&os,integer&it){\nreturn os<<it.value;\n}\nprivate:\nint value;\n};\nint main()\n{\ninteger i;\ninteger ii;\nii=2+i;\ncout<<\"i=\"<<i<<\",\";\ncout<<\"ii=\"<<ii<<endl;\nreturn 0;\n}\n编译情况或运行时输出是____",
+          "options": [
+            "i=0 ,ii=2",
+            "i=2 ,ii=2",
+            "i=0 ,ii=0",
+            "编译错误"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在以下各种查找方法中，平均查找时间与结点个数无关的查找方法是____",
+          "options": [
+            "顺序查找",
+            "折半查找",
+            "哈希查找",
+            "分块查找"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "读下面C++程序：\n#include<iostream.h>\nclass vehicle{\nprotected:\nint wheels;\npublic:\nvehicle(int in_wheels=4){wheels=in_wheels;}\nint get_wheels(){return wheels;}\n};\nvoid main()\n{\nvehicle unicyclel;\nvehicle unicycle2(3);\ncout<<\"Theunickele1has\"<<unicyclel.get_wheels()<<\"wheel.\\n\";\ncout<<\"Theunickele2has\"<<unicycle2.get_wheels()<<\"wheel.\\n\";\n}\n编译后输出结果为____。",
+          "options": [
+            "The unicycle1 has 0 wheel.\nThe unicycle2 has 3 wheel.",
+            "The unicycle1 has 4 wheel.\nThe unicycle2 has 4 wheel.",
+            "The unicycle1 has 4 wheel.\nThe unicycle2 has 3 wheel.",
+            "The unicycle1 has 0 wheel.\nThe unicycle2 has 4 wheel."
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "以下说法正确的是____",
+          "options": [
+            "在const成员函数中不可以使用this指针；",
+            "在static成员函数中不可以使用this 指针；",
+            "抽象类的成员函数都是纯虚函数；",
+            "抽象类的派生类必须实现抽象类中的纯虚函数。"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "一个n个顶点的连通无向图，其边的个数至少为____",
+          "options": [
+            "n-1",
+            "n",
+            "n+1",
+            "nlogn"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在C++程序中出现____情况时，将引发一个异常。",
+          "options": [
+            "在 main 函数的结尾少了一个大括号",
+            "for 循环语法错误",
+            "被零除或数组溢出",
+            "数组没有被赋满值"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "线性表若采用链式存储结构时，要求内存中可用存储单元的地址____。",
+          "options": [
+            "必须是连续的",
+            "部分地址必须是连续的",
+            "一定是不连续的",
+            "连续不连续都可以"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在类中说明的友元函数时____",
+          "options": [
+            "必须声明在私有成员部分",
+            "必须声明在共有成员部分",
+            "必须声明在类开始处",
+            "可以声明在类中任何地方"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对有14个元素的有序表A[1..14]作二分查找，查找元素A[6]时的被比较元素依次为____",
+          "options": [
+            "A[l], A[2], A[3], A[4]",
+            "A[l], A[14], A[7], A[4]",
+            "A[7], A[5], A[3], A[6]",
+            "A[7], A[3], A[5], A[6]"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列概念____体现了面向对象的多态性。",
+          "options": [
+            "虚基类",
+            "虚函数",
+            "对象容器",
+            "封装"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若有定义char s[]={'1','2','3','0','0','4','5'};则cout<<s的结果为____",
+          "options": [
+            "1230045",
+            "12300",
+            "1230",
+            "123"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在C++中，数据封装要解决的问题是____。",
+          "options": [
+            "数据规范化排列",
+            "数据高速转换",
+            "避免数据丢失",
+            "保证数据完整性"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在顺序表（长度为127）中插入一个元素平均要移动____个元素。",
+          "options": [
+            "8",
+            "63.5",
+            "63",
+            "7"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于左值引用，下列用法或叙述不正确的是____",
+          "options": [
+            "引用可以先定义，再赋值；",
+            "引用可以作为函数参数；",
+            "函数可以返回引用；",
+            "引用是另一个有名字变量的别名。"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "现今的软件或是操作系统往往都有32位和64位的不同的版本，主要的区别就是32位的应用程序中，使用32个二进制位（即4字节）来表示内存地址，64位软件则是用64个二进制位表示内存地址。于是，当我们在将一个程序编译为64位的程序时，有下列语句\ncout<<sizeof(int)<<\"\"<<sizeof(int*)<<\"\";\ncout<<sizeof(double)<<\"\"<<sizeof(double*)<<endl;\n其输出会是____;",
+          "options": [
+            "4 4 8 8",
+            "4 4 8 4",
+            "4 8 8 8",
+            "4 8 4 8"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q25",
+          "number": "25",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下述哪一条是顺序存储结构的优点？____",
+          "options": [
+            "存储密度大",
+            "插入运算方便",
+            "删除运算方便",
+            "可方便地用于各种逻辑结构的存储表示"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q26",
+          "number": "26",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "将一棵有100个结点的完全二叉树从根这一层开始，每一层上从左到右依次对结点进行编号，根结点的编号为1，则编号为49的结点的左孩子编号为____。",
+          "options": [
+            "98",
+            "99",
+            "50",
+            "48"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q27",
+          "number": "27",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面哪种数据结构最适合用于创建一个优先级队列？____",
+          "options": [
+            "栈",
+            "双向链表",
+            "单向链表",
+            "堆"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q28",
+          "number": "28",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于多态性，下列说法错误的是____",
+          "options": [
+            "C++语言的多态性分为编译时的多态性和运行时的多态性；",
+            "运行时的多态性可通过虚函数和函数重载实现；",
+            "编译时的多态性可通过模板实现；",
+            "实现运行时多态性的机制称为动态多态性。"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q29",
+          "number": "29",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于构造函数，下列说法错误的是____",
+          "options": [
+            "构造函数必须指定类型说明；",
+            "构造函数的函数名与类名相同；",
+            "构造函数可以设置缺省参数；",
+            "构造函数可以重载。"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q30",
+          "number": "30",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "对于栈操作数据的原则是____。",
+          "options": [
+            "先进先出",
+            "后进先出",
+            "后进后出",
+            "不分顺序"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q31",
+          "number": "31",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设栈S和队Q的初始状态均为空，元素abcdef依次通过栈S，一个元素出栈后即进队Q，若6个元素出栈的序列是cefdba，则栈S的容量至少应该是____",
+          "options": [
+            "6",
+            "4",
+            "3",
+            "2"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q32",
+          "number": "32",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下面关于模版说法正确的是____。",
+          "options": [
+            "类模版提供了一种对类中类型进行参数化的方法; 在实例化模版类时，实际的数据类型会代替与类成员或方法相关联的类型参数",
+            "类模版中必须包含类成员与类方法",
+            "不可以用自定义的数据类型实例化一个模版类",
+            "类模版中类方法的参数必须用占位符替代，而不能使用实际数据类型"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q33",
+          "number": "33",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "现有一棵无重复关键字的AVL树，对其进行中序遍历可得到一个降序序列。下列关于该AVL树的叙述中，正确的是：____",
+          "options": [
+            "根结点的度一定为 2",
+            "树中最小元素一定是叶结点",
+            "最后插入的元素一定是叶结点",
+            "树中最大元素一定是无左子树"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q34",
+          "number": "34",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "计算算法的时间复杂度是属于一种____的方法。",
+          "options": [
+            "事前统计",
+            "事前分析估算",
+            "事后统计",
+            "事后分析估算"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q35",
+          "number": "35",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "假定AB为一个类，r2是AB类的对象，执行“AB r1=3;”时将自动调用该类的____",
+          "options": [
+            "带一个整型参数的构造函数",
+            "无参构造函数",
+            "赋值运算符重载函数",
+            "拷贝构造函数"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q36",
+          "number": "36",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列排序算法中，元素的移动次数与关键字的初始排列次序无关的是____",
+          "options": [
+            "直接插入排序",
+            "冒泡排序",
+            "基数排序",
+            "快速排序"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q37",
+          "number": "37",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "线性链表不具有的特点是____。",
+          "options": [
+            "随机访问",
+            "不必事先估计所需存储空间大小",
+            "插入与删除时不必移动元素",
+            "所需空间与线性表长度成正比"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q38",
+          "number": "38",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "设有一个递归算法如下：\nint fact(int n){\nif(n<=0)return 1;\nelse return n*fact(n-1);\n}\n下面正确的叙述是____",
+          "options": [
+            "计算fact(n)需要执行n次递归",
+            "fact(7)=5040",
+            "此递归算法最多只能计算到fact(8)",
+            "以上结论都不对"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q39",
+          "number": "39",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "在C++中，一个函数为void f(int=1,char='a'),另一个函数为void f(int),则它们____。",
+          "options": [
+            "不能在同一程序中定义",
+            "可以在同一程序中定义并可重载",
+            "可以在同一程序中定义，但不可重载",
+            "以上说法都不正确"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q40",
+          "number": "40",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "已知一个有向图的邻接矩阵表示，要删除所有从第i个结点发出的边，应____。",
+          "options": [
+            "将邻接矩阵的第i行删除",
+            "将邻接矩阵的第i行元素全部置为0",
+            "将邻接矩阵的第i列删除",
+            "将邻接矩阵的第i列元素全部置为0"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q41",
+          "number": "41",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "—组关键字序列A(12,14,3,16,8,7,10,17,5,11,9,6,13,15,4),为排成递增序利用堆排序的方法建立的初始的堆为____",
+          "options": [
+            "（ 3， 4， 5, 8， 9， 7, 6, 17， 16， 14， 11， 12， 13， 15， 10 )",
+            "( 3， 5, 4, 8, 9， 7, 6， 17， 16， 14, 11， 12, 13， 15， 10 )",
+            "( 17, 16, 15, 14, 11, 13, 10, 12, 5, 8, 9, 6, 7， 3， 4 )",
+            "( 17, 16, 14, 15, 11, 13, 10, 12, 5, 8, 9, 6, 7, 3, 4 )"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        },
+        {
+          "id": "ceval_paper_college_programming_v1_q42",
+          "number": "42",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "若一个线性表中最常用的操作是取第1个元素和我第1个元素的前趋元素，则采用____存储方式最节省时间。",
+          "options": [
+            "顺序表",
+            "单链表",
+            "双链表",
+            "单循环链表"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "大学编程",
+          "sectionTitle": "C-Eval 开源真题 · 大学编程"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}

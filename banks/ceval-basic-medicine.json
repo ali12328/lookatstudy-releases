@@ -1,0 +1,436 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "ceval_basic_medicine_v1",
+  "title": "C-Eval 开源真题库 · 基础医学",
+  "subject": "基础医学",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "源自 C-Eval 开源大学考试基准（24 道带答案真题），既可进考场刷概念，也可直接作为 AI 导师讲题与出题的本地真题资源库",
+  "tags": [
+    "C-Eval",
+    "基础医学",
+    "真题库"
+  ],
+  "papers": [
+    {
+      "id": "ceval_paper_basic_medicine_v1",
+      "title": "C-Eval 真题库 · 基础医学（24 题）",
+      "subject": "基础医学",
+      "totalPoints": 48,
+      "timeLimitMin": 48,
+      "questions": [
+        {
+          "id": "ceval_paper_basic_medicine_v1_q1",
+          "number": "1",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列选项中，符合原癌基因概念的是____",
+          "options": [
+            "是正常基因",
+            "是细胞癌基因",
+            "是肿瘤抑制基因",
+            "凋亡调节基因"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 原癌基因是正常存在的基因，正常并不导致肿瘤，选项A正确。只有发生某些异常时才会使细胞发生恶性转化，成为细胞癌基因，选项B错误。\n2. 原癌基因不是肿瘤抑制基因和凋亡调节基因，选项C、D错误。",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q2",
+          "number": "2",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "栓塞时常伴有DIC发生，主要见于____",
+          "options": [
+            "脂肪栓塞",
+            "空气栓塞",
+            "血栓栓塞",
+            "羊水栓塞"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 栓塞时常伴有DIC发生，主要见于羊水栓塞，选项D正确。这是因为羊水中含有多量类似于组织凝血活酶的促凝物质，进入血液循环中可激活外源性凝血系统，形成大量微血栓，又因此过程中大量凝血因子及纤维蛋白原被消耗，故纤溶系统激活导致纤溶亢进及凝血障碍，最终引起DIC。",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q3",
+          "number": "3",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "急性细菌性痢疾早期的结肠病变为____",
+          "options": [
+            "假膜性炎",
+            "浆液性炎",
+            "卡他性炎",
+            "表面化脓性炎"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "1. 急性细菌性痢疾早期病变为急性卡他性炎，后期发展成为假膜性炎。",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q4",
+          "number": "4",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列各项，属于肿瘤的是____",
+          "options": [
+            "错构瘤",
+            "动脉瘤",
+            "室壁瘤",
+            "骨软骨瘤"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "1. 错构瘤用来描述受累器官的正常组织在发育过程中出现错误的组合、排列，因而导致了类瘤样的畸形，A错误；动脉瘤、室壁瘤等均不是真性肿瘤，B、C错误。\n2. 骨软骨瘤是儿童期常见的良性骨肿瘤，D正确。",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q5",
+          "number": "5",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "血吸虫虫卵引起的病变主要发生在____",
+          "options": [
+            "大肠壁和肝脏",
+            "肠系膜静脉",
+            "门静脉",
+            "肺和肠"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "1. 血吸虫虫卵引起的病变主要发生在乙状结肠壁、直肠壁和肝，也可见于回肠末段、阑尾、升结肠、肺、脑等处。",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q6",
+          "number": "6",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "不属于第二信使的物质是____",
+          "options": [
+            "cAMP",
+            "cGMP",
+            "$IP_3$",
+            "胰岛素"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q7",
+          "number": "7",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "脱羧酶的辅酶____",
+          "options": [
+            "生物素",
+            "叶酸",
+            "磷酸吡哆醛",
+            "硫胺素"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q8",
+          "number": "8",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于湿性坏疽的描述，不正确的是____",
+          "options": [
+            "合并腐败菌感染",
+            "具有恶臭味",
+            "常有全身中毒症状",
+            "坏死组织与健康组织之间界限清楚"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q9",
+          "number": "9",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "肺梗死形成的先决条件是____",
+          "options": [
+            "组织疏松",
+            "严重淤血",
+            "蛋白含量高",
+            "侧支循环不充分"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q10",
+          "number": "10",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "关于维生素缺乏症的叙述，不正确的是____",
+          "options": [
+            "维生素A缺乏——夜盲症",
+            "维生素D缺乏——软骨病",
+            "维生素$B_1$ 缺乏——脚气病",
+            "维生素$B_6$缺乏——口角炎"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q11",
+          "number": "11",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "cGMP能激活____",
+          "options": [
+            "磷脂酶C",
+            "蛋白激酶A",
+            "蛋白激酶G",
+            "酪氨酸蛋白激酶"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q12",
+          "number": "12",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "全身营养不良时，首先发生萎缩的组织或器官是____",
+          "options": [
+            "骨骼肌",
+            "脂肪组织",
+            "肝",
+            "脑"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q13",
+          "number": "13",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列愈合属于完全再生的是____",
+          "options": [
+            "神经修复",
+            "皮肤瘢痕",
+            "心梗后心肌修复",
+            "骨折愈合"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q14",
+          "number": "14",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "PCR反应中，所设计引物的长度一般为____",
+          "options": [
+            "5～10个核苷酸",
+            "15～30个核苷酸",
+            "<50个核苷酸",
+            "长度任意"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q15",
+          "number": "15",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "转氨酶的辅酶____",
+          "options": [
+            "生物素",
+            "叶酸",
+            "磷酸吡哆醛",
+            "硫胺素"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q16",
+          "number": "16",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列肝细胞坏死的病变中，病毒性肝炎最常见的病理变化是____",
+          "options": [
+            "溶解性坏死",
+            "嗜酸性坏死",
+            "点状坏死",
+            "碎片坏死"
+          ],
+          "correctAnswer": "A",
+          "referenceSolution": "标准答案：A",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q17",
+          "number": "17",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "肝脏在脂类代谢中所特有的作用是____",
+          "options": [
+            "将糖转变为脂肪",
+            "由胆固醇转变为胆汁酸",
+            "生成酮体",
+            "合成磷脂"
+          ],
+          "correctAnswer": "C",
+          "referenceSolution": "标准答案：C",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q18",
+          "number": "18",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "导致甲状腺肿大最常见的原因是____",
+          "options": [
+            "垂体肿瘤",
+            "缺碘",
+            "自身免疫反应",
+            "先天性疾患"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q19",
+          "number": "19",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "肝是生成尿素的唯一器官，是由于肝细胞含有____",
+          "options": [
+            "谷氨酸脱氢酶",
+            "谷丙转氨酶",
+            "谷草转氨酶",
+            "精氨酸酶"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q20",
+          "number": "20",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "血清与血浆的区别在于血清内无____",
+          "options": [
+            "维生素",
+            "糖类",
+            "代谢产物",
+            "纤维蛋白原"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q21",
+          "number": "21",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "可直接激活蛋白激酶C的是____",
+          "options": [
+            "cAMP",
+            "cGMP",
+            "$IP_3$",
+            "DAG"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q22",
+          "number": "22",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "下列哪项原因不引起萎缩____",
+          "options": [
+            "肾盂积水",
+            "慢性肝淤血",
+            "垂体功能低下",
+            "四氯化碳中毒"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "标准答案：D",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q23",
+          "number": "23",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "以$IP_3$和DAG为第二信使的双信号途径是____",
+          "options": [
+            "cAMP-蛋白激酶途径",
+            "$Ca^{2+}$-磷脂依赖性蛋白激酶途径",
+            "cGMP-蛋白激酶途径",
+            "酪氨酸蛋白激酶途径"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        },
+        {
+          "id": "ceval_paper_basic_medicine_v1_q24",
+          "number": "24",
+          "kind": "choice",
+          "points": 2,
+          "prompt": "乙型脑炎的特征性病变是____",
+          "options": [
+            "血管淋巴套形成",
+            "软化灶形成",
+            "胶质细胞增生",
+            "卫星现象"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "标准答案：B",
+          "knowledgeTag": "基础医学",
+          "sectionTitle": "C-Eval 开源真题 · 基础医学"
+        }
+      ],
+      "attempts": {},
+      "createdAt": "2026-12-02T10:30:00.000Z",
+      "updatedAt": "2026-12-02T10:30:00.000Z"
+    }
+  ]
+}
