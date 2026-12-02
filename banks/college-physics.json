@@ -1,0 +1,330 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "college_physics_v1",
+  "title": "大学物理（力学·热学·电磁学）· 8 大母题通关库",
+  "subject": "大学物理",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "精选微积分运动学、刚体转动、简谐波、热力学循环、高斯定理、安培环路定理与电磁感应 8 大期末高频母题",
+  "tags": [
+    "大学物理",
+    "力学",
+    "电磁学"
+  ],
+  "blueprint": {
+    "id": "college_physics_v1_bp",
+    "title": "大学物理期末 · 8 大母题通关图谱",
+    "subject": "大学物理",
+    "sourceNote": "精选微积分运动学、刚体转动、简谐波、热力学循环、高斯定理、安培环路定理与电磁感应 8 大期末高频母题",
+    "archetypes": [
+      {
+        "id": "ph_a1",
+        "title": "质点变加速运动学（链式法则分离变量）",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 12,
+        "signals": [
+          "给 a(v) 或 a(x) 而非 a(t)，求 v(x) 或 x(t)"
+        ],
+        "templateSteps": [
+          "见到 a(v) 求 v(x) 立刻换写 a = v·dv/dx",
+          "分离变量两边带上下限（初态到末态）定积分"
+        ],
+        "pitfalls": [
+          "把变加速运动错套匀加速公式 v^2-v_0^2=2ax"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q1",
+            "label": "母题1",
+            "prompt": "质点沿 $x$ 轴作直线运动，加速度 $a = -kv^2$，初速度为 $v_0$（$t=0, x=0$），求速度 $v$ 随位置 $x$ 的函数 $v(x)$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a2",
+        "title": "刚体定轴转动（滑轮+重物联立方程）",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "有质量的滑轮/圆盘/细杆 + 细绳挂重物"
+        ],
+        "templateSteps": [
+          "对每个平动物体列牛顿第二定律 F=ma",
+          "对每个转动刚体列转动定律 M=Jα",
+          "补纯滚动/不打滑约束 a=Rα，联立解出 a 与张力 T"
+        ],
+        "pitfalls": [
+          "把有质量滑轮两侧绳子张力当成相等（必须区分 T_1, T_2！）"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q2",
+            "label": "母题2",
+            "prompt": "质量为 $M$、半径为 $R$ 的均匀圆盘（$J=\\frac{1}{2}MR^2$）可绕中心水平光滑轴转动，盘边缘绕细绳挂质量为 $m$ 的重物。静止释放后求重物下落加速度 $a$ 与绳张力 $T$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a3",
+        "title": "高斯定理求对称带电体电场",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "球对称 / 无限长柱对称 / 无限大平面对称带电体求 E(r)"
+        ],
+        "templateSteps": [
+          "按对称性选高斯面（球面 4πr^2 / 柱面 2πrL）",
+          "分区间计算高斯面内包裹的总电荷 q_内",
+          "套 E·S = q_内/ε_0 写出分段电场公式"
+        ],
+        "pitfalls": [
+          "求柱内/球内电场时把全部电荷当成 q_内"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q4",
+            "label": "母题4",
+            "prompt": "半径为 $R$ 的均匀带电球体，电荷体密度为 $\\rho$，用高斯定理求球内（$r<R$）与球外（$r>R$）的电场强度 $E(r)$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a4",
+        "title": "安培环路定理求对称磁场",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 14,
+        "signals": [
+          "无限长圆柱导体 / 同轴电缆 / 螺绕环求 B(r)"
+        ],
+        "templateSteps": [
+          "取同轴圆环作安培环路（周长 2πr）",
+          "按电流面密度算穿过环路的净电流 I_内（注意反向电流相减）",
+          "套 B·2πr = μ_0 I_内"
+        ],
+        "pitfalls": [
+          "忽略电流方向符号导致同轴电缆内外电流没相减"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q5",
+            "label": "母题5",
+            "prompt": "半径为 $R$ 的无限长均匀载流圆柱导体，总电流 $I$ 均匀分布在截面上，求柱内（$r<R$）与柱外（$r>R$）的磁感应强度 $B(r)$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a5",
+        "title": "法拉第电磁感应（微元磁通 + 动生/感生电动势）",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "直导线旁矩形线圈 / 磁场中旋转或平动导体棒"
+        ],
+        "templateSteps": [
+          "非均匀磁场先取窄条微元 dS=b·dr 积分算出总磁通 Φ",
+          "套 ε = -dΦ/dt；动生直棒用 dε = (v×B)·dl 积分"
+        ],
+        "pitfalls": [
+          "非均匀磁场直接把 B 当常数乘面积"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q6",
+            "label": "母题6",
+            "prompt": "长直导线通有电流 $I(t)=I_0\\sin\\omega t$，旁有一共面矩形线圈（宽 $a$、高 $b$，近边距导线 $d$），求线圈中的感生电动势 $\\mathcal{E}$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a6",
+        "title": "平面简谐波方程与初相判别",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 12,
+        "signals": [
+          "给波形图或原点振动方程，写波动方程 y(x,t)"
+        ],
+        "templateSteps": [
+          "确定振幅 A、角频率 ω、波速 u（u=λ/T）",
+          "由某点位置与速度方向用旋转矢量法定初相 φ",
+          "沿 +x 传播用 t - x/u，沿 -x 传播用 t + x/u"
+        ],
+        "pitfalls": [
+          "正向传播把 t - x/u 错写成 t + x/u"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q3",
+            "label": "母题3",
+            "prompt": "一平面简谐波沿 $x$ 轴正向传播，波速 $u=10\\text{m/s}$，原点处振动方程 $y_0 = 0.04\\cos(2\\pi t + \\frac{\\pi}{3})\\text{m}$，写出波动方程。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a7",
+        "title": "热力学第一定律与理想气体循环效率",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 12,
+        "signals": [
+          "等温/等压/等容/绝热四过程求 ΔE, A, Q 与效率 η"
+        ],
+        "templateSteps": [
+          "ΔE 永远只看初末温度：(i/2)νRΔT（单原子 i=3，双原子 i=5）",
+          "分过程算做功 A（等容 0，等压 pΔV，等温 νRT ln(V_2/V_1)），再由 Q=ΔE+A 求热",
+          "循环效率 η = 净功 / 总吸热（只累加 Q>0 的过程！）"
+        ],
+        "pitfalls": [
+          "算循环效率时分母把放热也加了进去"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q7",
+            "label": "母题7",
+            "prompt": "$1\\text{mol}$ 双原子理想气体（$i=5$）经历等压膨胀，体积由 $V_1$ 增至 $2V_1$，初温 $T_1$，求内能增量 $\\Delta E$、对外做功 $A$ 与吸热 $Q$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ph_a8",
+        "title": "波动光学：双缝干涉 / 薄膜半波损失 / 单缝衍射",
+        "tier": "tier3",
+        "frequency": 7,
+        "estScore": 8,
+        "signals": [
+          "劈尖/牛顿环/增透膜厚度，或明暗纹条件"
+        ],
+        "templateSteps": [
+          "先查折射率大小判断两个反射面有无「半波损失（+λ/2）」",
+          "光程差 δ = 2ne + 半波损失，明纹=kλ，暗纹=(k+1/2)λ"
+        ],
+        "pitfalls": [
+          "光从光疏射向光密才产生半波损失，漏算或多算 λ/2"
+        ],
+        "samples": [
+          {
+            "paperId": "ph_verify_v1",
+            "questionId": "ph_q8",
+            "label": "母题8",
+            "prompt": "在杨氏双缝干涉实验中，若将整个装置浸入折射率为 $n$ 的透明液体中，相邻明纹间距将（ ）。"
+          }
+        ],
+        "mastered": false
+      }
+    ],
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  "papers": [
+    {
+      "id": "ph_verify_v1",
+      "title": "大学物理期末 · 8 大母题精准验货卷",
+      "subject": "大学物理",
+      "timeLimitMin": 90,
+      "questions": [
+        {
+          "id": "ph_q1",
+          "number": "母题1",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "质点运动学微积分",
+          "prompt": "质点沿 $x$ 轴作直线运动，加速度 $a = -kv^2$，初速度为 $v_0$（$t=0, x=0$），求速度 $v$ 随位置 $x$ 的函数 $v(x)$。",
+          "referenceSolution": "用链式法则 $a = \\frac{dv}{dt} = v\\frac{dv}{dx} = -kv^2$，分离变量 $\\frac{dv}{v} = -k\\,dx$，积分得 $v(x) = v_0 e^{-kx}$。"
+        },
+        {
+          "id": "ph_q2",
+          "number": "母题2",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "刚体定轴转动与角动量",
+          "prompt": "质量为 $M$、半径为 $R$ 的均匀圆盘（$J=\\frac{1}{2}MR^2$）可绕中心水平光滑轴转动，盘边缘绕细绳挂质量为 $m$ 的重物。静止释放后求重物下落加速度 $a$ 与绳张力 $T$。",
+          "referenceSolution": "重物：$mg - T = ma$；圆盘：$TR = J\\alpha = \\frac{1}{2}MR^2 \\cdot \\frac{a}{R} \\Rightarrow T = \\frac{1}{2}Ma$。联立解得 $a = \\frac{2mg}{M+2m}$，$T = \\frac{Mmg}{M+2m}$。"
+        },
+        {
+          "id": "ph_q3",
+          "number": "母题3",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "简谐振动与平面简谐波方程",
+          "prompt": "一平面简谐波沿 $x$ 轴正向传播，波速 $u=10\\text{m/s}$，原点处振动方程 $y_0 = 0.04\\cos(2\\pi t + \\frac{\\pi}{3})\\text{m}$，写出波动方程。",
+          "referenceSolution": "正向传播把 $t$ 替换为 $t - x/u$：$y(x,t) = 0.04\\cos\\left[2\\pi\\left(t - \\frac{x}{10}\\right) + \\frac{\\pi}{3}\\right]$。"
+        },
+        {
+          "id": "ph_q4",
+          "number": "母题4",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "高斯定理求对称电场",
+          "prompt": "半径为 $R$ 的均匀带电球体，电荷体密度为 $\\rho$，用高斯定理求球内（$r<R$）与球外（$r>R$）的电场强度 $E(r)$。",
+          "referenceSolution": "取同心球面高斯面：$E\\cdot 4\\pi r^2 = q_{\\text{内}}/\\varepsilon_0$。\n$r<R$：$q_{\\text{内}}=\\frac{4}{3}\\pi r^3\\rho \\Rightarrow E = \\frac{\\rho r}{3\\varepsilon_0}$；\n$r>R$：$q_{\\text{内}}=\\frac{4}{3}\\pi R^3\\rho \\Rightarrow E = \\frac{\\rho R^3}{3\\varepsilon_0 r^2}$。"
+        },
+        {
+          "id": "ph_q5",
+          "number": "母题5",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "安培环路定理求磁场",
+          "prompt": "半径为 $R$ 的无限长均匀载流圆柱导体，总电流 $I$ 均匀分布在截面上，求柱内（$r<R$）与柱外（$r>R$）的磁感应强度 $B(r)$。",
+          "referenceSolution": "取同轴圆形安培环路：$B\\cdot 2\\pi r = \\mu_0 I_{\\text{内}}$。\n$r<R$：$I_{\\text{内}} = I\\frac{r^2}{R^2} \\Rightarrow B = \\frac{\\mu_0 I r}{2\\pi R^2}$；\n$r>R$：$B = \\frac{\\mu_0 I}{2\\pi r}$。"
+        },
+        {
+          "id": "ph_q6",
+          "number": "母题6",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "法拉第电磁感应电动势",
+          "prompt": "长直导线通有电流 $I(t)=I_0\\sin\\omega t$，旁有一共面矩形线圈（宽 $a$、高 $b$，近边距导线 $d$），求线圈中的感生电动势 $\\mathcal{E}$。",
+          "referenceSolution": "微元磁通 $d\\Phi = \\frac{\\mu_0 I}{2\\pi r} b\\,dr$，积分得 $\\Phi = \\frac{\\mu_0 b I}{2\\pi}\\ln\\frac{d+a}{d}$。求导 $\\mathcal{E}=-\\frac{d\\Phi}{dt} = -\\frac{\\mu_0 b I_0\\omega}{2\\pi}\\ln\\frac{d+a}{d}\\cos\\omega t$。"
+        },
+        {
+          "id": "ph_q7",
+          "number": "母题7",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "热力学第一定律循环效率",
+          "prompt": "$1\\text{mol}$ 双原子理想气体（$i=5$）经历等压膨胀，体积由 $V_1$ 增至 $2V_1$，初温 $T_1$，求内能增量 $\\Delta E$、对外做功 $A$ 与吸热 $Q$。",
+          "referenceSolution": "等压 $T_2=2T_1$：$\\Delta E = \\frac{5}{2}R T_1$，$A = p\\Delta V = R T_1$，$Q = \\Delta E + A = \\frac{7}{2}R T_1$。"
+        },
+        {
+          "id": "ph_q8",
+          "number": "母题8",
+          "kind": "choice",
+          "points": 8,
+          "knowledgeTag": "光学干涉与衍射条纹",
+          "prompt": "在杨氏双缝干涉实验中，若将整个装置浸入折射率为 $n$ 的透明液体中，相邻明纹间距将（ ）。",
+          "options": [
+            "变为原来的 $n$ 倍",
+            "变为原来的 $1/n$",
+            "保持不变",
+            "变为原来的 $n^2$ 倍"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "液体中波长 $\\lambda' = \\lambda/n$，条纹间距 $\\Delta x = \\frac{D}{d}\\lambda'$ 变为原来的 $1/n$，选 B。"
+        }
+      ],
+      "totalPoints": 100,
+      "attempts": {},
+      "createdAt": "2026-12-02T10:00:00.000Z",
+      "updatedAt": "2026-12-02T10:00:00.000Z"
+    }
+  ]
+}

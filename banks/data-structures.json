@@ -1,0 +1,328 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "data_structures_v1",
+  "title": "数据结构期末 · 8 大母题通关库",
+  "subject": "数据结构",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "覆盖链表逆置、栈队列合法序列、二叉树重建与哈夫曼树、图最短路/MST、哈希 ASL 与排序算法稳定性对比",
+  "tags": [
+    "数据结构",
+    "计算机专业课",
+    "期末必考"
+  ],
+  "blueprint": {
+    "id": "data_structures_v1_bp",
+    "title": "数据结构期末 · 8 大母题通关图谱",
+    "subject": "数据结构",
+    "sourceNote": "覆盖链表逆置、栈队列合法序列、二叉树重建与哈夫曼树、图最短路/MST、哈希 ASL 与排序算法稳定性对比",
+    "archetypes": [
+      {
+        "id": "ds_a1",
+        "title": "二叉树前/后+中序重建与遍历",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "给前序+中序（或后序+中序）画二叉树并求第三种遍历"
+        ],
+        "templateSteps": [
+          "前序首（或后序尾）必为根",
+          "在中序里用根切出左、右两半，按长度回前/后序同步切分递归"
+        ],
+        "pitfalls": [
+          "前序+后序无法唯一确定二叉树（单侧孩子有歧义）"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q1",
+            "label": "母题1",
+            "prompt": "已知一棵二叉树的前序遍历序列为 `ABDECFG`，中序遍历序列为 `DBEAFGC`，画出该二叉树并写出后序遍历序列。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a2",
+        "title": "哈夫曼树构造、编码与 WPL 速算",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 12,
+        "signals": [
+          "给定一组权值求哈夫曼树、哈夫曼编码与带权路径长度 WPL"
+        ],
+        "templateSteps": [
+          "每次挑最小两个权值合并成新结点放回集合，重复 n-1 次",
+          "WPL 速算捷径：直接把所有新建的「非叶子分支结点权值」全部相加！"
+        ],
+        "pitfalls": [
+          "忘了把合并出来的新结点放回候选集参与下一轮最小比较"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q2",
+            "label": "母题2",
+            "prompt": "给定权值集合 $\\{2, 3, 5, 7, 11\\}$，构造哈夫曼树并计算其带权路径长度 $WPL$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a3",
+        "title": "哈希表构造与 ASL（成功/不成功）计算",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 12,
+        "signals": [
+          "线性探测 / 拉链法处理冲突，求查找成功与查找失败 ASL"
+        ],
+        "templateSteps": [
+          "逐个插入并标出每个元素的探测次数，求平均得 ASL_成功",
+          "ASL_失败：只对散列函数值域 0..p-1（注意不是表长 m！）逐格数到空槽步数再除以 p"
+        ],
+        "pitfalls": [
+          "ASL_失败把分母错写成表长 m 或元素个数 n（应为模数 p！）"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q4",
+            "label": "母题4",
+            "prompt": "关键字序列 `{19, 14, 23, 1, 68, 20, 84}`，哈希函数 $H(k) = k \\bmod 11$，表长 11，用线性探测再散列处理冲突，求等概率查找成功的平均查找长度 $ASL_{\\text{成功}}$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a4",
+        "title": "快排/堆排/归并趟次手算与稳定性背表",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "写出一趟快排/建初堆结果，或考排序复杂度与稳定性"
+        ],
+        "templateSteps": [
+          "不稳定四大金刚口诀：「快些选堆」（快排、希尔、选择、堆排不稳定，其余稳定）",
+          "快排一趟：右指针先找比枢轴小的换到左坑，左指针找大的换到右坑"
+        ],
+        "pitfalls": [
+          "快排最坏时间是 O(n^2)（有序时），不是 O(n log n)"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q5",
+            "label": "母题5",
+            "prompt": "对序列 `{49, 38, 65, 97, 76, 13, 27}` 以首个元素 `49` 为枢轴执行一趟快速排序，写出划分后的结果；并列出常见排序中**稳定**且最坏时间 $O(n\\log n)$ 的排序算法。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a5",
+        "title": "图的遍历、最小生成树（Prim/Kruskal）与 Dijkstra",
+        "tier": "tier1",
+        "frequency": 9,
+        "estScore": 14,
+        "signals": [
+          "手写 Prim/Kruskal 选边序、Dijkstra 每轮 dist 表、拓扑排序与关键路径"
+        ],
+        "templateSteps": [
+          "Prim 按点扩树（稠密图），Kruskal 按边从小到大选且不成环（稀疏图）",
+          "Dijkstra 每轮挑未定最小 dist[u]，仅更新 u 的邻接点"
+        ],
+        "pitfalls": [
+          "Dijkstra 漏更新间接变短的结点，或拓扑排序忘减入度"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q3",
+            "label": "母题3",
+            "prompt": "简述 Dijkstra 单源最短路径算法与 Prim 最小生成树算法的核心区别，并说明为何 Dijkstra 不能处理负权边。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a6",
+        "title": "单链表原地逆置 / 合并 / 删除代码大题",
+        "tier": "tier2",
+        "frequency": 9,
+        "estScore": 14,
+        "signals": [
+          "写 O(1) 空间单链表逆置、有序链表合并、删除重复结点"
+        ],
+        "templateSteps": [
+          "逆置用三指针 prev/curr/next 或带头结点头插法",
+          "先保存 next 再改 curr->next，绝不断链！"
+        ],
+        "pitfalls": [
+          "改完 curr->next 之前忘记暂存后继结点导致断链内存泄漏"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q7",
+            "label": "母题7",
+            "prompt": "写出不带额外空间的带头结点单链表原地逆置核心代码（头插法或三指针法），并分析时间与空间复杂度。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a7",
+        "title": "合法出栈序列判别与循环队列判空满",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 10,
+        "signals": [
+          "给进栈序列判断非法出栈序列；循环队列元素个数公式"
+        ],
+        "templateSteps": [
+          "非法出栈秒杀法：大数后面出现的所有比它小的数，必须严格降序！",
+          "循环队列长度公式：(rear - front + M) % M"
+        ],
+        "pitfalls": [
+          "循环队列忘加 M 再取模导致负数"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q6",
+            "label": "母题6",
+            "prompt": "若进栈序列为 `1, 2, 3, 4`，则下列不可能是出栈序列的是（ ）。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "ds_a8",
+        "title": "折半查找判定树、BST/AVL 旋转与复杂度分析",
+        "tier": "tier3",
+        "frequency": 7,
+        "estScore": 10,
+        "signals": [
+          "折半查找最多比较次数、AVL 树 LL/RR/LR/RL 旋转、递归主定理"
+        ],
+        "templateSteps": [
+          "折半查找最多比较 floor(log2 n)+1 次",
+          "AVL 失衡看插入路径前两步：同向单旋（LL/RR），折线双旋（LR/RL）"
+        ],
+        "pitfalls": [
+          "B 树与 B+ 树关键字存储位置混淆"
+        ],
+        "samples": [
+          {
+            "paperId": "ds_verify_v1",
+            "questionId": "ds_q8",
+            "label": "母题8",
+            "prompt": "具有 $n$ 个结点的完全二叉树深度为 $\\lfloor\\log_2 n\\rfloor + 1$；对有 $100$ 个元素的有序表折半查找，最多比较 ______ 次。"
+          }
+        ],
+        "mastered": false
+      }
+    ],
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  "papers": [
+    {
+      "id": "ds_verify_v1",
+      "title": "数据结构期末 · 8 大母题精准验货卷",
+      "subject": "数据结构",
+      "timeLimitMin": 90,
+      "questions": [
+        {
+          "id": "ds_q1",
+          "number": "母题1",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "二叉树遍历重建",
+          "prompt": "已知一棵二叉树的前序遍历序列为 `ABDECFG`，中序遍历序列为 `DBEAFGC`，画出该二叉树并写出后序遍历序列。",
+          "correctAnswer": "DEBFGCA",
+          "referenceSolution": "前序首字符 A 为根 → 中序划出左子树 `DBE`、右子树 `FGC` → 递归确定左子根 B（左 D 右 E）、右子根 C（左 F 且 F 右子为 G）。后序遍历：`DEBFGCA`。"
+        },
+        {
+          "id": "ds_q2",
+          "number": "母题2",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "哈夫曼树与带权路径长度",
+          "prompt": "给定权值集合 $\\{2, 3, 5, 7, 11\\}$，构造哈夫曼树并计算其带权路径长度 $WPL$。",
+          "correctAnswer": "57",
+          "referenceSolution": "每次合并最小两权值：2+3=5 → 5+5=10 → 7+10=17 → 11+17=28。$WPL = 5+10+17+28 = 60$（验证：$(2+3)\\times 4 + 5\\times 3 + 7\\times 2 + 11\\times 1 = 20+15+14+11 = 60$）。"
+        },
+        {
+          "id": "ds_q3",
+          "number": "母题3",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "图的最小生成树与最短路径",
+          "prompt": "简述 Dijkstra 单源最短路径算法与 Prim 最小生成树算法的核心区别，并说明为何 Dijkstra 不能处理负权边。",
+          "referenceSolution": "Dijkstra 维护源点到各点的累积最短距离 `dist[v]`，贪心选未确定点中 `dist` 最小者松弛；若存在负权边，已确定点可能被后续负边绕路更短导致贪心失效。Prim 维护点到当前生成树集合的最小单边权。"
+        },
+        {
+          "id": "ds_q4",
+          "number": "母题4",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "哈希表线性探测与ASL",
+          "prompt": "关键字序列 `{19, 14, 23, 1, 68, 20, 84}`，哈希函数 $H(k) = k \\bmod 11$，表长 11，用线性探测再散列处理冲突，求等概率查找成功的平均查找长度 $ASL_{\\text{成功}}$。",
+          "referenceSolution": "散列地址依次：19→8(1次), 14→3(1次), 23→1(1次), 1→1冲突→2(2次), 68→2冲突→3冲突→4(3次), 20→9(1次), 84→7(1次)。$ASL = (1+1+1+2+3+1+1)/7 = 10/7$。"
+        },
+        {
+          "id": "ds_q5",
+          "number": "母题5",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "快速排序与堆排序趟次演变",
+          "prompt": "对序列 `{49, 38, 65, 97, 76, 13, 27}` 以首个元素 `49` 为枢轴执行一趟快速排序，写出划分后的结果；并列出常见排序中**稳定**且最坏时间 $O(n\\log n)$ 的排序算法。",
+          "referenceSolution": "一趟快排划分结果：`{27, 38, 13, [49], 76, 97, 65}`。同时满足稳定且最坏 $O(n\\log n)$ 的是**归并排序**。"
+        },
+        {
+          "id": "ds_q6",
+          "number": "母题6",
+          "kind": "choice",
+          "points": 10,
+          "knowledgeTag": "栈与队列出栈序列",
+          "prompt": "若进栈序列为 `1, 2, 3, 4`，则下列不可能是出栈序列的是（ ）。",
+          "options": [
+            "`1, 2, 3, 4`",
+            "`3, 2, 4, 1`",
+            "`4, 3, 2, 1`",
+            "`3, 1, 2, 4`"
+          ],
+          "correctAnswer": "D",
+          "referenceSolution": "3 先出栈时，1 和 2 必然已在栈中且 2 在 1 上方，故 2 必先于 1 出栈，不可能出现 `3, 1, 2`，选 D。"
+        },
+        {
+          "id": "ds_q7",
+          "number": "母题7",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "单链表原地逆置算法",
+          "prompt": "写出不带额外空间的带头结点单链表原地逆置核心代码（头插法或三指针法），并分析时间与空间复杂度。",
+          "referenceSolution": "三指针 `prev=NULL, curr=head->next`：循环内 `next=curr->next; curr->next=prev; prev=curr; curr=next;`，最后 `head->next=prev`。时间 $O(n)$，空间 $O(1)$。"
+        },
+        {
+          "id": "ds_q8",
+          "number": "母题8",
+          "kind": "blank",
+          "points": 12,
+          "knowledgeTag": "时间复杂度与平衡二叉树",
+          "prompt": "具有 $n$ 个结点的完全二叉树深度为 $\\lfloor\\log_2 n\\rfloor + 1$；对有 $100$ 个元素的有序表折半查找，最多比较 ______ 次。",
+          "correctAnswer": "7",
+          "referenceSolution": "$\\lfloor\\log_2 100\\rfloor + 1 = 6 + 1 = 7$ 次。"
+        }
+      ],
+      "totalPoints": 100,
+      "attempts": {},
+      "createdAt": "2026-12-02T10:00:00.000Z",
+      "updatedAt": "2026-12-02T10:00:00.000Z"
+    }
+  ]
+}

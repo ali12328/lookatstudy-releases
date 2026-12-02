@@ -1,0 +1,327 @@
+{
+  "format": "lookatstudy-bank-v1",
+  "id": "probability_stats_v1",
+  "title": "概率论与数理统计期末 · 8 大母题通关库",
+  "subject": "概率论与数理统计",
+  "version": "1.0.0",
+  "updatedAt": "2026-12-02",
+  "description": "聚焦全概率贝叶斯、二维联合分布、数字特征、中心极限定理、矩估计与极大似然、三大抽样分布与区间估计",
+  "tags": [
+    "概率论",
+    "数理统计",
+    "期末必考"
+  ],
+  "blueprint": {
+    "id": "probability_stats_v1_bp",
+    "title": "概率论与数理统计期末 · 8 大母题通关图谱",
+    "subject": "概率论与数理统计",
+    "sourceNote": "聚焦全概率贝叶斯、二维联合分布、数字特征、中心极限定理、矩估计与极大似然、三大抽样分布与区间估计",
+    "archetypes": [
+      {
+        "id": "pr_a1",
+        "title": "全概率公式与贝叶斯逆概率",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 12,
+        "signals": [
+          "多车间/多箱子/疾病检测：先求总概率，再由结果反推原因"
+        ],
+        "templateSteps": [
+          "画树状图划分完备事件组 A_1, A_2, A_3",
+          "全概率：各分支「先验 × 条件」相加得 P(B)",
+          "贝叶斯：分子取目标分支，分母直接抄第 1 问的 P(B)"
+        ],
+        "pitfalls": [
+          "混淆 P(A|B) 与 P(B|A)"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q1",
+            "label": "母题1",
+            "prompt": "甲、乙、丙三车间产量分别占总产量的 $25\\%, 35\\%, 40\\%$，次品率依次为 $5\\%, 4\\%, 2\\%$。(1) 任取一件为次品的概率；(2) 若已知取到次品，求它来自甲车间的概率。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a2",
+        "title": "二维联合密度 → 边缘密度 / 独立性判断",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "给二维区域 D 上联合密度 f(x,y)，求常数 c、边缘密度与独立性"
+        ],
+        "templateSteps": [
+          "画区域 D 的草图！定常数 c 用 ∬_D f dxdy = 1",
+          "求 f_X(x) 时把 x 看作常数，看竖线穿入穿出写 y 的上下限积分",
+          "区域不是坐标轴平行矩形直接判不独立；矩形区域再验 f = f_X·f_Y"
+        ],
+        "pitfalls": [
+          "写边缘密度漏写 x 或 y 的取值范围（其余为 0）"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q2",
+            "label": "母题2",
+            "prompt": "设 $(X,Y)$ 在区域 $D=\\{(x,y)\\mid 0\\le x\\le 1, 0\\le y\\le x\\}$ 上服从均匀分布，求：(1) 联合密度 $f(x,y)$；(2) 边缘密度 $f_X(x), f_Y(y)$；(3) 判断 $X,Y$ 是否独立。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a3",
+        "title": "期望、方差、协方差与相关系数计算",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 14,
+        "signals": [
+          "求 E(aX+bY)、D(aX+bY)、Cov(X,Y)、ρ_XY"
+        ],
+        "templateSteps": [
+          "背熟方差展开：D(aX+bY) = a^2 D(X) + b^2 D(Y) + 2ab Cov(X,Y)",
+          "协方差口诀：Cov(X,Y) = E(XY) - E(X)E(Y) = ρ·√(D(X)D(Y))"
+        ],
+        "pitfalls": [
+          "求 D(aX-bY) 时把 +b^2D(Y) 错写成减号，或忘记平方"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q3",
+            "label": "母题3",
+            "prompt": "设 $E(X)=1, D(X)=4, E(Y)=-1, D(Y)=9$，且相关系数 $\\rho_{XY}=0.5$，求 $E(2X-Y)$ 与 $D(2X-Y)$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a4",
+        "title": "矩估计与极大似然估计（数理统计必考大题！）",
+        "tier": "tier1",
+        "frequency": 10,
+        "estScore": 16,
+        "signals": [
+          "给含未知参数 θ 的总体密度，求矩估计量与极大似然估计量"
+        ],
+        "templateSteps": [
+          "矩估计：算 E(X)=g(θ)，令其等于样本均值 X̄ 反解 θ",
+          "极大似然：写似然函数 L(θ)=Πf(x_i;θ) → 取对数 ln L → 对 θ 求导令 0 解出 θ̂"
+        ],
+        "pitfalls": [
+          "边界含 θ（如均匀分布 U(0,θ)）不能直接求导，需由单调性取 max(X_i)"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q6",
+            "label": "母题6",
+            "prompt": "设总体 $X$ 的概率密度为 $f(x;\\theta) = \\theta x^{\\theta-1}$（$0<x<1$，$\\theta>0$），$X_1,\\dots,X_n$ 为样本，求 $\\theta$ 的矩估计量与极大似然估计量。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a5",
+        "title": "正态标准化与中心极限定理近似",
+        "tier": "tier1",
+        "frequency": 8,
+        "estScore": 12,
+        "signals": [
+          "大样本 n≥30 求和的概率近似，题干附带 Φ(z) 数值"
+        ],
+        "templateSteps": [
+          "先求总和的 E(S) 和 D(S)（二项分布 np 与 np(1-p)）",
+          "标准化 (S - E(S)) / √D(S) ~ N(0,1)，查给定 Φ 值计算"
+        ],
+        "pitfalls": [
+          "标准化分母错除以方差 D(S) 而没开根号 √D(S)"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q5",
+            "label": "母题5",
+            "prompt": "某车间有 200 台独立工作的机床，每台开工概率为 $0.7$，求同时开工机床数在 130 到 150 台之间的近似概率（已知 $\\Phi(1.54)\\approx 0.9382$）。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a6",
+        "title": "随机变量函数分布（分布函数法）",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 12,
+        "signals": [
+          "已知 X 密度，求 Y=g(X) 或 Z=X+Y / max(X,Y) 的密度"
+        ],
+        "templateSteps": [
+          "第一步先定 Y 的值域范围",
+          "第二步写 F_Y(y) = P(g(X)≤y) 化为 X 的区间概率积分",
+          "第三步对 y 求导得 f_Y(y)"
+        ],
+        "pitfalls": [
+          "Y=X^2 忘记考虑正负两支（若 X 可取负值）"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q4",
+            "label": "母题4",
+            "prompt": "设 $X\\sim U(0,2)$，求 $Y = X^2$ 的概率密度 $f_Y(y)$。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a7",
+        "title": "区间估计与假设检验（U / t / χ^2 选型）",
+        "tier": "tier2",
+        "frequency": 8,
+        "estScore": 12,
+        "signals": [
+          "求置信度 1-α 的置信区间，或检验 H_0: μ=μ_0"
+        ],
+        "templateSteps": [
+          "σ 已知 → Z 统计量 (X̄-μ)/(σ/√n)；σ 未知 → t(n-1) 统计量把 σ 换成样本标准差 S",
+          "双侧检验分位点一律用 α/2，单侧才用 α"
+        ],
+        "pitfalls": [
+          "把双侧 α/2 与单侧 α 查表搞混"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q7",
+            "label": "母题7",
+            "prompt": "设总体 $X\\sim N(\\mu, \\sigma^2)$，$\\sigma=2$ 已知，测得 $n=16$ 个样本均值 $\\bar{x}=10.5$，求 $\\mu$ 的置信度 $95\\%$ 的置信区间（$z_{0.025}=1.96$）。"
+          }
+        ],
+        "mastered": false
+      },
+      {
+        "id": "pr_a8",
+        "title": "三大抽样分布（χ^2 / t / F）构造判别",
+        "tier": "tier3",
+        "frequency": 7,
+        "estScore": 8,
+        "signals": [
+          "选择填空题判断某个样本统计量服从什么分布及自由度"
+        ],
+        "templateSteps": [
+          "标准正态平方和 → χ^2(n)；N(0,1)/√(χ^2(n)/n) → t(n)；两独立卡方各除自由度之比 → F(m,n)"
+        ],
+        "pitfalls": [
+          "样本方差 S^2 除以的是 n-1，自由度是 n-1 不是 n"
+        ],
+        "samples": [
+          {
+            "paperId": "pr_verify_v1",
+            "questionId": "pr_q8",
+            "label": "母题8",
+            "prompt": "设 $X_1,\\dots,X_n$ 是来自 $N(\\mu,\\sigma^2)$ 的样本，则 $\\dfrac{(n-1)S^2}{\\sigma^2}$ 服从（ ）。"
+          }
+        ],
+        "mastered": false
+      }
+    ],
+    "createdAt": "2026-12-02T10:00:00.000Z",
+    "updatedAt": "2026-12-02T10:00:00.000Z"
+  },
+  "papers": [
+    {
+      "id": "pr_verify_v1",
+      "title": "概率统计期末 · 8 大母题精准验货卷",
+      "subject": "概率论与数理统计",
+      "timeLimitMin": 90,
+      "questions": [
+        {
+          "id": "pr_q1",
+          "number": "母题1",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "全概率与贝叶斯公式",
+          "prompt": "甲、乙、丙三车间产量分别占总产量的 $25\\%, 35\\%, 40\\%$，次品率依次为 $5\\%, 4\\%, 2\\%$。(1) 任取一件为次品的概率；(2) 若已知取到次品，求它来自甲车间的概率。",
+          "referenceSolution": "(1) 全概率：$P(B) = 0.25\\times 0.05 + 0.35\\times 0.04 + 0.40\\times 0.02 = 0.0345$。\n(2) 贝叶斯：$P(A_1|B) = \\frac{0.25\\times 0.05}{0.0345} = \\frac{125}{345} = \\frac{25}{69}$。"
+        },
+        {
+          "id": "pr_q2",
+          "number": "母题2",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "二维联合密度与边缘/独立性",
+          "prompt": "设 $(X,Y)$ 在区域 $D=\\{(x,y)\\mid 0\\le x\\le 1, 0\\le y\\le x\\}$ 上服从均匀分布，求：(1) 联合密度 $f(x,y)$；(2) 边缘密度 $f_X(x), f_Y(y)$；(3) 判断 $X,Y$ 是否独立。",
+          "referenceSolution": "$D$ 面积为 $1/2$，故 $f(x,y)=2$（在 $D$ 内）。$f_X(x)=\\int_0^x 2dy = 2x$（$0\\le x\\le 1$）；$f_Y(y)=\\int_y^1 2dx = 2(1-y)$（$0\\le y\\le 1$）。因 $f(x,y)\\ne f_X(x)f_Y(y)$（区域非矩形），不独立。"
+        },
+        {
+          "id": "pr_q3",
+          "number": "母题3",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "期望方差与协方差相关系数",
+          "prompt": "设 $E(X)=1, D(X)=4, E(Y)=-1, D(Y)=9$，且相关系数 $\\rho_{XY}=0.5$，求 $E(2X-Y)$ 与 $D(2X-Y)$。",
+          "referenceSolution": "$E(2X-Y)=2(1)-(-1)=3$；$\\text{Cov}(X,Y)=\\rho_{XY}\\sqrt{D(X)D(Y)}=0.5\\times 2\\times 3 = 3$；$D(2X-Y)=4D(X)+D(Y)-4\\text{Cov}(X,Y)=16+9-12=13$。"
+        },
+        {
+          "id": "pr_q4",
+          "number": "母题4",
+          "kind": "calc",
+          "points": 14,
+          "knowledgeTag": "随机变量函数分布",
+          "prompt": "设 $X\\sim U(0,2)$，求 $Y = X^2$ 的概率密度 $f_Y(y)$。",
+          "referenceSolution": "分布函数法：$0<y<4$ 时，$F_Y(y)=P(X^2\\le y)=P(0\\le X\\le\\sqrt{y})=\\frac{\\sqrt{y}}{2}$。求导得 $f_Y(y)=\\frac{1}{4\\sqrt{y}}$（$0<y<4$），其余为 0。"
+        },
+        {
+          "id": "pr_q5",
+          "number": "母题5",
+          "kind": "calc",
+          "points": 12,
+          "knowledgeTag": "中心极限定理近似计算",
+          "prompt": "某车间有 200 台独立工作的机床，每台开工概率为 $0.7$，求同时开工机床数在 130 到 150 台之间的近似概率（已知 $\\Phi(1.54)\\approx 0.9382$）。",
+          "referenceSolution": "$X\\sim B(200, 0.7)$，$E(X)=140, D(X)=200\\times 0.7\\times 0.3=42$。标准化：$P(130\\le X\\le 150)\\approx \\Phi(\\frac{10}{\\sqrt{42}})-\\Phi(-\\frac{10}{\\sqrt{42}}) = 2\\Phi(1.54)-1 \\approx 0.8764$。"
+        },
+        {
+          "id": "pr_q6",
+          "number": "母题6",
+          "kind": "calc",
+          "points": 16,
+          "knowledgeTag": "矩估计与极大似然估计",
+          "prompt": "设总体 $X$ 的概率密度为 $f(x;\\theta) = \\theta x^{\\theta-1}$（$0<x<1$，$\\theta>0$），$X_1,\\dots,X_n$ 为样本，求 $\\theta$ 的矩估计量与极大似然估计量。",
+          "referenceSolution": "1. 矩估计：$E(X)=\\int_0^1 \\theta x^\\theta dx = \\frac{\\theta}{\\theta+1} = \\bar{X} \\Rightarrow \\hat{\\theta}_M = \\frac{\\bar{X}}{1-\\bar{X}}$。\n2. 极大似然：$\\ln L(\\theta) = n\\ln\\theta + (\\theta-1)\\sum\\ln x_i$，求导令 0 得 $\\hat{\\theta}_{ML} = -\\frac{n}{\\sum_{i=1}^n \\ln X_i}$。"
+        },
+        {
+          "id": "pr_q7",
+          "number": "母题7",
+          "kind": "calc",
+          "points": 10,
+          "knowledgeTag": "正态总体区间估计与假设检验",
+          "prompt": "设总体 $X\\sim N(\\mu, \\sigma^2)$，$\\sigma=2$ 已知，测得 $n=16$ 个样本均值 $\\bar{x}=10.5$，求 $\\mu$ 的置信度 $95\\%$ 的置信区间（$z_{0.025}=1.96$）。",
+          "referenceSolution": "$\\sigma$ 已知用 $U$ 检验/区间：$\\bar{x} \\pm z_{0.025}\\frac{\\sigma}{\\sqrt{n}} = 10.5 \\pm 1.96\\times\\frac{2}{4} = [9.52, 11.48]$。"
+        },
+        {
+          "id": "pr_q8",
+          "number": "母题8",
+          "kind": "choice",
+          "points": 8,
+          "knowledgeTag": "三大抽样分布构造",
+          "prompt": "设 $X_1,\\dots,X_n$ 是来自 $N(\\mu,\\sigma^2)$ 的样本，则 $\\dfrac{(n-1)S^2}{\\sigma^2}$ 服从（ ）。",
+          "options": [
+            "$\\chi^2(n)$",
+            "$\\chi^2(n-1)$",
+            "$t(n-1)$",
+            "$F(1,n-1)$"
+          ],
+          "correctAnswer": "B",
+          "referenceSolution": "正态总体样本方差标准定理：$\\frac{(n-1)S^2}{\\sigma^2}\\sim\\chi^2(n-1)$，选 B。"
+        }
+      ],
+      "totalPoints": 100,
+      "attempts": {},
+      "createdAt": "2026-12-02T10:00:00.000Z",
+      "updatedAt": "2026-12-02T10:00:00.000Z"
+    }
+  ]
+}

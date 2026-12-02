@@ -1,0 +1,90 @@
+{
+  "updatedAt": "2026-12-02",
+  "banks": [
+    {
+      "id": "calculus_upper_v1",
+      "title": "高等数学上册期末 · 12 大母题通关库（17 张真题精编）",
+      "subject": "高等数学上册",
+      "description": "提炼自 10 套《自我检查试题》（17 页约 200 题去重归类），含 12 大母题通关图谱 + 精准验货卷 + 试题十全真模拟卷",
+      "tags": [
+        "高等数学上册",
+        "17页真题",
+        "12大母题"
+      ],
+      "paperCount": 2,
+      "questionCount": 34,
+      "archetypeCount": 12,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/calculus-upper.json"
+    },
+    {
+      "id": "linear_algebra_v1",
+      "title": "线性代数期末 · 8 大母题通关库",
+      "subject": "线性代数",
+      "description": "涵盖行列式、矩阵逆与秩、含参方程组、向量组极大无关组、特征值、正交对角化与二次型，吃透这 8 个母题稳拿 85+",
+      "tags": [
+        "线性代数",
+        "期末必考",
+        "8大母题"
+      ],
+      "paperCount": 1,
+      "questionCount": 8,
+      "archetypeCount": 8,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/linear-algebra.json"
+    },
+    {
+      "id": "probability_stats_v1",
+      "title": "概率论与数理统计期末 · 8 大母题通关库",
+      "subject": "概率论与数理统计",
+      "description": "聚焦全概率贝叶斯、二维联合分布、数字特征、中心极限定理、矩估计与极大似然、三大抽样分布与区间估计",
+      "tags": [
+        "概率论",
+        "数理统计",
+        "期末必考"
+      ],
+      "paperCount": 1,
+      "questionCount": 8,
+      "archetypeCount": 8,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/probability-stats.json"
+    },
+    {
+      "id": "college_physics_v1",
+      "title": "大学物理（力学·热学·电磁学）· 8 大母题通关库",
+      "subject": "大学物理",
+      "description": "精选微积分运动学、刚体转动、简谐波、热力学循环、高斯定理、安培环路定理与电磁感应 8 大期末高频母题",
+      "tags": [
+        "大学物理",
+        "力学",
+        "电磁学"
+      ],
+      "paperCount": 1,
+      "questionCount": 8,
+      "archetypeCount": 8,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/college-physics.json"
+    },
+    {
+      "id": "data_structures_v1",
+      "title": "数据结构期末 · 8 大母题通关库",
+      "subject": "数据结构",
+      "description": "覆盖链表逆置、栈队列合法序列、二叉树重建与哈夫曼树、图最短路/MST、哈希 ASL 与排序算法稳定性对比",
+      "tags": [
+        "数据结构",
+        "计算机专业课",
+        "期末必考"
+      ],
+      "paperCount": 1,
+      "questionCount": 8,
+      "archetypeCount": 8,
+      "version": "1.0.0",
+      "updatedAt": "2026-12-02",
+      "path": "banks/data-structures.json"
+    }
+  ]
+}
