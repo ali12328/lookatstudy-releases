@@ -1,22 +1,22 @@
 {
-  "version": "0.5.4",
-  "versionCode": 15,
+  "version": "0.5.5",
+  "versionCode": 16,
   "releasedAt": "2026-12-02",
-  "apkName": "lookatstudy-mobile-v0.5.4-release.apk",
-  "notes": "1. 首页「学习」全新升级双书架（📚 我的课程 | 🗂️ 我的题库），保留清爽 4 Tab 底部导航，课程与题库彻底分舱收纳、互不杂乱\n2. 题库书架按学科文件夹自动归档（核心母题图谱与模拟卷前置显示 + C-Eval 开源真题弹药库独立折叠收纳），课程卡片自动显示「🗂️ 关联题库」直达胶囊\n3. 彻底打通「题库 → 导师讲题」闭环：首页题库文件夹、母题图谱卡片与模拟考场每道题均支持一键「🎓 导师精讲这题」，自动携带原题、作答与参考解析唤起当前角色卡分步讲透\n4. 考场试卷库新增学科分组筛选条，并支持从首页双书架直达指定学科母题图谱",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.5-release.apk",
+  "notes": "1. 新增「🛡️ 课程 30 天安全库」：首页课程书架新增「🗑️ 管理」与「🛡️ 安全库 (N)」入口，删除课程先安全保留 30 天（显示精确倒计时），支持一键无损恢复、超过 30 天自动彻底清理，以及二次确认手动永久删除/清空\n2. 全面升级电脑端「Notion 精讲互动舱」：支持将整套试卷或课程一键推送为 Notion 防剧透 Toggle 精讲页（附 Excalidraw 手绘白板入口），首页顶栏优先升级为「📝 Notion@AI」快捷答疑胶囊\n3. 新增「Notion @AI 原位答疑 + 看图批改 + 原位画图引擎」：在电脑 Notion 页面敲 @AI 你的问题（或贴手绘/Excalidraw 截图后敲 @AI 看图批改），AI 直接在提问正下方原位回写 LaTeX 精讲、原生 Mermaid 流程图/思维导图与 QuickChart 函数坐标图，并支持一键复制电脑后台自动守护助手配置",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 3（ghproxy.net）",
-      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.4/lookatstudy-mobile-v0.5.4-release.apk"
+      "url": "https://ghproxy.net/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.5/lookatstudy-mobile-v0.5.5-release.apk"
     }
   ],
   "extraDownloadUrl": ""
