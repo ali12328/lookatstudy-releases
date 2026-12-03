@@ -1,26 +1,26 @@
 {
-  "version": "0.5.13",
-  "versionCode": 24,
+  "version": "0.5.14",
+  "versionCode": 25,
   "releasedAt": "2026-12-03",
-  "apkName": "lookatstudy-mobile-v0.5.13-release.apk",
-  "notes": "1. 「课程 / 题库 → 我的题库」新增「📑 选题 (N题)」与每套卷的「挑题 (N) ▾」可搜索题目清单：直接按题号、题干关键词或考点检索任意题目，显示分值与做题状态，一键直达「✍️ 做这题」或唤醒导师「🎓 讲这题」\n2. 「考场 / 母题 → 试卷库」新增每套试卷的「📑 挑题」展开清单，且「✍️ 做题批改」新增「📑 题干目录」可搜索抽屉并支持深度链接 (?paper=...&q=...) 直接跳到指定题目",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.13/lookatstudy-mobile-v0.5.13-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.14-release.apk",
+  "notes": "1. 修复题库与考场选题列表中化学/数学 LaTeX 公式（如 \\mathrm、\\rightleftharpoons、K_1^{\\ominus} 等）未渲染且被硬截断的问题，改为公式安全截断 + KaTeX 完整行内渲染\n2. 优化选题卡片为「顶栏题号+按钮 / 下栏全宽题干」双行防裁切布局，左右边缘不再被切字，长化学方程式支持单行轻滑查看",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.14/lookatstudy-mobile-v0.5.14-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy · 正式版）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.13/lookatstudy-mobile-v0.5.13-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.14/lookatstudy-mobile-v0.5.14-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast · 正式版）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.13/lookatstudy-mobile-v0.5.13-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.14/lookatstudy-mobile-v0.5.14-release.apk"
     },
     {
       "label": "🔧 旧调试版免卸载直装（gh-proxy · Debug 签名覆盖）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.13/lookatstudy-mobile-v0.5.13-debug.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.14/lookatstudy-mobile-v0.5.14-debug.apk"
     },
     {
       "label": "🔧 旧调试版免卸载直装 2（ghfast · Debug 签名覆盖）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.13/lookatstudy-mobile-v0.5.13-debug.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.14/lookatstudy-mobile-v0.5.14-debug.apk"
     }
   ],
   "extraDownloadUrl": ""
