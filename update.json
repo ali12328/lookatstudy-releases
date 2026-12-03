@@ -1,26 +1,26 @@
 {
-  "version": "0.5.10",
-  "versionCode": 21,
+  "version": "0.5.11",
+  "versionCode": 22,
   "releasedAt": "2026-12-03",
-  "apkName": "lookatstudy-mobile-v0.5.10-release.apk",
-  "notes": "1. 新增「多会话切换（换对话）」与「换新对话重试」机制：针对上游中转站 HTTP 403 prompt_blocked 封锁整段会话的场景，支持保留旧对话存档、一键开启全新干净纯净对话重问；同时支持原对话重试、AI 回复重新生成、退回编辑与 429/5xx 自动退避重试\n2. 彻底修复聊天报错卡片长 JSON 溢出撑破页面导致横向滑出空白区的问题，所有报错自动解析为易读中文标题 + 折叠原始详情\n3. 用户气泡正式支持 Markdown + KaTeX 数学/化学公式美观渲染，超长题干支持自动折叠与一键展开",
-  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.10/lookatstudy-mobile-v0.5.10-release.apk",
+  "apkName": "lookatstudy-mobile-v0.5.11-release.apk",
+  "notes": "1. 全新内置「🎨 边讲边画（Vibe Learning）」可视化学习舱（深度融合 Tasihi89/vibe-learning 四大设计）：AI 边讲边画一步步翻页 SVG 白板图（上一步/下一步/自动演示/全局总览）、划词原位侧边追问与展开成主线、提问路径地图与红黄绿重点标色、以及费曼复述心智模型红/黄对比纠偏与思维模型库\n2. 电脑端无边框 Electron 桌面壳同步支持顶栏拖拽区、动态深浅色窗口控制按钮与一键跳转到本机独立版 Vibe Learning (:4178)\n3. 同步附带正式版与 Debug 免卸载覆盖包",
+  "githubUrl": "https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.11/lookatstudy-mobile-v0.5.11-release.apk",
   "cnMirrors": [
     {
       "label": "🚀 国内加速线路 1（gh-proxy · 正式版）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.10/lookatstudy-mobile-v0.5.10-release.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.11/lookatstudy-mobile-v0.5.11-release.apk"
     },
     {
       "label": "⚡ 国内加速线路 2（ghfast · 正式版）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.10/lookatstudy-mobile-v0.5.10-release.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.11/lookatstudy-mobile-v0.5.11-release.apk"
     },
     {
       "label": "🔧 旧调试版免卸载直装（gh-proxy · Debug 签名覆盖）",
-      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.10/lookatstudy-mobile-v0.5.10-debug.apk"
+      "url": "https://gh-proxy.com/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.11/lookatstudy-mobile-v0.5.11-debug.apk"
     },
     {
       "label": "🔧 旧调试版免卸载直装 2（ghfast · Debug 签名覆盖）",
-      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.10/lookatstudy-mobile-v0.5.10-debug.apk"
+      "url": "https://ghfast.top/https://github.com/ali12328/lookatstudy-releases/releases/download/v0.5.11/lookatstudy-mobile-v0.5.11-debug.apk"
     }
   ],
   "extraDownloadUrl": ""
